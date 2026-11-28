@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**582 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Nov 28, 2026, 12:50 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**580 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Nov 28, 2026, 1:52 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (194) · [AI and ML](#entry-level-ai-and-ml-jobs) (45) · [Data](#entry-level-data-jobs) (42) · [Security](#entry-level-security-jobs) (29) · [Product and design](#entry-level-product-and-design-jobs) (16) · [Hardware](#entry-level-hardware-jobs) (256) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (193) · [AI and ML](#entry-level-ai-and-ml-jobs) (45) · [Data](#entry-level-data-jobs) (42) · [Security](#entry-level-security-jobs) (29) · [Product and design](#entry-level-product-and-design-jobs) (16) · [Hardware](#entry-level-hardware-jobs) (255) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -206,7 +206,6 @@
 | **Onto Innovation** | Systems Engineer 1 | Wilmington, MA | \$60K to \$90K/yr | Oct&nbsp;29 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/oe9whe14w/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/oe9whe14w/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Boeing** | Associate Software Engineer <kbd>clearance</kbd> | Albuquerque, NM | \$99K to \$144K/yr | Oct&nbsp;29 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/oewie9afd/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/oewie9afd/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Northwood Space** | Software Engineer, Platform (Early Career) | Torrance, CA |  | Oct&nbsp;29 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/o67js4ajw/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/o67js4ajw/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Interco** | Junior Software Developer | St. Louis, MO | \$60K to \$65K/yr | Oct&nbsp;29 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/s4udscnxa/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s4udscnxa/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
@@ -629,7 +628,6 @@
 | **Florida Polytechnic University** | Aerospace / Mechanical Engineering Faculty (Open Rank) 🎓 | Lakeland, FL |  | Oct&nbsp;29 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/od37qhl77/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/od37qhl77/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Noble Machines, Inc** | Electrical Engineer (Early Career) | Sunnyvale, CA | \$120K to \$150K/yr | Oct&nbsp;29 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/s4u9i6qd1/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s4u9i6qd1/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Voyager Technologies, Inc.** | Electrical Hardware Engineer I | Pittsburgh, PA (hybrid) |  | Oct&nbsp;29 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/obxqmamea/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/obxqmamea/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Loram** | Electrical Engineer I | MN |  | Oct&nbsp;29 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/s4oagqp9y/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s4oagqp9y/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
