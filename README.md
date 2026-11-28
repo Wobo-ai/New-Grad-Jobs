@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**580 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Nov 28, 2026, 2:48 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**581 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Nov 28, 2026, 3:13 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (193) · [AI and ML](#entry-level-ai-and-ml-jobs) (45) · [Data](#entry-level-data-jobs) (42) · [Security](#entry-level-security-jobs) (29) · [Product and design](#entry-level-product-and-design-jobs) (16) · [Hardware](#entry-level-hardware-jobs) (255) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (194) · [AI and ML](#entry-level-ai-and-ml-jobs) (45) · [Data](#entry-level-data-jobs) (42) · [Security](#entry-level-security-jobs) (29) · [Product and design](#entry-level-product-and-design-jobs) (16) · [Hardware](#entry-level-hardware-jobs) (255) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -14,6 +14,7 @@
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | **HireHawk** | Associate Software Engineer (Remote) \| United States | Chicago, IL (remote) | \$90K to \$110K/yr | Nov&nbsp;28 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/t7tqc2xrj/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/t7tqc2xrj/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
+| **Marvell** | Software/Firmware Engineer - Early Career | Santa Clara, CA | \$94K to \$141K/yr | Nov&nbsp;26 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/t9y7ggllu/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/t9y7ggllu/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Scout AI** | Software Engineer, Core Systems (New Grad, 2027) <kbd>clearance</kbd> | Sunnyvale, CA |  | Nov&nbsp;25 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/sztffdwxd/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sztffdwxd/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Parallel Web Systems** | Early Career Software Engineer, Developer Experience | San Francisco, CA |  | Nov&nbsp;25 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/sxg3ikbgl/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sxg3ikbgl/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **XPENG** | Software Engineer - Computing Platform (New Graduate) | Santa Clara, CA | \$124K to \$210K/yr | Nov&nbsp;25 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/szti8sw9n/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/szti8sw9n/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
