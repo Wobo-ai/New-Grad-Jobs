@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**568 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Nov 29, 2026, 2:46 am ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**569 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Nov 29, 2026, 3:33 am ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (188) · [AI and ML](#entry-level-ai-and-ml-jobs) (45) · [Data](#entry-level-data-jobs) (42) · [Security](#entry-level-security-jobs) (29) · [Product and design](#entry-level-product-and-design-jobs) (16) · [Hardware](#entry-level-hardware-jobs) (248) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (189) · [AI and ML](#entry-level-ai-and-ml-jobs) (45) · [Data](#entry-level-data-jobs) (42) · [Security](#entry-level-security-jobs) (29) · [Product and design](#entry-level-product-and-design-jobs) (16) · [Hardware](#entry-level-hardware-jobs) (248) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -13,6 +13,7 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **City of New York** | College Aide (QA Test Automation Engineer) | Brooklyn, NY |  | Nov&nbsp;28 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tcetxa4f5/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tcetxa4f5/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **HireHawk** | Associate Software Engineer (Remote) \| United States | Chicago, IL (remote) | \$90K to \$110K/yr | Nov&nbsp;28 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/t7tqc2xrj/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/t7tqc2xrj/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Marvell** | Software/Firmware Engineer - Early Career | Santa Clara, CA | \$94K to \$141K/yr | Nov&nbsp;26 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/t9y7ggllu/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/t9y7ggllu/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Scout AI** | Software Engineer, Core Systems (New Grad, 2027) <kbd>clearance</kbd> | Sunnyvale, CA |  | Nov&nbsp;25 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/sztffdwxd/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sztffdwxd/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
@@ -208,9 +209,9 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| **Mindrift** | US Adult with Health Insurance - Freelance AI Data Contributor | Anchorage, AK (remote) |  | Nov&nbsp;28 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/t7uvu0j0j/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/t7uvu0j0j/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| ↳ | Health Insurance Card Images - Freelance AI Data Contributor | Anchorage, AK (remote) |  | Nov&nbsp;28 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/t7ui7n5e0/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/t7ui7n5e0/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| ↳ | Health Insurance Card Holder - Freelance AI Data Contributor | Anchorage, AK (remote) |  | Nov&nbsp;28 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/t7ui61jsi/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/t7ui61jsi/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
+| **Mindrift** | US Adult with Health Insurance - Freelance AI Data Contributor | Huntsville, AL (remote) +17 |  | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tc2x2sy0c/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tc2x2sy0c/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
+| ↳ | Health Insurance Card Images - Freelance AI Data Contributor | Bridgeport, CT (remote) +2 |  | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tc2vixobk/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tc2vixobk/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
+| ↳ | Health Insurance Card Holder - Freelance AI Data Contributor | Charleston, WV +20 |  | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tc2vciw7b/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tc2vciw7b/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **LSEG** | AI Sales Analyst | New York City, NY | \$71K to \$119K/yr | Nov&nbsp;26 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/t7foz1cp4/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/t7foz1cp4/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **CameraMatics** | AI Graduate (On-Site) | Austin, TX |  | Nov&nbsp;26 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/t30w3ky17/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/t30w3ky17/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Scout AI** | AI Engineer, AI/ML and Agent Harnessing (New Grad, 2027) <kbd>clearance</kbd> | Sunnyvale, CA |  | Nov&nbsp;25 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/sztfcmxbw/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sztfcmxbw/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
