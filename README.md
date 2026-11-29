@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**563 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Nov 29, 2026, 2:50 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**562 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Nov 29, 2026, 3:18 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (188) · [AI and ML](#entry-level-ai-and-ml-jobs) (45) · [Data](#entry-level-data-jobs) (42) · [Security](#entry-level-security-jobs) (29) · [Product and design](#entry-level-product-and-design-jobs) (16) · [Hardware](#entry-level-hardware-jobs) (243) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (188) · [AI and ML](#entry-level-ai-and-ml-jobs) (45) · [Data](#entry-level-data-jobs) (42) · [Security](#entry-level-security-jobs) (29) · [Product and design](#entry-level-product-and-design-jobs) (16) · [Hardware](#entry-level-hardware-jobs) (242) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -610,7 +610,6 @@
 | **GlobalFoundries** | Design Verification Engineer (2027 New College Graduate) | Richardson, TX | \$86K to \$148K/yr | Nov&nbsp;1 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/pbjei53k9/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/pbjei53k9/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **ASML** | System Integration and Test Engineer | San Diego, CA | \$86K to \$126K/yr | Nov&nbsp;1 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/s2s8d605e/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s2s8d605e/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Longshot** | Electrical Engineer I | Alameda, CA |  | Oct&nbsp;31 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/oewe6y84i/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/oewe6y84i/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Beauty Manufacturing Solutions Corp** | Process Engineer I | Coppell, TX |  | Oct&nbsp;30 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/oeiaa6jsj/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/oeiaa6jsj/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
