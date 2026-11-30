@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**560 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Nov 29, 2026, 3:18 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**559 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Nov 29, 2026, 3:18 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (187) · [AI and ML](#entry-level-ai-and-ml-jobs) (45) · [Data](#entry-level-data-jobs) (42) · [Security](#entry-level-security-jobs) (28) · [Product and design](#entry-level-product-and-design-jobs) (16) · [Hardware](#entry-level-hardware-jobs) (242) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (187) · [AI and ML](#entry-level-ai-and-ml-jobs) (44) · [Data](#entry-level-data-jobs) (42) · [Security](#entry-level-security-jobs) (28) · [Product and design](#entry-level-product-and-design-jobs) (16) · [Hardware](#entry-level-hardware-jobs) (242) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -251,7 +251,6 @@
 | **Lead For America** | Program Innovation & AI Literacy Specialist (IMPACTdmv) | Lanham, MD | \$23K/yr | Nov&nbsp;3 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/p5i2xqj0d/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/p5i2xqj0d/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Augsburg University** | Student: AI Fellowship | Minneapolis, MN | \$16/hr | Nov&nbsp;2 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/s45j5zec5/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s45j5zec5/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Bottomline** | AI Enablement Analyst | Portsmouth, NH |  | Nov&nbsp;2 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/p7zr7dj8r/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/p7zr7dj8r/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Bristol Myers Squibb** | Associate Engineer, Analytical AI Engineering | Princeton, NJ | \$81K to \$98K/yr | Oct&nbsp;30 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/olhokp7wp/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/olhokp7wp/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
