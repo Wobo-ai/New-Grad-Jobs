@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**554 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Nov 30, 2026, 1:47 am ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**553 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Nov 30, 2026, 2:48 am ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (184) · [AI and ML](#entry-level-ai-and-ml-jobs) (44) · [Data](#entry-level-data-jobs) (42) · [Security](#entry-level-security-jobs) (28) · [Product and design](#entry-level-product-and-design-jobs) (16) · [Hardware](#entry-level-hardware-jobs) (240) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (184) · [AI and ML](#entry-level-ai-and-ml-jobs) (44) · [Data](#entry-level-data-jobs) (42) · [Security](#entry-level-security-jobs) (28) · [Product and design](#entry-level-product-and-design-jobs) (15) · [Hardware](#entry-level-hardware-jobs) (240) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -352,7 +352,6 @@
 | **ZAH Group** | Klein Leadership Program - Product Management | Mansfield, TX |  | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r441j3434/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r441j3434/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Bask Health** | Associate Product Manager, New Grad | United States |  | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r34p3ijkl/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r34p3ijkl/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **ŌURA** | Hardware Interaction Designer | San Francisco, CA (hybrid) | \$128K to \$150K/yr | Nov&nbsp;10 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r7062f0tn/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r7062f0tn/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **American Express** | Associate - Product Design | Phoenix, AZ (hybrid) |  | Nov&nbsp;7 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/q3w2adqlo/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/q3w2adqlo/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **TESO Life** | Product Design Associate (PT) | NY | \$22 to \$25/hr | Nov&nbsp;7 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/q34obcjf7/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/q34obcjf7/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Inktavo + OrderMyGear** | Associate Product Designer | Dallas, TX (remote) |  | Nov&nbsp;5 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/pkug5798c/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/pkug5798c/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
