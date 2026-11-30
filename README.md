@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**552 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Nov 30, 2026, 1:54 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**554 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Nov 30, 2026, 2:53 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (186) · [AI and ML](#entry-level-ai-and-ml-jobs) (43) · [Data](#entry-level-data-jobs) (41) · [Security](#entry-level-security-jobs) (28) · [Product and design](#entry-level-product-and-design-jobs) (15) · [Hardware](#entry-level-hardware-jobs) (239) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (186) · [AI and ML](#entry-level-ai-and-ml-jobs) (43) · [Data](#entry-level-data-jobs) (41) · [Security](#entry-level-security-jobs) (28) · [Product and design](#entry-level-product-and-design-jobs) (15) · [Hardware](#entry-level-hardware-jobs) (241) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -361,8 +361,10 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **NOV** | Mechanical Engineer | Fort Worth, TX |  | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/th7hg6cjd/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/th7hg6cjd/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Dell Karriere** | Electrical Engineer 1 -Power | TX |  | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tgt2e9el1/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tgt2e9el1/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Zebra Technologies** | RF Engineer I | Holtsville, NY (hybrid) | \$68K to \$103K/yr | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tgugxyqbf/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tgugxyqbf/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
+| **Fisk Electric** | Electrical BIM Engineer | Ozone Park, NY | \$85K to \$130K/yr | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/th9h3zsc9/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/th9h3zsc9/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Motor Coach Industries** | Electrical Designer (Junior / Intermediate) | Anniston, AL |  | Nov&nbsp;28 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/t7sldx4p3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/t7sldx4p3/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Illumina** | Process Engineer 1 - Laser Systems | San Diego, CA | \$68K to \$103K/yr | Nov&nbsp;26 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/t5l3zyxxu/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/t5l3zyxxu/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **UL Solutions** | Electrical Engineer | Northbrook, IL +1 | \$75K to \$85K/yr | Nov&nbsp;26 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/szenx3bw3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/szenx3bw3/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
