@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**546 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 1, 2026, 4:03 am ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**548 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 1, 2026, 4:03 am ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (184) · [AI and ML](#entry-level-ai-and-ml-jobs) (44) · [Data](#entry-level-data-jobs) (39) · [Security](#entry-level-security-jobs) (28) · [Product and design](#entry-level-product-and-design-jobs) (13) · [Hardware](#entry-level-hardware-jobs) (238) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (184) · [AI and ML](#entry-level-ai-and-ml-jobs) (45) · [Data](#entry-level-data-jobs) (39) · [Security](#entry-level-security-jobs) (28) · [Product and design](#entry-level-product-and-design-jobs) (13) · [Hardware](#entry-level-hardware-jobs) (239) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -204,8 +204,9 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **Mayo Clinic** | Associate AI/ML Engineer | Rochester, MN |  | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tkqi0eeuz/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tkqi0eeuz/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
+| **Mindrift** | Health Insurance Card Images - Freelance AI Data Contributor | Cheyenne, WY (remote) +17 |  | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tkmp1xu8c/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tkmp1xu8c/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Mindrift** | US Adult with Health Insurance - Freelance AI Data Contributor | Huntsville, AL (remote) +37 |  | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tc2x2sy0c/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tc2x2sy0c/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| ↳ | Health Insurance Card Images - Freelance AI Data Contributor | Bridgeport, CT (remote) +4 |  | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tc2vixobk/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tc2vixobk/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | ↳ | Health Insurance Card Holder - Freelance AI Data Contributor | Cheyenne, WY (remote) +38 |  | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tc2vd4jv8/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tc2vd4jv8/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **LSEG** | AI Sales Analyst | New York City, NY | \$71K to \$119K/yr | Nov&nbsp;26 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/t7foz1cp4/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/t7foz1cp4/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **CameraMatics** | AI Graduate (On-Site) | Austin, TX |  | Nov&nbsp;26 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/t30w3ky17/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/t30w3ky17/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
@@ -356,6 +357,8 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **Androidind** | Controls Engineer I | Arlington, TX |  | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tl09wyj5x/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tl09wyj5x/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
+| **Facllc** | Electrical Engineer I | Nashville, TN +8 |  | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tkndh0ck8/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tkndh0ck8/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Pond & Company** | Mechanical Engineer I - PDG | Peachtree Corners, GA |  | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tkgnvh1pz/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tkgnvh1pz/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Nifco** | Production Engineering - Manufacturing Engineer I | Shelbyville, KY |  | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tkgjvilcq/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tkgjvilcq/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **NOV** | Mechanical Engineer | Fort Worth, TX |  | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/th7hg6cjd/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/th7hg6cjd/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
@@ -518,7 +521,6 @@
 | **EPTA** | Mechanical Engineer I | Columbus, GA (hybrid) |  | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r3cpuwows/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r3cpuwows/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Facllc** | Mechanical Engineer I - Energy & Utilities | Chapel Hill, NC |  | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r3ag2bboo/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r3ag2bboo/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | ↳ | Mechanical Engineer I | Nashville, TN +9 |  | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r3afwhuzs/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r3afwhuzs/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| ↳ | Electrical Engineer I | Charlottesville, VA +7 |  | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r3afun4zs/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r3afun4zs/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | ↳ | Electrical Engineer I-Power Systems | Chapel Hill, NC |  | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r3affd67b/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r3affd67b/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | ↳ | Process Engineer I | Chapel Hill, NC |  | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r3afds5e2/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r3afds5e2/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | ↳ | Instrumentation & Controls Engineer I | Madison, WI |  | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r3aeniy6r/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r3aeniy6r/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
