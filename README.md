@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**549 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 1, 2026, 4:03 am ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**550 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 1, 2026, 4:03 am ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (185) · [AI and ML](#entry-level-ai-and-ml-jobs) (45) · [Data](#entry-level-data-jobs) (39) · [Security](#entry-level-security-jobs) (28) · [Product and design](#entry-level-product-and-design-jobs) (13) · [Hardware](#entry-level-hardware-jobs) (239) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (185) · [AI and ML](#entry-level-ai-and-ml-jobs) (46) · [Data](#entry-level-data-jobs) (39) · [Security](#entry-level-security-jobs) (28) · [Product and design](#entry-level-product-and-design-jobs) (13) · [Hardware](#entry-level-hardware-jobs) (239) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -206,7 +206,8 @@
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | **Mayo Clinic** | Associate AI/ML Engineer | Rochester, MN |  | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tkqi0eeuz/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tkqi0eeuz/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Mindrift** | Health Insurance Card Images - Freelance AI Data Contributor | Cheyenne, WY (remote) +17 |  | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tkmp1xu8c/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tkmp1xu8c/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
+| **Mindrift** | Homeowner with an Outdoor Camera - Freelance AI Data Contributor | Anchorage, AK (remote) |  | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tkmp3yu0q/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tkmp3yu0q/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
+| ↳ | Health Insurance Card Images - Freelance AI Data Contributor | Cheyenne, WY (remote) +37 |  | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tkmp1xu8c/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tkmp1xu8c/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Mindrift** | US Adult with Health Insurance - Freelance AI Data Contributor | Huntsville, AL (remote) +37 |  | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tc2x2sy0c/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tc2x2sy0c/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | ↳ | Health Insurance Card Holder - Freelance AI Data Contributor | Cheyenne, WY (remote) +38 |  | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tc2vd4jv8/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tc2vd4jv8/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **LSEG** | AI Sales Analyst | New York City, NY | \$71K to \$119K/yr | Nov&nbsp;26 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/t7foz1cp4/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/t7foz1cp4/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
