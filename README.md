@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**568 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 2, 2026, 3:03 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**566 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 2, 2026, 3:03 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (193) · [AI and ML](#entry-level-ai-and-ml-jobs) (49) · [Data](#entry-level-data-jobs) (42) · [Security](#entry-level-security-jobs) (29) · [Product and design](#entry-level-product-and-design-jobs) (13) · [Hardware](#entry-level-hardware-jobs) (242) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (193) · [AI and ML](#entry-level-ai-and-ml-jobs) (48) · [Data](#entry-level-data-jobs) (42) · [Security](#entry-level-security-jobs) (29) · [Product and design](#entry-level-product-and-design-jobs) (13) · [Hardware](#entry-level-hardware-jobs) (241) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -261,7 +261,6 @@
 | **Captivation Software** | Artificial Intelligence Machine Learning Engineer 1 - C++ / Marian / Java / AWS / PyTorch / Python <kbd>clearance</kbd> | Annapolis Junction, MD | \$130K to \$270K/yr | Nov&nbsp;4 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/pqiflm18b/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/pqiflm18b/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **SambaNova** | Machine Learning Engineer - New Grad | Austin, TX | \$131K to \$197K/yr | Nov&nbsp;3 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/s40840ozp/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s40840ozp/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Lead For America** | Program Innovation & AI Literacy Specialist (IMPACTdmv) | Lanham, MD | \$23K/yr | Nov&nbsp;3 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/p5i2xqj0d/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/p5i2xqj0d/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Augsburg University** | Student: AI Fellowship | Minneapolis, MN | \$16/hr | Nov&nbsp;2 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/s45j5zec5/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s45j5zec5/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
@@ -615,7 +614,6 @@
 | **NVIDIA** | PCIe Post-Silicon Validation Engineer - New College Grad 2027 | Santa Clara, CA |  | Nov&nbsp;2 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/pc1mj2z53/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/pc1mj2z53/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Dematic** | Controls Engineer (New Graduate/Early Career) | Grand Rapids, MI (hybrid) | \$79K to \$116K/yr | Nov&nbsp;2 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/pjky68p8t/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/pjky68p8t/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Ginkgo Bioworks Inc.** | Mechatronics Engineer I | Boston, MA |  | Nov&nbsp;2 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/p8tbg18ea/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/p8tbg18ea/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **CHIRP Robotics Corporation** | Junior Hardware Engineer | Torrance, CA |  | Nov&nbsp;2 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tnnnk280s/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tnnnk280s/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
