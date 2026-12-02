@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**559 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 1, 2026, 5:15 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**551 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 1, 2026, 5:15 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (185) · [AI and ML](#entry-level-ai-and-ml-jobs) (46) · [Data](#entry-level-data-jobs) (40) · [Security](#entry-level-security-jobs) (28) · [Product and design](#entry-level-product-and-design-jobs) (14) · [Hardware](#entry-level-hardware-jobs) (246) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (185) · [AI and ML](#entry-level-ai-and-ml-jobs) (46) · [Data](#entry-level-data-jobs) (39) · [Security](#entry-level-security-jobs) (28) · [Product and design](#entry-level-product-and-design-jobs) (14) · [Hardware](#entry-level-hardware-jobs) (239) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -260,7 +260,6 @@
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | **Providence** | Data Engineer I IS - Remote | Napa, CA (remote) | \$45 to \$82/hr | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tl3qxjgs9/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tl3qxjgs9/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Mass General Brigham** | Data Analyst I | Boston, MA | \$53K to \$76K/yr | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tlq4eeeo8/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tlq4eeeo8/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Centene** | Data Analyst I SQL | Remote (US) | \$56K to \$101K/yr | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tnctob94u/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tnctob94u/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Cedars-Sinai** | Research Associate Data Scientist - Levy Lab - Digital Pathology | Los Angeles, CA |  | Nov&nbsp;25 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/sujfieln2/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sujfieln2/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Pronghorn** | Jr. Data Analyst | Alpharetta, GA |  | Nov&nbsp;25 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/st02mph8y/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/st02mph8y/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Simeon Global Consulting** | Analytics Associate | Tallahassee, FL |  | Nov&nbsp;25 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/ssxxpwey0/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ssxxpwey0/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
@@ -600,13 +599,6 @@
 | **Dematic** | Controls Engineer (New Graduate/Early Career) | Grand Rapids, MI (hybrid) | \$79K to \$116K/yr | Nov&nbsp;2 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/pjky68p8t/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/pjky68p8t/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Ginkgo Bioworks Inc.** | Mechatronics Engineer I | Boston, MA |  | Nov&nbsp;2 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/p8tbg18ea/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/p8tbg18ea/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Penumbra, Inc.** | Manufacturing Engineer I - Metals | Roseville, CA | \$72K to \$94K/yr | Nov&nbsp;2 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/p8n9kv9f3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/p8n9kv9f3/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Terex Corporation** | Mechanical Engineer - Entry Level | LA |  | Nov&nbsp;1 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/p9qu1078n/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/p9qu1078n/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| ↳ | Electrical Engineer - Entry Level | MI |  | Nov&nbsp;1 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/p9qtxiwrh/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/p9qtxiwrh/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **RTX** | AEGS Pro Electrical Engineer I (On-Site) <kbd>clearance</kbd> | Tucson, AZ | \$57K to \$109K/yr | Nov&nbsp;1 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/pikzrv6tm/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/pikzrv6tm/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **PCI Pharma** | Process Engineer I | Philadelphia, PA |  | Nov&nbsp;1 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/pbsxafjqq/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/pbsxafjqq/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **GlobalFoundries** | Design Verification Engineer (2027 New College Graduate) | Richardson, TX | \$86K to \$148K/yr | Nov&nbsp;1 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/pbjei53k9/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/pbjei53k9/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Draper** | Integration and Test Engineer <kbd>clearance</kbd> | Cambridge, MA | \$63K to \$140K/yr | Nov&nbsp;1 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/p9qpi9a1y/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/p9qpi9a1y/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **ASML** | System Integration and Test Engineer | San Diego, CA | \$86K to \$126K/yr | Nov&nbsp;1 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/s2s8d605e/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s2s8d605e/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
