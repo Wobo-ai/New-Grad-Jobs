@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**566 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 2, 2026, 3:03 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**556 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 2, 2026, 3:03 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (193) · [AI and ML](#entry-level-ai-and-ml-jobs) (48) · [Data](#entry-level-data-jobs) (42) · [Security](#entry-level-security-jobs) (29) · [Product and design](#entry-level-product-and-design-jobs) (13) · [Hardware](#entry-level-hardware-jobs) (241) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (189) · [AI and ML](#entry-level-ai-and-ml-jobs) (48) · [Data](#entry-level-data-jobs) (40) · [Security](#entry-level-security-jobs) (29) · [Product and design](#entry-level-product-and-design-jobs) (13) · [Hardware](#entry-level-hardware-jobs) (237) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -202,10 +202,6 @@
 | **RTX** | Systems Engineer 1 <kbd>clearance</kbd> | Tucson, AZ | \$57K to \$109K/yr | Nov&nbsp;3 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/prn2y2py1/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/prn2y2py1/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Genuine Parts Company** | DevOps Engineer I | Birmingham, AL (hybrid) |  | Nov&nbsp;3 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/pp9ly1cik/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/pp9ly1cik/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Booz Allen** | Software and Documentation Support Engineer, Junior <kbd>clearance</kbd> | Port Hueneme, CA | \$53K to \$108K/yr | Nov&nbsp;3 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/pkxysgw83/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/pkxysgw83/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Parsons** | Software Engineer I - Top Secret <kbd>clearance</kbd> | Remote (US) | \$88K to \$155K/yr | Nov&nbsp;2 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/pci5mkq0r/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/pci5mkq0r/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Mariani Landscape** | Associate Business Developer - Outside Sales & Territory Canvassing | Venice, FL |  | Nov&nbsp;2 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/s3kk8ql82/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s3kk8ql82/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **LexisNexis Risk Solutions** | Tech Accelerate Graduate Program - Software Engineer I | Alpharetta, GA | \$59K to \$99K/yr | Nov&nbsp;2 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/pihk5wung/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/pihk5wung/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Amentum** | Software Tools Developer, Entry Level | Huntsville, AL |  | Nov&nbsp;2 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/pbyyt7bxj/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/pbyyt7bxj/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
@@ -308,8 +304,6 @@
 | **Trinity University** | Part-Time Faculty - Business Analytics 🎓 | San Antonio, TX |  | Nov&nbsp;8 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/qr2k31kjy/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/qr2k31kjy/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **HarbourVest** | Junior Quantitative Investment Engineer | Boston, MA (hybrid) | \$95K to \$105K/yr | Nov&nbsp;3 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/pjkxtc0ra/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/pjkxtc0ra/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Sperry Rail, Inc** | Data Analyst I | Olathe, KS |  | Nov&nbsp;3 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/p3lswj1v3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/p3lswj1v3/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Vantor** | Junior Data Engineer (TS/SCI) <kbd>clearance</kbd> | Herndon, VA | \$115K to \$155K/yr | Nov&nbsp;2 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/paj0iu8sb/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/paj0iu8sb/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Smithfield Foods** | Career Foundation Program (CFP) - Data Analytics - May/Spring 2027 Graduates | Smithfield, VA | \$22 to \$31/hr | Nov&nbsp;2 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/pkkthkigb/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/pkkthkigb/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
@@ -610,10 +604,6 @@
 | **Thorlabs** | Photonics Engineer I | Ann Arbor, MI | \$84K to \$100K/yr | Nov&nbsp;3 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/p5j4nroy3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/p5j4nroy3/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **CURIA** | Process Engineer I | Albuquerque, NM |  | Nov&nbsp;3 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/p4do6sccj/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/p4do6sccj/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Coherent Corp.** | Product Engineer – Optical Fiber Manufacturing (Contract) | East Granby, CT |  | Nov&nbsp;3 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/p3wjff68m/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/p3wjff68m/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Rocket Lab Corporation** | Mechanical Engineer I | Long Beach, CA | \$82K to \$124K/yr | Nov&nbsp;2 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/p8tmy48nv/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/p8tmy48nv/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **NVIDIA** | PCIe Post-Silicon Validation Engineer - New College Grad 2027 | Santa Clara, CA |  | Nov&nbsp;2 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/pc1mj2z53/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/pc1mj2z53/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Dematic** | Controls Engineer (New Graduate/Early Career) | Grand Rapids, MI (hybrid) | \$79K to \$116K/yr | Nov&nbsp;2 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/pjky68p8t/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/pjky68p8t/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Ginkgo Bioworks Inc.** | Mechatronics Engineer I | Boston, MA |  | Nov&nbsp;2 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/p8tbg18ea/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/p8tbg18ea/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
