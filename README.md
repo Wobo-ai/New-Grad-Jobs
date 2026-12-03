@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**556 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 2, 2026, 3:03 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**553 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 3, 2026, 12:50 am ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (189) · [AI and ML](#entry-level-ai-and-ml-jobs) (48) · [Data](#entry-level-data-jobs) (40) · [Security](#entry-level-security-jobs) (29) · [Product and design](#entry-level-product-and-design-jobs) (13) · [Hardware](#entry-level-hardware-jobs) (237) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (188) · [AI and ML](#entry-level-ai-and-ml-jobs) (48) · [Data](#entry-level-data-jobs) (39) · [Security](#entry-level-security-jobs) (29) · [Product and design](#entry-level-product-and-design-jobs) (13) · [Hardware](#entry-level-hardware-jobs) (236) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -65,7 +65,6 @@
 | **Koddi** | Associate Platform Engineer | Fort Worth, TX |  | Nov&nbsp;23 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/sq69el1j6/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sq69el1j6/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Wonder** | Associate Software Engineer, Robotics | Charlestown, MA | \$114K to \$121K/yr | Nov&nbsp;22 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/sn0k48s4g/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sn0k48s4g/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Sierra Nevada Corporation** | Systems Engineer I <kbd>clearance</kbd> | Lone Tree, CO | \$99K to \$136K/yr | Nov&nbsp;22 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/sn3dpissl/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sn3dpissl/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Northrop Grumman** | 2027 Associate Systems Engineer - Roy UT <kbd>clearance</kbd> | Roy, UT | \$66K to \$99K/yr | Nov&nbsp;22 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/snc1czfxq/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/snc1czfxq/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Light & Wonder** | Associate Software Engineer | Reno, NV |  | Nov&nbsp;22 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/snhb4k5yl/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/snhb4k5yl/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Boeing** | Associate Software Engineer–Embedded <kbd>clearance</kbd> | USA - Kent, WA | \$106K to \$144K/yr | Nov&nbsp;22 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/srpb5ukud/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/srpb5ukud/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Testlio** | Remote Software Tester (Freelance) \| Test AT&T U-verse & Cox | Remote (US) | \$18/hr | Nov&nbsp;22 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/slkob4gn4/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/slkob4gn4/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
@@ -303,7 +302,6 @@
 | **Tidal Wave Auto Spa** | Junior Data Analyst | Thomaston, GA | \$65K to \$75K/yr | Nov&nbsp;9 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r0bm4hnpc/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r0bm4hnpc/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Trinity University** | Part-Time Faculty - Business Analytics 🎓 | San Antonio, TX |  | Nov&nbsp;8 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/qr2k31kjy/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/qr2k31kjy/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **HarbourVest** | Junior Quantitative Investment Engineer | Boston, MA (hybrid) | \$95K to \$105K/yr | Nov&nbsp;3 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/pjkxtc0ra/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/pjkxtc0ra/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Sperry Rail, Inc** | Data Analyst I | Olathe, KS |  | Nov&nbsp;3 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/p3lswj1v3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/p3lswj1v3/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
@@ -603,7 +601,6 @@
 | ↳ | Electrical Engineer I - New Grad (SEA) (R6107) | Seattle, WA |  | Nov&nbsp;3 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/rnh2sbs8y/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rnh2sbs8y/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Thorlabs** | Photonics Engineer I | Ann Arbor, MI | \$84K to \$100K/yr | Nov&nbsp;3 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/p5j4nroy3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/p5j4nroy3/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **CURIA** | Process Engineer I | Albuquerque, NM |  | Nov&nbsp;3 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/p4do6sccj/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/p4do6sccj/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Coherent Corp.** | Product Engineer – Optical Fiber Manufacturing (Contract) | East Granby, CT |  | Nov&nbsp;3 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/p3wjff68m/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/p3wjff68m/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
