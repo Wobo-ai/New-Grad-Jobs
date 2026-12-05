@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**577 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 4, 2026, 6:08 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**575 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 5, 2026, 12:50 am ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (197) · [AI and ML](#entry-level-ai-and-ml-jobs) (50) · [Data](#entry-level-data-jobs) (41) · [Security](#entry-level-security-jobs) (33) · [Product and design](#entry-level-product-and-design-jobs) (14) · [Hardware](#entry-level-hardware-jobs) (242) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (196) · [AI and ML](#entry-level-ai-and-ml-jobs) (50) · [Data](#entry-level-data-jobs) (41) · [Security](#entry-level-security-jobs) (33) · [Product and design](#entry-level-product-and-design-jobs) (13) · [Hardware](#entry-level-hardware-jobs) (242) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -57,7 +57,6 @@
 | **Niagara Bottling** | IT Developer I - SharePoint/Office 365 | Diamond Bar, CA | \$84K to \$122K/yr | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tsqw1ihmu/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tsqw1ihmu/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Jet Propulsion Laboratory** | Systems Engineer I (EDL) | Pasadena, CA | \$99K to \$119K/yr | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tnzsobqyq/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tnzsobqyq/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | ↳ | Robotics Systems Engineer I: Rover Planner | Pasadena, CA | \$102K to \$123K/yr | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tnzsls9f1/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tnzsls9f1/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Veradigm** | Associate Software Engineer | Raleigh, NC (hybrid) |  | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tguetsrz6/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tguetsrz6/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **RTX** | Software Engineer, DevSecOps Engineer I (Hybrid) | Aguadilla (hybrid) |  | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tj6w31ls5/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tj6w31ls5/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Northrop Grumman** | 2027 Associate Embedded Software Engineer - Roy UT <kbd>clearance</kbd> | Roy, UT | \$66K to \$99K/yr | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tgtthrcjx/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tgtthrcjx/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Motorola Solutions** | Software Test Engineer | Los Angeles, CA | \$36 to \$43/hr | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tn7tuo3gl/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tn7tuo3gl/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
@@ -375,7 +374,6 @@
 | **ŌURA** | Hardware Interaction Designer | San Francisco, CA (hybrid) | \$128K to \$150K/yr | Nov&nbsp;10 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r7062f0tn/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r7062f0tn/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **American Express** | Associate - Product Design | Phoenix, AZ (hybrid) |  | Nov&nbsp;7 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/q3w2adqlo/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/q3w2adqlo/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **TESO Life** | Product Design Associate (PT) | NY | \$22 to \$25/hr | Nov&nbsp;7 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/q34obcjf7/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/q34obcjf7/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Inktavo + OrderMyGear** | Associate Product Designer | Dallas, TX (remote) |  | Nov&nbsp;5 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/pkug5798c/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/pkug5798c/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
