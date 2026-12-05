@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**574 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 5, 2026, 2:47 am ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**578 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 5, 2026, 2:47 am ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (195) · [AI and ML](#entry-level-ai-and-ml-jobs) (50) · [Data](#entry-level-data-jobs) (40) · [Security](#entry-level-security-jobs) (35) · [Product and design](#entry-level-product-and-design-jobs) (13) · [Hardware](#entry-level-hardware-jobs) (241) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (197) · [AI and ML](#entry-level-ai-and-ml-jobs) (50) · [Data](#entry-level-data-jobs) (41) · [Security](#entry-level-security-jobs) (35) · [Product and design](#entry-level-product-and-design-jobs) (13) · [Hardware](#entry-level-hardware-jobs) (242) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -13,9 +13,11 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **Netic** | Software Engineer, Gap Year | San Francisco, CA |  | Dec&nbsp;4 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/u471ph3cu/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u471ph3cu/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Twitch** | Software Engineer I, Ads | San Francisco, CA | \$127K to \$185K/yr | Dec&nbsp;4 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/u1c6i37up/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u1c6i37up/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **SAIC** | Systems Engineer Associate <kbd>clearance</kbd> | Panama City Beach, FL |  | Dec&nbsp;4 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tzf0507iy/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tzf0507iy/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Trace3** | Cloud Engineer I | Denver, CO (hybrid) | \$85K to \$103K/yr | Dec&nbsp;3 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/u1sqnno9i/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u1sqnno9i/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
+| **Tandem Diabetes Care** | Software Test Engineer I (Systems Test) | Del Mar, CA (hybrid) | \$39 to \$49/hr | Dec&nbsp;3 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/u48x9uszt/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u48x9uszt/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **RTX** | Flight Controls Systems Engineer I (Onsite) | Cedar Rapids, IA | \$57K to \$109K/yr | Dec&nbsp;3 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tzhr6cx2g/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tzhr6cx2g/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **NIKE** | Software Engineer I | Beaverton, OR |  | Dec&nbsp;3 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/u1qpa10a9/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u1qpa10a9/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Citi** | Digital Android Software Engineer | Irving, TX (hybrid) | \$85K to \$118K/yr | Dec&nbsp;3 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tzqvxolbd/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tzqvxolbd/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
@@ -272,6 +274,7 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **Simeon Global Consulting** | Data Analytics Associate (Salesforce & Power Platform) | Tallahassee, FL |  | Dec&nbsp;5 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/u4j6nznly/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u4j6nznly/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **AbbVie** | Associate Data Engineer I | Mettawa, IL |  | Dec&nbsp;3 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/u1apy63qn/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u1apy63qn/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **University of Chicago** | Data Science Associate, Climate Institute | Chicago, IL | \$29 to \$33/hr | Dec&nbsp;3 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tzhd7se3l/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tzhd7se3l/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Security Benefit Business Services** | Associate Business Data Analyst | Topeka, KS (hybrid) |  | Dec&nbsp;3 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tv27ard8z/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tv27ard8z/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
@@ -381,6 +384,7 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **Zap Energy** | Associate Electrical Engineer | Everett, WA |  | Dec&nbsp;5 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/u4l6mhtxi/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u4l6mhtxi/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Arcadis** | Instrumentation and Controls Engineer | Phoenix, AZ (hybrid) | \$66K to \$98K/yr | Dec&nbsp;4 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/u2bw72jvb/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u2bw72jvb/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Zachry Group** | Mechanical Engineer I | Downers Grove, IL (hybrid) | \$75K to \$90K/yr | Dec&nbsp;4 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/u13ishwfg/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u13ishwfg/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **RR Donnelley** | Process Engineer (Entry-Level) | Houston, TX | \$64K to \$98K/yr | Dec&nbsp;4 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/u16cmadxh/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u16cmadxh/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
