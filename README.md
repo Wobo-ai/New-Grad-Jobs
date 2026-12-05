@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**574 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 5, 2026, 12:52 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**571 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 5, 2026, 1:52 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (196) · [AI and ML](#entry-level-ai-and-ml-jobs) (50) · [Data](#entry-level-data-jobs) (41) · [Security](#entry-level-security-jobs) (35) · [Product and design](#entry-level-product-and-design-jobs) (13) · [Hardware](#entry-level-hardware-jobs) (239) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (195) · [AI and ML](#entry-level-ai-and-ml-jobs) (50) · [Data](#entry-level-data-jobs) (41) · [Security](#entry-level-security-jobs) (35) · [Product and design](#entry-level-product-and-design-jobs) (13) · [Hardware](#entry-level-hardware-jobs) (237) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -208,7 +208,6 @@
 | **Qu Pos, Inc** | DevOps Engineer 1 | Remote (US) |  | Nov&nbsp;7 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/q2gaeeetz/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/q2gaeeetz/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Chewy** | Software Engineer I, Full Stack, Promotions | Boston, MA | \$98K to \$160K/yr | Nov&nbsp;5 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/s6034kgqr/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s6034kgqr/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Abbott** | Software Quality Engineer I | Sylmar, CA | \$74K to \$116K/yr | Nov&nbsp;5 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/q37yaehdp/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/q37yaehdp/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **StubHub** | Software Engineer I (New Grad) - Consumer Experience | New York City, NY (hybrid) | \$120K to \$150K/yr | Nov&nbsp;5 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/pz89m1u1f/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/pz89m1u1f/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
@@ -477,7 +476,6 @@
 | **RTX** | Hardware Program Quality Engineer I onsite in MA <kbd>clearance</kbd> | Woburn, MA | \$63K to \$120K/yr | Nov&nbsp;19 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/sekte74en/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sekte74en/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **NIKE** | Engineer I, Manufacturing Engineer Process Air, Air Manufacturing Innovation | St. Charles, MO |  | Nov&nbsp;19 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/scr5b57fm/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/scr5b57fm/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Lattice Semiconductor** | Junior BMC Firmware Engineer | Duluth, GA |  | Nov&nbsp;19 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/scshh3iq5/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/scshh3iq5/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **ABB** | Associate Project Engineer (Electrical) | NC |  | Nov&nbsp;19 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/sck7f6e12/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sck7f6e12/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Sopra Steria** | FPGA Verification Engineer (Entry Level) | Platteville, WI (remote) +1 |  | Nov&nbsp;19 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/sci80q2pr/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sci80q2pr/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **UL Solutions** | Entry-Level Electrical Engineer - Power | Northbrook, IL (hybrid) | \$65K to \$86K/yr | Nov&nbsp;19 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/s1amg4f8w/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s1amg4f8w/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Door Controls USA** | Mechanical Designer I | Ben Wheeler, TX |  | Nov&nbsp;19 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/rzs86v9j0/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rzs86v9j0/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
@@ -621,7 +619,6 @@
 | **Ultima Genomics** | Firmware Engineer I | Fremont, CA | \$95K to \$115K/yr | Nov&nbsp;5 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/pzi1lcrcc/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/pzi1lcrcc/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **SpaceX** | New Graduate Engineer, Mechanical - Satellites (Starlink) | Redmond, WA | \$100K to \$135K/yr | Nov&nbsp;5 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/pznmim87k/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/pznmim87k/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | ↳ | New Graduate Engineer, Electrical - Satellites (Starlink) | Redmond, WA | \$105K to \$145K/yr | Nov&nbsp;5 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/pznmh2wdk/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/pznmh2wdk/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Shield** | Electrical Engineer I, X-BAT (New Grad) | Seattle, WA |  | Nov&nbsp;5 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/rnh2uvnb9/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rnh2uvnb9/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
