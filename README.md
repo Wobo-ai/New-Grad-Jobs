@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**573 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 5, 2026, 4:42 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**573 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 5, 2026, 5:16 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (198) · [AI and ML](#entry-level-ai-and-ml-jobs) (52) · [Data](#entry-level-data-jobs) (40) · [Security](#entry-level-security-jobs) (35) · [Product and design](#entry-level-product-and-design-jobs) (12) · [Hardware](#entry-level-hardware-jobs) (236) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (199) · [AI and ML](#entry-level-ai-and-ml-jobs) (52) · [Data](#entry-level-data-jobs) (40) · [Security](#entry-level-security-jobs) (35) · [Product and design](#entry-level-product-and-design-jobs) (12) · [Hardware](#entry-level-hardware-jobs) (235) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -18,6 +18,7 @@
 | **Twitch** | Software Engineer I, Ads | San Francisco, CA | \$127K to \$185K/yr | Dec&nbsp;4 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/u1c6i37up/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u1c6i37up/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **SAIC** | Systems Engineer Associate <kbd>clearance</kbd> | Panama City Beach, FL |  | Dec&nbsp;4 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tzf0507iy/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tzf0507iy/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Trace3** | Cloud Engineer I | Denver, CO (hybrid) | \$85K to \$103K/yr | Dec&nbsp;3 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/u1sqnno9i/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u1sqnno9i/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
+| **TP-Link Systems** | Junior Embedded Software Engineer - Linux & Networking | Irvine, CA | \$100K to \$130K/yr | Dec&nbsp;3 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/u6lu0q9dp/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u6lu0q9dp/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Tandem Diabetes Care** | Software Test Engineer I (Systems Test) | Del Mar, CA (hybrid) | \$39 to \$49/hr | Dec&nbsp;3 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/u48x9uszt/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u48x9uszt/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **RTX** | Flight Controls Systems Engineer I (Onsite) | Cedar Rapids, IA | \$57K to \$109K/yr | Dec&nbsp;3 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tzhr6cx2g/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tzhr6cx2g/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Northwestern Mutual** | Associate Software Engineer | Milwaukee, WI | \$76K to \$113K/yr | Dec&nbsp;3 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/u4p0ufgak/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u4p0ufgak/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
@@ -620,7 +621,6 @@
 | **Cisco** | ASIC DFT Engineer I (Full Time) - United States | San Jose, CA (hybrid) | \$108K to \$157K/yr | Nov&nbsp;5 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/q2swz2mu4/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/q2swz2mu4/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **ChampionX** | Mechanical Engineer | Broken Arrow, OK |  | Nov&nbsp;5 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/q1arf1y4y/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/q1arf1y4y/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Amentum** | Early Career Spaceflight Hardware Propulsion Engineer | Houston, TX | from \$65K/yr | Nov&nbsp;5 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/q2pd4pyrf/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/q2pd4pyrf/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Ultima Genomics** | Firmware Engineer I | Fremont, CA | \$95K to \$115K/yr | Nov&nbsp;5 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/pzi1lcrcc/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/pzi1lcrcc/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
