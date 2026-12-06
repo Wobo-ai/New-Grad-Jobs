@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**566 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 5, 2026, 5:16 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**565 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 6, 2026, 12:52 am ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (197) · [AI and ML](#entry-level-ai-and-ml-jobs) (51) · [Data](#entry-level-data-jobs) (40) · [Security](#entry-level-security-jobs) (35) · [Product and design](#entry-level-product-and-design-jobs) (12) · [Hardware](#entry-level-hardware-jobs) (231) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (196) · [AI and ML](#entry-level-ai-and-ml-jobs) (51) · [Data](#entry-level-data-jobs) (40) · [Security](#entry-level-security-jobs) (35) · [Product and design](#entry-level-product-and-design-jobs) (12) · [Hardware](#entry-level-hardware-jobs) (231) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -173,7 +173,6 @@
 | **Self Financial** | Associate Software Engineer | Austin, TX (hybrid) |  | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/rc2gtapn8/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rc2gtapn8/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Karman Space & Defense** | Systems Engineer I | Seattle, WA | \$85K to \$110K/yr | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/shc2desdq/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/shc2desdq/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **SharkNinja** | Forward Deployed Engineer - Entry Level | Needham, MA | \$95K to \$125K/yr | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/rbk9952wx/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rbk9952wx/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **BNY** | 2027 BNY Analyst Program - Engineering (Developer) - New York, NY | New York City, NY (hybrid) | \$52K to \$110K/yr | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r74y1sodt/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r74y1sodt/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Fortinet** | Jr. Software QA Engineer | Union City, CA | \$88K to \$125K/yr | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r6u60w25t/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r6u60w25t/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | ↳ | Early Careers: Software Development Engineer | Sunnyvale, CA | \$134K to \$220K/yr | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r6tl83pj2/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r6tl83pj2/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | ↳ | Early Careers: Software Engineer – Cloud Platform (FortiSIEM) | Santa Clara, CA (hybrid) | \$110K to \$180K/yr | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r6t9eoskw/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r6t9eoskw/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
