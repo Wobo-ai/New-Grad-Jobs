@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**551 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 7, 2026, 3:13 am ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**550 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 7, 2026, 12:53 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (193) · [AI and ML](#entry-level-ai-and-ml-jobs) (49) · [Data](#entry-level-data-jobs) (40) · [Security](#entry-level-security-jobs) (33) · [Product and design](#entry-level-product-and-design-jobs) (12) · [Hardware](#entry-level-hardware-jobs) (224) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (192) · [AI and ML](#entry-level-ai-and-ml-jobs) (49) · [Data](#entry-level-data-jobs) (40) · [Security](#entry-level-security-jobs) (33) · [Product and design](#entry-level-product-and-design-jobs) (12) · [Hardware](#entry-level-hardware-jobs) (224) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -142,7 +142,6 @@
 | **The New School** | Front End Developer & UI/UX Designer - Student Assistant Specialist | New York City, NY | \$16 to \$21/hr | Nov&nbsp;15 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/rupzf2svs/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rupzf2svs/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **SOLV Energy** | SCADA Systems Engineer I | Bend, OR | \$74K to \$92K/yr | Nov&nbsp;15 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/rujbs5fue/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rujbs5fue/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **CAE** | Software Engineer <kbd>clearance</kbd> | Wright-Patterson AFB, OH |  | Nov&nbsp;15 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/ruk6oy5ch/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ruk6oy5ch/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Boeing** | Optical Systems Engineer (Entry Level) - Millennium Space Systems <kbd>clearance</kbd> | El Segundo, CA | \$71K to \$104K/yr | Nov&nbsp;15 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/rtvfq332u/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rtvfq332u/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Aretum** | Junior Web Developer/Engineer - Contingent | McLean, VA (remote) | \$75K to \$100K/yr | Nov&nbsp;14 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/rijstjxra/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rijstjxra/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Zoox** | Contract Student Worker - Software Engineer (40hrs/wk) | Foster City, CA | \$30/hr | Nov&nbsp;13 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/s1htsft16/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s1htsft16/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **K Group Companies** | Systems Engineer 1 | Grand Rapids, MI |  | Nov&nbsp;13 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/rj977k09e/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rj977k09e/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
