@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**558 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 6, 2026, 3:05 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**556 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 7, 2026, 12:50 am ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (194) · [AI and ML](#entry-level-ai-and-ml-jobs) (51) · [Data](#entry-level-data-jobs) (40) · [Security](#entry-level-security-jobs) (34) · [Product and design](#entry-level-product-and-design-jobs) (13) · [Hardware](#entry-level-hardware-jobs) (226) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (193) · [AI and ML](#entry-level-ai-and-ml-jobs) (51) · [Data](#entry-level-data-jobs) (40) · [Security](#entry-level-security-jobs) (34) · [Product and design](#entry-level-product-and-design-jobs) (13) · [Hardware](#entry-level-hardware-jobs) (225) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -206,7 +206,6 @@
 | **CSI** | Software Engineer I – C#/.NET \| Hybrid – Paducah, KY | Paducah, KY (hybrid) |  | Nov&nbsp;9 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/s4jpqhlp0/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s4jpqhlp0/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **AnaVation** | Junior Mobile Device RE and Software Engineer – HYBRID! <kbd>clearance</kbd> | Lorton, VA (hybrid) |  | Nov&nbsp;9 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/qwhm427c9/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/qwhm427c9/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Old Republic Title** | Associate Developer - C#/.NET | Orlando, FL (hybrid) |  | Nov&nbsp;8 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/qtc0ga87w/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/qtc0ga87w/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Qu Pos, Inc** | DevOps Engineer 1 | Remote (US) |  | Nov&nbsp;7 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/q2gaeeetz/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/q2gaeeetz/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
@@ -531,7 +530,6 @@
 | **Farnsworth Group** | Electrical Engineering Associate - Entry Level | St. Louis, MO (hybrid) |  | Nov&nbsp;12 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/rfpxemw3a/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rfpxemw3a/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Observable Space** | Mechanical Engineer - New Graduate 2027 | Los Angeles, CA |  | Nov&nbsp;12 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/s4febeujh/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s4febeujh/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Strategic HR Client** | Field Service Controls Engineer | Cincinnati, OH |  | Nov&nbsp;12 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/rftsksnao/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rftsksnao/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **AECOM** | Entry-Level Electrical Engineer | Atlanta, GA |  | Nov&nbsp;12 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/rg2zfmof5/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rg2zfmof5/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Zachry Group** | Electrical Engineer I | Charlotte, NC (hybrid) +4 |  | Nov&nbsp;12 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/rbkmhawr5/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rbkmhawr5/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Thorlabs** | Mechanical Engineer I | Lafayette, CO | \$84K to \$100K/yr | Nov&nbsp;12 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/rbarezdxj/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rbarezdxj/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Barrick Mining Corporation** | Cortez - Electrical Engineer I | NV |  | Nov&nbsp;12 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/rb5lfkync/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rb5lfkync/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
