@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**559 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 6, 2026, 3:05 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**558 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 6, 2026, 3:05 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (194) · [AI and ML](#entry-level-ai-and-ml-jobs) (51) · [Data](#entry-level-data-jobs) (40) · [Security](#entry-level-security-jobs) (34) · [Product and design](#entry-level-product-and-design-jobs) (13) · [Hardware](#entry-level-hardware-jobs) (227) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (194) · [AI and ML](#entry-level-ai-and-ml-jobs) (51) · [Data](#entry-level-data-jobs) (40) · [Security](#entry-level-security-jobs) (34) · [Product and design](#entry-level-product-and-design-jobs) (13) · [Hardware](#entry-level-hardware-jobs) (226) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -606,7 +606,6 @@
 | **Sierra Nevada Corporation** | Electrical Engineer I <kbd>clearance</kbd> | Lone Tree, CO (hybrid) | \$75K to \$103K/yr | Nov&nbsp;8 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/qzursk4z1/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/qzursk4z1/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Grand Valley State University** | Assistant Professor - Mechanical and Manufacturing Engineering 🎓 | Grand Rapids, MI | \$90K/yr | Nov&nbsp;8 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/qy4vochic/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/qy4vochic/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **SRC, Inc** | Electronic Warfare Engineer <kbd>clearance</kbd> | San Antonio, TX | \$66K to \$78K/yr | Nov&nbsp;7 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/q2y4idaku/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/q2y4idaku/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Subsense** | Electrical Engineer, Hardware | Mountain View, CA |  | Nov&nbsp;6 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/s4xf9rxr7/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s4xf9rxr7/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
