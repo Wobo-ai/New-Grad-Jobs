@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**556 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 7, 2026, 12:50 am ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**553 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 7, 2026, 1:51 am ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (193) · [AI and ML](#entry-level-ai-and-ml-jobs) (51) · [Data](#entry-level-data-jobs) (40) · [Security](#entry-level-security-jobs) (34) · [Product and design](#entry-level-product-and-design-jobs) (13) · [Hardware](#entry-level-hardware-jobs) (225) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (193) · [AI and ML](#entry-level-ai-and-ml-jobs) (51) · [Data](#entry-level-data-jobs) (40) · [Security](#entry-level-security-jobs) (33) · [Product and design](#entry-level-product-and-design-jobs) (12) · [Hardware](#entry-level-hardware-jobs) (224) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -13,6 +13,7 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **Vals AI** | Platform Engineer (Early Career) | San Francisco, CA |  | Dec&nbsp;6 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/ub1xmdc79/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ub1xmdc79/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Amentum** | Part-time C/C++ GUI Developer | Houston, TX | from \$62K/yr | Dec&nbsp;4 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/u7u2q65rq/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u7u2q65rq/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Netic** | Software Engineer, Gap Year | San Francisco, CA |  | Dec&nbsp;4 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/u471ph3cu/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u471ph3cu/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **ClearEdge** | Software Engineer I <kbd>clearance</kbd> | Annapolis Junction, MD (hybrid) |  | Dec&nbsp;4 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/u525mtvp0/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u525mtvp0/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
@@ -147,7 +148,6 @@
 | **K Group Companies** | Systems Engineer 1 | Grand Rapids, MI |  | Nov&nbsp;13 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/rj977k09e/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rj977k09e/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Oracle** | Site Reliability Engineer - OCI (Start Date: Feb 2027) | Nashville, TN | \$59K to \$118K/yr | Nov&nbsp;13 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/rex0qbodg/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rex0qbodg/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Shield** | Engineer I, Software - New Grad - 6531 <kbd>clearance</kbd> | Arlington, VA |  | Nov&nbsp;13 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/rnh3prgq0/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rnh3prgq0/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **U.S. Bank** | Software Engineer 1 (Java, Spring Boot, APIs) | Hopkins, MN | \$93K to \$109K/yr | Nov&nbsp;12 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/rjippqcti/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rjippqcti/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Sierra Nevada Corporation** | Software Engineer I <kbd>clearance</kbd> | Lone Tree, CO (hybrid) | \$86K to \$118K/yr | Nov&nbsp;12 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/rgpeda7sg/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rgpeda7sg/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Nightwing** | Junior Software Engineer (SWE0) <kbd>clearance</kbd> | Annapolis Junction, MD | \$55K to \$106K/yr | Nov&nbsp;12 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/s2ydvpc9f/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s2ydvpc9f/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Cone Health** | Analytic Developer | Market Street - 4411 (remote) |  | Nov&nbsp;12 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/s60yod1gb/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s60yod1gb/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
@@ -351,7 +351,6 @@
 | **Zachry Group** | Cyber Security Specialist I | Stonington, CT |  | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r5qiqnvmy/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r5qiqnvmy/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **University of Tulsa - Student** | Workstudy Cyber Studies-Pulliam | Tulsa, OK |  | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r34wqqv8l/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r34wqqv8l/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Anduril Industries** | 2027 New Grad Information Security Engineer | Costa Mesa, CA | \$88K to \$117K/yr | Nov&nbsp;10 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r6xa6q2v8/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r6xa6q2v8/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Varonis** | Junior Security Analyst - 2nd Shift | Hybrid |  | Nov&nbsp;7 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/q33xgxwwc/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/q33xgxwwc/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
@@ -371,7 +370,6 @@
 | **ZAH Group** | Klein Leadership Program - Product Management | Mansfield, TX |  | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r441j3434/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r441j3434/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Bask Health** | Associate Product Manager, New Grad | United States |  | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r34p3ijkl/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r34p3ijkl/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **ŌURA** | Hardware Interaction Designer | San Francisco, CA (hybrid) | \$128K to \$150K/yr | Nov&nbsp;10 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r7062f0tn/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r7062f0tn/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **American Express** | Associate - Product Design | Phoenix, AZ (hybrid) |  | Nov&nbsp;7 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/q3w2adqlo/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/q3w2adqlo/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
@@ -603,7 +601,6 @@
 | **TTM Technologies, Inc.** | Electrical Design Engineer I <kbd>clearance</kbd> | Farmingdale, NY | \$88K to \$147K/yr | Nov&nbsp;8 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/qyy35y154/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/qyy35y154/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Sierra Nevada Corporation** | Electrical Engineer I <kbd>clearance</kbd> | Lone Tree, CO (hybrid) | \$75K to \$103K/yr | Nov&nbsp;8 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/qzursk4z1/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/qzursk4z1/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Grand Valley State University** | Assistant Professor - Mechanical and Manufacturing Engineering 🎓 | Grand Rapids, MI | \$90K/yr | Nov&nbsp;8 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/qy4vochic/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/qy4vochic/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **SRC, Inc** | Electronic Warfare Engineer <kbd>clearance</kbd> | San Antonio, TX | \$66K to \$78K/yr | Nov&nbsp;7 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/q2y4idaku/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/q2y4idaku/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
