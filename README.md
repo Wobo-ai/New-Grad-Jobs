@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**549 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 7, 2026, 3:51 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**551 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 7, 2026, 4:29 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (193) · [AI and ML](#entry-level-ai-and-ml-jobs) (49) · [Data](#entry-level-data-jobs) (39) · [Security](#entry-level-security-jobs) (33) · [Product and design](#entry-level-product-and-design-jobs) (12) · [Hardware](#entry-level-hardware-jobs) (223) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (193) · [AI and ML](#entry-level-ai-and-ml-jobs) (49) · [Data](#entry-level-data-jobs) (39) · [Security](#entry-level-security-jobs) (33) · [Product and design](#entry-level-product-and-design-jobs) (12) · [Hardware](#entry-level-hardware-jobs) (225) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -375,6 +375,8 @@
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | **Cummins All Functions** | Mechanical Engineering Technical Support Specialist - OCU - Technical - 2nd Shift | Seymour, IN |  | Dec&nbsp;7 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/uetm9jye3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uetm9jye3/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
+| **Rocket Lab Corporation** | Avionics Test Engineer I | Long Beach, CA | \$68K to \$94K/yr | Dec&nbsp;7 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/uf9bj6el4/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uf9bj6el4/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
+| **IMEG** | Electrical Engineering New Grad \| Columbia, SC | Columbia, SC |  | Dec&nbsp;6 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/uf88ja2iu/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uf88ja2iu/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Zap Energy** | Associate Electrical Engineer | Everett, WA |  | Dec&nbsp;5 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/u4l6mhtxi/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u4l6mhtxi/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Arcadis** | Instrumentation and Controls Engineer | Phoenix, AZ (hybrid) | \$66K to \$98K/yr | Dec&nbsp;4 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/u2bw72jvb/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u2bw72jvb/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Zachry Group** | Mechanical Engineer I | Downers Grove, IL (hybrid) | \$75K to \$90K/yr | Dec&nbsp;4 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/u13ishwfg/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u13ishwfg/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
