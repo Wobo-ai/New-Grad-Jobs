@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**551 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 7, 2026, 2:53 am ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**552 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 7, 2026, 3:13 am ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (192) · [AI and ML](#entry-level-ai-and-ml-jobs) (50) · [Data](#entry-level-data-jobs) (40) · [Security](#entry-level-security-jobs) (33) · [Product and design](#entry-level-product-and-design-jobs) (12) · [Hardware](#entry-level-hardware-jobs) (224) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (193) · [AI and ML](#entry-level-ai-and-ml-jobs) (50) · [Data](#entry-level-data-jobs) (40) · [Security](#entry-level-security-jobs) (33) · [Product and design](#entry-level-product-and-design-jobs) (12) · [Hardware](#entry-level-hardware-jobs) (224) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -13,6 +13,7 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **Shield** | Engineer I, Software Integration - New Grad - 6214 | Arlington, VA |  | Dec&nbsp;7 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/ucmi5afi7/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ucmi5afi7/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Vals AI** | Platform Engineer (Early Career) | San Francisco, CA |  | Dec&nbsp;6 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/ub1xmdc79/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ub1xmdc79/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Amentum** | Part-time C/C++ GUI Developer | Houston, TX | from \$62K/yr | Dec&nbsp;4 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/u7u2q65rq/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u7u2q65rq/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Netic** | Software Engineer, Gap Year | San Francisco, CA |  | Dec&nbsp;4 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/u471ph3cu/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u471ph3cu/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
