@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**563 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 8, 2026, 3:49 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**567 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 8, 2026, 3:49 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (197) · [AI and ML](#entry-level-ai-and-ml-jobs) (51) · [Data](#entry-level-data-jobs) (41) · [Security](#entry-level-security-jobs) (34) · [Product and design](#entry-level-product-and-design-jobs) (12) · [Hardware](#entry-level-hardware-jobs) (228) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (200) · [AI and ML](#entry-level-ai-and-ml-jobs) (51) · [Data](#entry-level-data-jobs) (41) · [Security](#entry-level-security-jobs) (34) · [Product and design](#entry-level-product-and-design-jobs) (12) · [Hardware](#entry-level-hardware-jobs) (229) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -13,6 +13,9 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **HoneywellCareerSite-2** | Avionics Systems Engineer I | Phoenix, AZ |  | Dec&nbsp;8 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/ukk9y7snd/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ukk9y7snd/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
+| **Rocket Lab Corporation** | Flight Software Engineer I | Littleton, CO | \$81K to \$112K/yr | Dec&nbsp;8 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/ukfxp8u15/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ukfxp8u15/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
+| **MetroStar** | Associate Software Engineer (6932) | Reston, VA (hybrid) | \$80K to \$85K/yr | Dec&nbsp;8 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/ukgdl9qy3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ukgdl9qy3/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Search Jobs - Uber Careers - Cloud Sign In** | Software Engineer I - AV Labs - Platform | Sunnyvale, CA | \$153K to \$161K/yr | Dec&nbsp;8 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/uij82q9ss/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uij82q9ss/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **ION Group** | Software Developer, 2027 Leadership Development Program, Houston | Houston, TX |  | Dec&nbsp;8 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/uke6xhx8x/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uke6xhx8x/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Dell Karriere** | ISG Software Engineer 1 | Hopkinton, MA | \$96K to \$132K/yr | Dec&nbsp;8 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/uhot2l1zs/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uhot2l1zs/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
@@ -383,6 +386,7 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **HoneywellCareerSite-2** | Process Engineer I | San Jose, CA | \$83K to \$104K/yr | Dec&nbsp;8 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/ukkafp7a3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ukkafp7a3/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Zachry Group** | Engineer I Mechanical | Omaha, NE +3 |  | Dec&nbsp;8 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/uk70ulnqc/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uk70ulnqc/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **WSP** | Early Career Electrical Engineer - Buildings | Tempe, AZ | \$64K to \$88K/yr | Dec&nbsp;8 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/ugvmo9lo2/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ugvmo9lo2/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Honeywell** | Mechanical Design Engineer I | Muncie, DE (hybrid) |  | Dec&nbsp;8 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/ughq4mhqs/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ughq4mhqs/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
