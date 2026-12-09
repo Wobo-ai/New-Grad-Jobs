@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**577 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 9, 2026, 4:30 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**579 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 9, 2026, 4:30 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (203) · [AI and ML](#entry-level-ai-and-ml-jobs) (50) · [Data](#entry-level-data-jobs) (41) · [Security](#entry-level-security-jobs) (36) · [Product and design](#entry-level-product-and-design-jobs) (13) · [Hardware](#entry-level-hardware-jobs) (234) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (204) · [AI and ML](#entry-level-ai-and-ml-jobs) (50) · [Data](#entry-level-data-jobs) (41) · [Security](#entry-level-security-jobs) (36) · [Product and design](#entry-level-product-and-design-jobs) (13) · [Hardware](#entry-level-hardware-jobs) (235) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -13,6 +13,7 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **HoneywellCareerSite-2** | Aerospace Systems Engineer I | Tempe, AZ (hybrid) |  | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/upwwhh8dn/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/upwwhh8dn/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **SixGen, Inc.** | Journeyman/Junior CNO software developer <kbd>clearance</kbd> | Columbia, MD |  | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/uppvyglz9/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uppvyglz9/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Quantum Space** | Flight Software Engineer I | Rockville, MD |  | Dec&nbsp;8 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/ul4f2gcmy/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ul4f2gcmy/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **GRVTY** | Junior Software Engineer <kbd>clearance</kbd> | Sterling, VA +2 | \$73K to \$123K/yr | Dec&nbsp;8 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/uprjuo1wp/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uprjuo1wp/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
@@ -391,6 +392,7 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **HoneywellCareerSite-2** | Hardware EEE Component Engineer I | Phoenix, AZ (hybrid) |  | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/upwwfuner/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/upwwfuner/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Karman Space & Defense** | Material and Process Engineer I <kbd>clearance</kbd> | Seattle, WA | \$93K to \$110K/yr | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/upr9schkm/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/upr9schkm/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **TURBOCAM International** | Entry-Level Mechanical Engineering Opportunities (2027 Graduates) | Barrington, NH |  | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/unppfcwnx/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/unppfcwnx/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Personnel Strategies** | Manufacturing Engineer - Entry Level | Columbus, OH +2 |  | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/unm0rbmzi/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/unm0rbmzi/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
