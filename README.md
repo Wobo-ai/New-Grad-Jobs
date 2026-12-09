@@ -5,7 +5,7 @@
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (204) · [AI and ML](#entry-level-ai-and-ml-jobs) (50) · [Data](#entry-level-data-jobs) (41) · [Security](#entry-level-security-jobs) (36) · [Product and design](#entry-level-product-and-design-jobs) (13) · [Hardware](#entry-level-hardware-jobs) (235) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (205) · [AI and ML](#entry-level-ai-and-ml-jobs) (49) · [Data](#entry-level-data-jobs) (41) · [Security](#entry-level-security-jobs) (36) · [Product and design](#entry-level-product-and-design-jobs) (13) · [Hardware](#entry-level-hardware-jobs) (235) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -15,6 +15,7 @@
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | **HoneywellCareerSite-2** | Aerospace Systems Engineer I | Tempe, AZ (hybrid) |  | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/upwwhh8dn/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/upwwhh8dn/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **SixGen, Inc.** | Journeyman/Junior CNO software developer <kbd>clearance</kbd> | Columbia, MD |  | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/uppvyglz9/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uppvyglz9/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
+| **SharkNinja** | Associate Product Developer - Indoor Heated | Needham, MA | \$64K to \$80K/yr | Dec&nbsp;8 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/upcyo73fu/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/upcyo73fu/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Quantum Space** | Flight Software Engineer I | Rockville, MD |  | Dec&nbsp;8 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/ul4f2gcmy/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ul4f2gcmy/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **GRVTY** | Junior Software Engineer <kbd>clearance</kbd> | Sterling, VA +2 | \$73K to \$123K/yr | Dec&nbsp;8 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/uprjuo1wp/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uprjuo1wp/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | ↳ | SIGINT Systems Engineer - Junior <kbd>clearance</kbd> | Denver, CO | \$114K to \$146K/yr | Dec&nbsp;8 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/ukgzl26rd/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ukgzl26rd/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
@@ -273,7 +274,6 @@
 | ↳ | AI Test Engineer | Santa Clara, CA | \$100K to \$140K/yr | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r6szanmjo/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r6szanmjo/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Ajaia** | Junior AI Engineer | New York City, NY (remote) | \$10K/yr | Nov&nbsp;10 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/qudoa4w8b/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/qudoa4w8b/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Salesforce** | AI Labs Rotational Fellowship, Emerging Talent | San Francisco, CA | \$114K to \$136K/yr | Nov&nbsp;9 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r52ziq334/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r52ziq334/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **EliseAI** | Junior Research Scientist 🎓 | San Francisco, CA | \$150K to \$230K/yr | Nov&nbsp;9 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r0sdzc1ml/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r0sdzc1ml/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
