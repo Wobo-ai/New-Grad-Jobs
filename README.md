@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**576 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 8, 2026, 3:49 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**570 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 8, 2026, 3:49 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (204) · [AI and ML](#entry-level-ai-and-ml-jobs) (52) · [Data](#entry-level-data-jobs) (43) · [Security](#entry-level-security-jobs) (34) · [Product and design](#entry-level-product-and-design-jobs) (12) · [Hardware](#entry-level-hardware-jobs) (231) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (203) · [AI and ML](#entry-level-ai-and-ml-jobs) (51) · [Data](#entry-level-data-jobs) (42) · [Security](#entry-level-security-jobs) (34) · [Product and design](#entry-level-product-and-design-jobs) (12) · [Hardware](#entry-level-hardware-jobs) (228) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -216,7 +216,6 @@
 | **Credence** | Junior SAP ABAP Developer <kbd>clearance</kbd> | McLean, VA | \$100K to \$130K/yr | Nov&nbsp;10 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/queqehfvj/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/queqehfvj/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **CSI** | Software Engineer I – C#/.NET \| Hybrid – Paducah, KY | Paducah, KY (hybrid) |  | Nov&nbsp;9 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/s4jpqhlp0/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s4jpqhlp0/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **AnaVation** | Junior Mobile Device RE and Software Engineer – HYBRID! <kbd>clearance</kbd> | Lorton, VA (hybrid) |  | Nov&nbsp;9 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/qwhm427c9/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/qwhm427c9/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Old Republic Title** | Associate Developer - C#/.NET | Orlando, FL (hybrid) |  | Nov&nbsp;8 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/qtc0ga87w/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/qtc0ga87w/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
@@ -275,7 +274,6 @@
 | **Salesforce** | AI Labs Rotational Fellowship, Emerging Talent | San Francisco, CA | \$114K to \$136K/yr | Nov&nbsp;9 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r52ziq334/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r52ziq334/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **EliseAI** | Junior Research Scientist 🎓 | San Francisco, CA | \$150K to \$230K/yr | Nov&nbsp;9 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r0sdzc1ml/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r0sdzc1ml/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Netholabs** | Junior AI/ML Engineer | San Francisco, CA |  | Nov&nbsp;9 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/s5veyga13/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s5veyga13/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Stoneridge** | Junior AI Specialist | Novi, MI |  | Nov&nbsp;8 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/qrj0vs3iy/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/qrj0vs3iy/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
@@ -297,7 +295,6 @@
 | **Marcus Thomas** | Associate Data Engineer (Cleveland, OH \| Hybrid) | Warrensville Heights, OH |  | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tqz52rwga/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tqz52rwga/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Resultant** | Junior Data Engineer - Databricks | Indianapolis, IN |  | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tqhs8kfbz/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tqhs8kfbz/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **ENSCO, Inc.** | Junior Scientific Data Analyst <kbd>clearance</kbd> | Melbourne, FL | \$66K to \$108K/yr | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tqa6wquy4/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tqa6wquy4/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Providence** | Data Engineer I IS - Remote | Napa, CA (remote) | \$45 to \$82/hr | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tl3qxjgs9/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tl3qxjgs9/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Yale University** | Data Scientist 1 🎓 | CT (hybrid) | \$68K to \$121K/yr | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tqx82ym20/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tqx82ym20/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Cone Health** | Cone Health HeartCare Data Analyst | NC |  | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/trayge01u/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/trayge01u/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Cedars-Sinai** | Research Associate Data Scientist - Levy Lab - Digital Pathology | Los Angeles, CA |  | Nov&nbsp;25 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/sujfieln2/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sujfieln2/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
@@ -621,9 +618,6 @@
 | **Amentum** | Jr. Electrical Engineer <kbd>clearance</kbd> | Hanover, MD | \$75K to \$90K/yr | Nov&nbsp;9 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r1ov2mcgf/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r1ov2mcgf/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | ↳ | Entry Level Electrical Engineer <kbd>clearance</kbd> | Crane, IN | \$65K to \$80K/yr | Nov&nbsp;9 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r1ouw9u8v/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r1ouw9u8v/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Rocket Lab Corporation** | Manufacturing Engineer I - Propulsion | Long Beach, CA | \$82K to \$103K/yr | Nov&nbsp;9 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/qxqukfuml/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/qxqukfuml/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **TTM Technologies, Inc.** | Electrical Design Engineer I <kbd>clearance</kbd> | Farmingdale, NY | \$88K to \$147K/yr | Nov&nbsp;8 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/qyy35y154/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/qyy35y154/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Sierra Nevada Corporation** | Electrical Engineer I <kbd>clearance</kbd> | Lone Tree, CO (hybrid) | \$75K to \$103K/yr | Nov&nbsp;8 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/qzursk4z1/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/qzursk4z1/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Grand Valley State University** | Assistant Professor - Mechanical and Manufacturing Engineering 🎓 | Grand Rapids, MI | \$90K/yr | Nov&nbsp;8 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/qy4vochic/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/qy4vochic/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
