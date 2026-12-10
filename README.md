@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**579 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 9, 2026, 4:30 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**576 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 9, 2026, 4:30 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (205) · [AI and ML](#entry-level-ai-and-ml-jobs) (49) · [Data](#entry-level-data-jobs) (41) · [Security](#entry-level-security-jobs) (36) · [Product and design](#entry-level-product-and-design-jobs) (13) · [Hardware](#entry-level-hardware-jobs) (235) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (206) · [AI and ML](#entry-level-ai-and-ml-jobs) (48) · [Data](#entry-level-data-jobs) (41) · [Security](#entry-level-security-jobs) (36) · [Product and design](#entry-level-product-and-design-jobs) (13) · [Hardware](#entry-level-hardware-jobs) (232) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -14,6 +14,8 @@
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | **HoneywellCareerSite-2** | Aerospace Systems Engineer I | Tempe, AZ (hybrid) |  | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/upwwhh8dn/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/upwwhh8dn/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
+| **Sinclair Broadcast Group** | Associate Engineer, Software Development | Seattle, WA (hybrid) | \$92K/yr | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/uoj4wzl2u/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uoj4wzl2u/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
+| **HireHawk** | Junior Backend Software Engineer (Remote) \| United States | Portland, OR (remote) |  | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/uoi1mslqf/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uoi1mslqf/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **SixGen, Inc.** | Journeyman/Junior CNO software developer <kbd>clearance</kbd> | Columbia, MD |  | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/uppvyglz9/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uppvyglz9/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **SharkNinja** | Associate Product Developer - Indoor Heated | Needham, MA | \$64K to \$80K/yr | Dec&nbsp;8 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/upcyo73fu/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/upcyo73fu/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Quantum Space** | Flight Software Engineer I | Rockville, MD |  | Dec&nbsp;8 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/ul4f2gcmy/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ul4f2gcmy/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
@@ -217,7 +219,6 @@
 | **Western Digital** | Software Engineer | San Jose, CA |  | Nov&nbsp;10 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r5vmk5tkf/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r5vmk5tkf/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Spring Venture Group** | DevOps Engineer I | Kansas City, MO |  | Nov&nbsp;10 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/s539y5sxw/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s539y5sxw/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Credence** | Junior SAP ABAP Developer <kbd>clearance</kbd> | McLean, VA | \$100K to \$130K/yr | Nov&nbsp;10 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/queqehfvj/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/queqehfvj/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **CSI** | Software Engineer I – C#/.NET \| Hybrid – Paducah, KY | Paducah, KY (hybrid) |  | Nov&nbsp;9 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/s4jpqhlp0/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s4jpqhlp0/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
@@ -273,7 +274,6 @@
 | **Fortinet** | Early Careers: AI Automation Engineer | Sunnyvale, CA | \$110K to \$170K/yr | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r6u6n0e7k/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r6u6n0e7k/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | ↳ | AI Test Engineer | Santa Clara, CA | \$100K to \$140K/yr | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r6szanmjo/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r6szanmjo/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Ajaia** | Junior AI Engineer | New York City, NY (remote) | \$10K/yr | Nov&nbsp;10 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/qudoa4w8b/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/qudoa4w8b/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Salesforce** | AI Labs Rotational Fellowship, Emerging Talent | San Francisco, CA | \$114K to \$136K/yr | Nov&nbsp;9 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r52ziq334/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r52ziq334/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
@@ -283,6 +283,7 @@
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | **Meridian Counseling** | Junior Data Analyst | Salt Lake City, UT (hybrid) |  | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/unuhauqnb/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/unuhauqnb/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Auto Club Enterprises** | Entry Level Data Scientist | Costa Mesa, CA (hybrid) | \$33 to \$45/hr | Dec&nbsp;8 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/uo29rz085/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uo29rz085/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
+| **Datalab USA** | Programmer Analyst - Marketing Analytics (entry-level data scientist) | Germantown, MD (hybrid) |  | Dec&nbsp;8 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/uoj6ctjke/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uoj6ctjke/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Thorlabs** | Analytics Engineer I | Newton, NJ | \$85K to \$90K/yr | Dec&nbsp;8 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/ukp2qjjka/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ukp2qjjka/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **WSP** | Early Professional, Data Science | San Francisco, CA | \$72K to \$91K/yr | Dec&nbsp;8 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/ugvm465gg/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ugvm465gg/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **PNC** | Data, Modeling, and Analytics Development Program Analyst/Associate | East Brunswick, NJ | \$39K to \$127K/yr | Dec&nbsp;7 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/uj1juv26z/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uj1juv26z/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
@@ -321,7 +322,6 @@
 | **Formosa Plastics** | DATA ANALYST I | Livingston, NJ |  | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r3vch6hm5/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r3vch6hm5/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **National Center for Missing & Exploited Children** | Analyst 1, Missing Child Data Analytics | Alexandria, VA |  | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r3hze6mdg/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r3hze6mdg/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **EXL** | Associate - Data Scientist | Hybrid |  | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r1n2bpdf5/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r1n2bpdf5/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Tidal Wave Auto Spa** | Junior Data Analyst | Thomaston, GA | \$65K to \$75K/yr | Nov&nbsp;9 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r0bm4hnpc/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r0bm4hnpc/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
@@ -329,6 +329,7 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **National Center for Missing & Exploited Children** | Analyst 1, CyberTipline | Alexandria, VA +1 |  | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/uolj7iqt3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uolj7iqt3/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **RSA Security** | Cyber Security Analyst I | Remote (US) |  | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/unvwlwmr8/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/unvwlwmr8/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Blue Origin** | Cyber Defense Analyst <kbd>clearance</kbd> | Denver, CO | \$75K to \$104K/yr | Dec&nbsp;7 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/umkyj8kog/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/umkyj8kog/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **SouthState** | Cybersecurity Engineer I | Remote (US) | \$87K to \$139K/yr | Dec&nbsp;6 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/ufmfiurye/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ufmfiurye/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
@@ -339,7 +340,6 @@
 | ↳ | Cyber Watch Analyst 1, Day Shift - Weekends | Remote (US) |  | Dec&nbsp;4 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/u3irrsbjd/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u3irrsbjd/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Booz Allen** | Cybersecurity Test Engineer, Junior <kbd>clearance</kbd> | Rome, NY | \$55K to \$126K/yr | Dec&nbsp;3 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/u4uwh8ozw/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u4uwh8ozw/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Surgery Partners** | Associate Security Engineer | Brentwood, TN (hybrid) |  | Dec&nbsp;3 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/u1ehsom4x/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u1ehsom4x/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **National Center for Missing & Exploited Children** | Analyst 1, CyberTipline | Alexandria, VA +1 |  | Dec&nbsp;3 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tv21wup5m/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tv21wup5m/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **SAIC** | Cybersecurity Assessor | Oklahoma City, OK |  | Dec&nbsp;3 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/ttzqo6gl3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ttzqo6gl3/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **The Home Depot** | Cybersecurity Analyst - PII Compliance (Remote) | Remote (US) | \$80K to \$120K/yr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tykir8r2h/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tykir8r2h/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Booz Allen** | Cybersecurity Analyst, Junior <kbd>clearance</kbd> | Rome, NY | \$53K to \$108K/yr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tz5xeqb5p/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tz5xeqb5p/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
@@ -624,9 +624,6 @@
 | **Catalent** | Process Engineer I | Greenville, NC |  | Nov&nbsp;10 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r91ck8w8g/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r91ck8w8g/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **LotusWorks** | Junior Mechanical Field Engineer | New Albany, OH |  | Nov&nbsp;10 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r6u9c6oy4/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r6u9c6oy4/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | ↳ | Junior Electrical Field Engineer | New Albany, OH |  | Nov&nbsp;10 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r6u9bx0nw/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r6u9bx0nw/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Terex Corporation** | Engineer I Mechanical | Ocala, FL |  | Nov&nbsp;9 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r7r79ed1u/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r7r79ed1u/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Amentum** | Jr. Electrical Engineer <kbd>clearance</kbd> | Hanover, MD | \$75K to \$90K/yr | Nov&nbsp;9 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r1ov2mcgf/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r1ov2mcgf/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| ↳ | Entry Level Electrical Engineer <kbd>clearance</kbd> | Crane, IN | \$65K to \$80K/yr | Nov&nbsp;9 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r1ouw9u8v/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r1ouw9u8v/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
