@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**511 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 11, 2026, 10:05 am ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**503 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 11, 2026, 12:50 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (187) · [AI and ML](#entry-level-ai-and-ml-jobs) (45) · [Data](#entry-level-data-jobs) (39) · [Security](#entry-level-security-jobs) (31) · [Product and design](#entry-level-product-and-design-jobs) (10) · [Hardware](#entry-level-hardware-jobs) (199) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (187) · [AI and ML](#entry-level-ai-and-ml-jobs) (45) · [Data](#entry-level-data-jobs) (39) · [Security](#entry-level-security-jobs) (31) · [Product and design](#entry-level-product-and-design-jobs) (10) · [Hardware](#entry-level-hardware-jobs) (191) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -551,14 +551,6 @@
 | **HP IQ** | Manufacturing Engineer | Corvallis, OR | \$59K to \$90K/yr | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/ren8cpsrw/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ren8cpsrw/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Amentum** | Junior Electrical Engineer <kbd>clearance</kbd> | McLean, VA | \$90K to \$100K/yr | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/reqfu21uv/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/reqfu21uv/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Zoox** | Contract Student Worker – Firmware Engineer (FW Core System Services) | Foster City, CA (hybrid) | \$30/hr | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/rfqtvtvb8/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rfqtvtvb8/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Honeywell** | Mechanical Engineering - Recent Grad/Full Time | Hybrid | \$68K to \$115K/yr | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r8i02klfn/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r8i02klfn/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| ↳ | Hardware Engineer I | Minneapolis, MN (hybrid) | \$71K to \$89K/yr | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r8hxk2z8s/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r8hxk2z8s/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Eight Sleep** | Mechanical Engineer (New Grad 2027) | San Francisco, CA |  | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/rayrs054l/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rayrs054l/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **WSP** | Early Career Mechanical Engineer - Buildings | Kansas City, MO | \$64K to \$88K/yr | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r8b7rg8fb/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r8b7rg8fb/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| ↳ | Early Career Substation Electrical Engineer | Hallowell, ME +1 | \$68K to \$83K/yr | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r8b4ro8rt/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r8b4ro8rt/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| ↳ | Early Career Building Electrical Engineer | Philadelphia, PA |  | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r8azn9ew5/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r8azn9ew5/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| ↳ | Early Career Electrical Engineer | Lakewood, CO (hybrid) | \$65K to \$82K/yr | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r8atrr2jk/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r8atrr2jk/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| ↳ | Early Career Electrical Engineer - Renewables | Billings, MT | \$61K to \$100K/yr | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r8ao051tw/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r8ao051tw/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
