@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**585 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 10, 2026, 4:15 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**575 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 10, 2026, 4:15 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (211) · [AI and ML](#entry-level-ai-and-ml-jobs) (47) · [Data](#entry-level-data-jobs) (41) · [Security](#entry-level-security-jobs) (35) · [Product and design](#entry-level-product-and-design-jobs) (13) · [Hardware](#entry-level-hardware-jobs) (238) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (206) · [AI and ML](#entry-level-ai-and-ml-jobs) (47) · [Data](#entry-level-data-jobs) (41) · [Security](#entry-level-security-jobs) (35) · [Product and design](#entry-level-product-and-design-jobs) (13) · [Hardware](#entry-level-hardware-jobs) (233) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -219,11 +219,6 @@
 | **Oracle** | February 2027 - Undergrad Software Engineer - Oracle Cloud Infrastructure (OCI) - Nashville, TN | Nashville, TN | \$74K to \$148K/yr | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r2i6m6ssr/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r2i6m6ssr/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Mars** | Junior Java Developer | Seattle, WA |  | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r1x6tbjtb/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r1x6tbjtb/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **EXL** | Junior Developer | Remote (US) | \$45K to \$55K/yr | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r1n3aziuh/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r1n3aziuh/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **ZT Systems** | Test Software Developer | Secaucus, NJ | \$82K to \$110K/yr | Nov&nbsp;10 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r90h5t7lq/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r90h5t7lq/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Vinik Sports Group** | Software Engineer I | Tampa, FL (hybrid) |  | Nov&nbsp;10 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r9g6soe48/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r9g6soe48/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Salesforce** | Software Engineering AMTS (College Grad) | San Francisco, CA (hybrid) | \$114K to \$153K/yr | Nov&nbsp;10 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/rbk43o6qo/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rbk43o6qo/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **RTX** | Systems Engineering I, ELDP, Largo, FL (Onsite) <kbd>clearance</kbd> | Largo, FL | \$57K to \$109K/yr | Nov&nbsp;10 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/rd24ywzkg/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rd24ywzkg/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **CDK Global** | Associate Software Engineer | Austin, TX (hybrid) | \$85K to \$95K/yr | Nov&nbsp;10 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/rd9zvlz6u/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rd9zvlz6u/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
@@ -628,11 +623,6 @@
 | **Mission Support and Test Services (MSTS)** | Engineer I - Mechanical <kbd>clearance</kbd> | Santa Barbara, CA | \$68K to \$102K/yr | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r28uxxjw1/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r28uxxjw1/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Maas Energy Works** | Process Engineer I | Redding, CA | \$80K to \$110K/yr | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r22i5unvl/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r22i5unvl/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Tremco CPG Inc** | Process Engineer (Jr) - Manufacturing Plant | Cleveland, OH |  | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r1e16k4e3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r1e16k4e3/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **ALTEN Technology USA** | Aerospace Integration Engineer | Everett, WA | \$95K to \$105K/yr | Nov&nbsp;10 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r6pqzu1xq/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r6pqzu1xq/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Relativity Space** | Vehicle Fluids Hardware Development Engineer I | Long Beach, CA | \$90K to \$136K/yr | Nov&nbsp;10 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r6v8vn3rg/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r6v8vn3rg/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **TTM Technologies** | Mechanical Engineer I <kbd>clearance</kbd> | NY | \$68K to \$113K/yr | Nov&nbsp;10 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/rcj4nkf1a/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rcj4nkf1a/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **First Quality** | Process Engineer I | PA |  | Nov&nbsp;10 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r8l8o5mcl/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r8l8o5mcl/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Catalent** | Process Engineer I | Greenville, NC |  | Nov&nbsp;10 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r91ck8w8g/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r91ck8w8g/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
