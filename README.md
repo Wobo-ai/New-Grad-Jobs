@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**575 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 10, 2026, 4:15 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**572 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 10, 2026, 4:15 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (206) · [AI and ML](#entry-level-ai-and-ml-jobs) (47) · [Data](#entry-level-data-jobs) (41) · [Security](#entry-level-security-jobs) (35) · [Product and design](#entry-level-product-and-design-jobs) (13) · [Hardware](#entry-level-hardware-jobs) (233) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (205) · [AI and ML](#entry-level-ai-and-ml-jobs) (47) · [Data](#entry-level-data-jobs) (40) · [Security](#entry-level-security-jobs) (35) · [Product and design](#entry-level-product-and-design-jobs) (13) · [Hardware](#entry-level-hardware-jobs) (232) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -218,7 +218,6 @@
 | **DTCC** | Application Developer Analyst \[2027 EDGE Program\] | Jersey City, NJ (hybrid) |  | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r2rzwkne9/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r2rzwkne9/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Oracle** | February 2027 - Undergrad Software Engineer - Oracle Cloud Infrastructure (OCI) - Nashville, TN | Nashville, TN | \$74K to \$148K/yr | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r2i6m6ssr/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r2i6m6ssr/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Mars** | Junior Java Developer | Seattle, WA |  | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r1x6tbjtb/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r1x6tbjtb/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **EXL** | Junior Developer | Remote (US) | \$45K to \$55K/yr | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r1n3aziuh/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r1n3aziuh/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
@@ -320,7 +319,6 @@
 | **ChukMedia** | Resident - Data Analytics | NY (hybrid) | \$20/hr | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/rc52dx4vm/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rc52dx4vm/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Formosa Plastics** | DATA ANALYST I | Livingston, NJ |  | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r3vch6hm5/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r3vch6hm5/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **National Center for Missing & Exploited Children** | Analyst 1, Missing Child Data Analytics | Alexandria, VA |  | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r3hze6mdg/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r3hze6mdg/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **EXL** | Associate - Data Scientist | Hybrid |  | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r1n2bpdf5/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r1n2bpdf5/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
@@ -622,7 +620,6 @@
 | **Midmark** | Mechanical Engineer I (R+D Sustaining) | Versailles, OH |  | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r2c2bqs9k/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r2c2bqs9k/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Mission Support and Test Services (MSTS)** | Engineer I - Mechanical <kbd>clearance</kbd> | Santa Barbara, CA | \$68K to \$102K/yr | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r28uxxjw1/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r28uxxjw1/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Maas Energy Works** | Process Engineer I | Redding, CA | \$80K to \$110K/yr | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r22i5unvl/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r22i5unvl/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Tremco CPG Inc** | Process Engineer (Jr) - Manufacturing Plant | Cleveland, OH |  | Nov&nbsp;11 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/r1e16k4e3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/r1e16k4e3/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
