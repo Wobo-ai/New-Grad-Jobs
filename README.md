@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**455 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 13, 2026, 3:26 am ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**453 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 13, 2026, 12:51 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (169) · [AI and ML](#entry-level-ai-and-ml-jobs) (40) · [Data](#entry-level-data-jobs) (39) · [Security](#entry-level-security-jobs) (29) · [Product and design](#entry-level-product-and-design-jobs) (8) · [Hardware](#entry-level-hardware-jobs) (170) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (167) · [AI and ML](#entry-level-ai-and-ml-jobs) (40) · [Data](#entry-level-data-jobs) (39) · [Security](#entry-level-security-jobs) (29) · [Product and design](#entry-level-product-and-design-jobs) (8) · [Hardware](#entry-level-hardware-jobs) (170) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -130,7 +130,6 @@
 | **Mountaire** | Programmer Analyst I | Millsboro, DE |  | Nov&nbsp;24 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/sp6eorykt/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sp6eorykt/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Datalab USA** | Production Programmer - Entry Level SQL Developer | Germantown, MD (hybrid) |  | Nov&nbsp;23 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/spb7gzgj5/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/spb7gzgj5/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Amentum** | Content Developer I | Baltimore, MD (hybrid) | \$175K to \$180K/yr | Nov&nbsp;23 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/sv4jyezlq/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sv4jyezlq/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| ↳ | Software Engineer 1 | Hanover, MD (hybrid) | \$155K to \$185K/yr | Nov&nbsp;23 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/sv4jwddxo/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sv4jwddxo/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Inductive Automation LLC** | Software Solutions Engineer I (Hybrid) | Folsom, CA (hybrid) |  | Nov&nbsp;23 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/sq6rxq7b2/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sq6rxq7b2/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **webAI** | Jr Software Developer | Austin, TX (hybrid) |  | Nov&nbsp;23 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/snq0pp83l/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/snq0pp83l/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Koddi** | Associate Platform Engineer | Fort Worth, TX |  | Nov&nbsp;23 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/sq69el1j6/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sq69el1j6/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
@@ -181,7 +180,6 @@
 | **CAE** | Software Engineer <kbd>clearance</kbd> | Wright-Patterson AFB, OH |  | Nov&nbsp;15 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/ruk6oy5ch/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ruk6oy5ch/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Aretum** | Junior Web Developer/Engineer - Contingent | McLean, VA (remote) | \$75K to \$100K/yr | Nov&nbsp;14 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/rijstjxra/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rijstjxra/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Zoox** | Contract Student Worker - Software Engineer (40hrs/wk) | Foster City, CA | \$30/hr | Nov&nbsp;13 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/s1htsft16/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s1htsft16/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **K Group Companies** | Systems Engineer 1 | Grand Rapids, MI |  | Nov&nbsp;13 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/rj977k09e/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rj977k09e/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
