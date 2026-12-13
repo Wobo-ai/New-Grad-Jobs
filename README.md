@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**451 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 13, 2026, 2:52 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**449 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 13, 2026, 3:25 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (167) · [AI and ML](#entry-level-ai-and-ml-jobs) (39) · [Data](#entry-level-data-jobs) (39) · [Security](#entry-level-security-jobs) (29) · [Product and design](#entry-level-product-and-design-jobs) (8) · [Hardware](#entry-level-hardware-jobs) (169) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (166) · [AI and ML](#entry-level-ai-and-ml-jobs) (39) · [Data](#entry-level-data-jobs) (38) · [Security](#entry-level-security-jobs) (29) · [Product and design](#entry-level-product-and-design-jobs) (8) · [Hardware](#entry-level-hardware-jobs) (169) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -179,7 +179,6 @@
 | **SOLV Energy** | SCADA Systems Engineer I | Bend, OR | \$74K to \$92K/yr | Nov&nbsp;15 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/rujbs5fue/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rujbs5fue/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **CAE** | Software Engineer <kbd>clearance</kbd> | Wright-Patterson AFB, OH |  | Nov&nbsp;15 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/ruk6oy5ch/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ruk6oy5ch/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Aretum** | Junior Web Developer/Engineer - Contingent | McLean, VA (remote) | \$75K to \$100K/yr | Nov&nbsp;14 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/rijstjxra/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rijstjxra/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Zoox** | Contract Student Worker - Software Engineer (40hrs/wk) | Foster City, CA | \$30/hr | Nov&nbsp;13 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/s1htsft16/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s1htsft16/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
@@ -233,7 +232,6 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| **Gallo Mechanical** | Junior Data Analyst | Cary, NC |  | Dec&nbsp;12 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/v18qem967/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v18qem967/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Protective** | Associate Data Engineer - Obsidian | NY (remote) |  | Dec&nbsp;11 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/uz7ih52ee/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uz7ih52ee/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Roblox** | \[2027\] Data Scientist - PhD Early Career - Economy 🎓 | San Mateo, CA (hybrid) | \$190K to \$226K/yr | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/uvt60px21/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uvt60px21/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Booz Allen** | Data Engineer, Junior <kbd>clearance</kbd> | Arlington, VA (hybrid) | \$48K to \$98K/yr | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/v2xdpsohw/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v2xdpsohw/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
