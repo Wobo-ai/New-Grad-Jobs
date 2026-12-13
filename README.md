@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**462 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 13, 2026, 1:51 am ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**460 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 13, 2026, 2:47 am ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (170) · [AI and ML](#entry-level-ai-and-ml-jobs) (41) · [Data](#entry-level-data-jobs) (39) · [Security](#entry-level-security-jobs) (29) · [Product and design](#entry-level-product-and-design-jobs) (11) · [Hardware](#entry-level-hardware-jobs) (172) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (169) · [AI and ML](#entry-level-ai-and-ml-jobs) (41) · [Data](#entry-level-data-jobs) (39) · [Security](#entry-level-security-jobs) (29) · [Product and design](#entry-level-product-and-design-jobs) (11) · [Hardware](#entry-level-hardware-jobs) (171) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -13,6 +13,7 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **Wellmark, Inc** | Associate Enterprise Cloud Engineer (Open to hiring at the Enterprise Cloud Engineer 1 level) | Des Moines, IA |  | Dec&nbsp;12 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/v52zwnktm/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v52zwnktm/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Hologram** | Solutions Engineer I | Remote (US) | \$100K to \$120K/yr | Dec&nbsp;11 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/v1jcovs7a/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v1jcovs7a/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **SpaceX** | New Graduate Software Engineer (Starshield) <kbd>clearance</kbd> | Hawthorne, CA | \$125K to \$160K/yr | Dec&nbsp;11 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/v1l068tak/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v1l068tak/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **World View** | Software Engineer I (Entry Level) | Tucson, AZ |  | Dec&nbsp;11 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/v1u3f072y/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v1u3f072y/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
@@ -181,8 +182,6 @@
 | **Aretum** | Junior Web Developer/Engineer - Contingent | McLean, VA (remote) | \$75K to \$100K/yr | Nov&nbsp;14 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/rijstjxra/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rijstjxra/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Zoox** | Contract Student Worker - Software Engineer (40hrs/wk) | Foster City, CA | \$30/hr | Nov&nbsp;13 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/s1htsft16/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s1htsft16/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **K Group Companies** | Systems Engineer 1 | Grand Rapids, MI |  | Nov&nbsp;13 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/rj977k09e/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rj977k09e/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Oracle** | Site Reliability Engineer - OCI (Start Date: Feb 2027) | Nashville, TN | \$59K to \$118K/yr | Nov&nbsp;13 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/rex0qbodg/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rex0qbodg/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Shield** | Engineer I, Software - New Grad - 6531 <kbd>clearance</kbd> | Arlington, VA |  | Nov&nbsp;13 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/rnh3prgq0/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rnh3prgq0/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
@@ -509,7 +508,6 @@
 | ↳ | GaN & Compound Semiconductor Device Technology Engineer (2027 New College Graduate) 🎓 | Malta, NY | \$85K to \$146K/yr | Nov&nbsp;15 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/rri9t388n/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rri9t388n/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Quartermaster** | Junior RF Test Engineer | Columbia, MD |  | Nov&nbsp;13 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/rkqy3zrni/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rkqy3zrni/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Formosa Plastics** | Process Engineer I | Point Comfort, TX |  | Nov&nbsp;13 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/rf43ummcf/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rf43ummcf/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Stantec** | Junior Mechanical Piping Technologist / Designer | Bakersfield, CA |  | Nov&nbsp;13 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/rex481pvp/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rex481pvp/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
