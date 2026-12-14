@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**448 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 13, 2026, 3:25 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**447 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 13, 2026, 3:25 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (166) · [AI and ML](#entry-level-ai-and-ml-jobs) (39) · [Data](#entry-level-data-jobs) (38) · [Security](#entry-level-security-jobs) (29) · [Product and design](#entry-level-product-and-design-jobs) (8) · [Hardware](#entry-level-hardware-jobs) (168) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (166) · [AI and ML](#entry-level-ai-and-ml-jobs) (39) · [Data](#entry-level-data-jobs) (38) · [Security](#entry-level-security-jobs) (28) · [Product and design](#entry-level-product-and-design-jobs) (8) · [Hardware](#entry-level-hardware-jobs) (168) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -305,7 +305,6 @@
 | **Bloomberg Industry Group** | Application Security Engineer 1 | Arlington, VA | \$90K to \$110K/yr | Nov&nbsp;17 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/rz023eh39/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rz023eh39/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Leidos** | Network Vulnerability Remediation Engineer – Junior Level <kbd>clearance</kbd> | Remote (US) | \$59K to \$107K/yr | Nov&nbsp;15 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/ruubg7f6m/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ruubg7f6m/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Global Partners LP** | Junior Cybersecurity Threat Hunter & Analyst | Newton, MA | \$81K to \$121K/yr | Nov&nbsp;15 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/rsyyaw797/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rsyyaw797/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **City and County of San Francisco** | Workplace Security Analyst Trainee (9910) - Department of Public Health - EXEMPT | San Francisco, CA | \$50/hr | Nov&nbsp;13 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/riu9jvmn6/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/riu9jvmn6/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
