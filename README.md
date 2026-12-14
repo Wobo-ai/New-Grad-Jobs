@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**446 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 14, 2026, 2:51 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**447 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 14, 2026, 3:39 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (165) · [AI and ML](#entry-level-ai-and-ml-jobs) (40) · [Data](#entry-level-data-jobs) (36) · [Security](#entry-level-security-jobs) (28) · [Product and design](#entry-level-product-and-design-jobs) (8) · [Hardware](#entry-level-hardware-jobs) (169) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (165) · [AI and ML](#entry-level-ai-and-ml-jobs) (40) · [Data](#entry-level-data-jobs) (36) · [Security](#entry-level-security-jobs) (28) · [Product and design](#entry-level-product-and-design-jobs) (8) · [Hardware](#entry-level-hardware-jobs) (170) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -325,6 +325,7 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **WSP** | Early Career Mechanical Engineer | Charlotte, NC |  | Dec&nbsp;14 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/vd6v8eahg/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vd6v8eahg/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Oshkosh AeroTech** | Electronics Engineer - Entry Level | New Hudson, MI | \$69K to \$109K/yr | Dec&nbsp;13 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/vd1g1turq/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vd1g1turq/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Amentum** | Hardware Engineer Junior <kbd>clearance</kbd> | Vandenberg AFB, CA | \$70K to \$80K/yr | Dec&nbsp;13 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/vcve6f268/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vcve6f268/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Aerospace** | Advanced Manufacturing Engineer I | Greer, SC |  | Dec&nbsp;12 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/v16jnoip3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v16jnoip3/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
@@ -463,7 +464,7 @@
 | **Door Controls USA** | Mechanical Designer I | Ben Wheeler, TX |  | Nov&nbsp;19 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/rzs86v9j0/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rzs86v9j0/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Technology Service Corporation** | Electrical Engineer (Radar) I | Silver Spring, MD | \$83K to \$108K/yr | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/s3xhxsjiz/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s3xhxsjiz/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Specialized** | Early Career Mechanical Design Engineer | CA | \$70K to \$90K/yr | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/s9y1fdvek/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s9y1fdvek/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Motorola Solutions** | RF Engineer - Entry Level | Chicago, IL | \$70K to \$80K/yr | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/s7t6g73dk/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s7t6g73dk/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
+| **Motorola Solutions** | RF Engineer - Entry Level | Chicago, IL | \$70K to \$80K/yr | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/s7t6eu4o7/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s7t6eu4o7/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Micron Technology** | New College Grad - Semiconductor Process Engineer | Boise, ID |  | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/s6v0boqt8/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s6v0boqt8/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **AAON** | Manufacturing Engineer I | Memphis, TN |  | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/s3b340ae3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s3b340ae3/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Karman Space & Defense** | Electrical Engineer I | Seattle, WA | \$105K to \$130K/yr | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/shbx7gq6y/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/shbx7gq6y/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
