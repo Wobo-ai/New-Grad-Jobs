@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**457 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 15, 2026, 3:44 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**457 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 15, 2026, 4:11 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (167) · [AI and ML](#entry-level-ai-and-ml-jobs) (42) · [Data](#entry-level-data-jobs) (32) · [Security](#entry-level-security-jobs) (33) · [Product and design](#entry-level-product-and-design-jobs) (11) · [Hardware](#entry-level-hardware-jobs) (172) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (166) · [AI and ML](#entry-level-ai-and-ml-jobs) (42) · [Data](#entry-level-data-jobs) (32) · [Security](#entry-level-security-jobs) (34) · [Product and design](#entry-level-product-and-design-jobs) (11) · [Hardware](#entry-level-hardware-jobs) (172) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -72,7 +72,6 @@
 | **RTX** | RF Test Systems Engineer I – Test Software <kbd>clearance</kbd> | McKinney, TX | \$57K to \$109K/yr | Dec&nbsp;7 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/upcdd6v3q/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/upcdd6v3q/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Penn State University** | Student Developer – College of IST Teaching Grant | University Park, PA |  | Dec&nbsp;7 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/umordzddh/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/umordzddh/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **NIKE** | Software Engineer I | Beaverton, OR |  | Dec&nbsp;7 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/ul2c0qan7/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ul2c0qan7/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Motorola Solutions** | Entry level software engineer | Schaumburg, IL | \$77K to \$85K/yr | Dec&nbsp;7 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/uo0iolrog/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uo0iolrog/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Iowa State University** | Software Developer I | Ames, IA |  | Dec&nbsp;7 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/ummdbulaq/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ummdbulaq/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **DHI Group, Inc.** | Associate Software Engineer | Denver, CO (remote) | \$80K to \$110K/yr | Dec&nbsp;7 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/uftxncowr/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uftxncowr/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Built Technologies** | Software Engineer I - Internal Tooling | Nashville, TN | \$85K to \$115K/yr | Dec&nbsp;7 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/ufufzegxw/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ufufzegxw/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
@@ -275,6 +274,7 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **Netrio** | Level 1 Cyber Security Analyst | McKinney, TX |  | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/vjx9s9nmr/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vjx9s9nmr/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **University of South Florida** | Cybersecurity Analyst Student Assistant | Tampa, FL |  | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/vgbh0bhfd/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vgbh0bhfd/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Memorial Healthcare System** | Associate Analyst - Cybersecurity - FT - Days - DIO | Miramar, FL |  | Dec&nbsp;14 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/vel1z1icu/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vel1z1icu/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Hy-Vee** | Security Operations Center Analyst I | West Des Moines, IA |  | Dec&nbsp;14 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/vit174vbx/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vit174vbx/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
