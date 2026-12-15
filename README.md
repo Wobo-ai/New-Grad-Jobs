@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**451 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 15, 2026, 3:59 am ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**453 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 15, 2026, 3:59 am ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (164) · [AI and ML](#entry-level-ai-and-ml-jobs) (42) · [Data](#entry-level-data-jobs) (32) · [Security](#entry-level-security-jobs) (31) · [Product and design](#entry-level-product-and-design-jobs) (10) · [Hardware](#entry-level-hardware-jobs) (172) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (164) · [AI and ML](#entry-level-ai-and-ml-jobs) (42) · [Data](#entry-level-data-jobs) (32) · [Security](#entry-level-security-jobs) (31) · [Product and design](#entry-level-product-and-design-jobs) (11) · [Hardware](#entry-level-hardware-jobs) (173) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -310,6 +310,7 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **Lee Enterprises** | Associate Product Owner | Davenport, IA |  | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/vf7n5x7an/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vf7n5x7an/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **David Weekley Homes** | Associate Product Owner | Houston, TX |  | Dec&nbsp;14 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/vftyfdfow/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vftyfdfow/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **CCC Intelligent Solutions Inc.** | Associate Product Designer | Chicago, IL (hybrid) | \$63K to \$82K/yr | Dec&nbsp;13 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/vh0rmfopn/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vh0rmfopn/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **foreUP** | Product Owner/Associate (supporting foreUP) | Remote (US) |  | Dec&nbsp;11 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/uymsa9mkk/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uymsa9mkk/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
@@ -329,6 +330,7 @@
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | **Vertiv** | Manufacturing Engineer | Lincoln, NE |  | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/vgf38idc6/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vgf38idc6/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Sundt** | Field Engineer I - Electrical | Patagonia, AZ |  | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/vgb4h3w67/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vgb4h3w67/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
+| **Saalex** | Junior Mission Systems Test Engineer <kbd>clearance</kbd> | Lexington Park, MD | \$80K to \$100K/yr | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/vf5xsq71s/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vf5xsq71s/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Vast** | Test Engineer I, Structures Test | Long Beach, CA | \$86K to \$122K/yr | Dec&nbsp;14 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/vg8sev06r/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vg8sev06r/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Castelion Corporation** | Junior Avionics Engineer – Long Range <kbd>clearance</kbd> | Torrance, CA |  | Dec&nbsp;14 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/vgau3z381/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vgau3z381/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **LotusWorks** | Junior Electrical Commissioning Engineer | New Albany, OH |  | Dec&nbsp;14 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/vh2wxpwnd/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vh2wxpwnd/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
