@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**464 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 16, 2026, 5:56 am ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**467 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 16, 2026, 5:56 am ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (170) · [AI and ML](#entry-level-ai-and-ml-jobs) (44) · [Data](#entry-level-data-jobs) (32) · [Security](#entry-level-security-jobs) (33) · [Product and design](#entry-level-product-and-design-jobs) (11) · [Hardware](#entry-level-hardware-jobs) (174) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (172) · [AI and ML](#entry-level-ai-and-ml-jobs) (44) · [Data](#entry-level-data-jobs) (32) · [Security](#entry-level-security-jobs) (33) · [Product and design](#entry-level-product-and-design-jobs) (11) · [Hardware](#entry-level-hardware-jobs) (175) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -13,12 +13,14 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **Koniag Government Services** | Applications Programmer Level I <kbd>clearance</kbd> | Arlington, VA (hybrid) |  | Dec&nbsp;16 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/vl8625kv5/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vl8625kv5/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Lean TECHniques** | Software Engineer I - React | IA (remote) |  | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/vki947fa3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vki947fa3/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Roblox** | \[2027\] Engine Software Engineer, Early Career | San Mateo, CA | \$153K/yr | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/vn0qu758o/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vn0qu758o/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | ↳ | \[2027\] Frontend Software Engineer, Early Career | San Mateo, CA | \$153K/yr | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/vn0qv19b4/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vn0qv19b4/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | ↳ | \[2027\] Security Software Engineer, Early Career | San Mateo, CA (hybrid) | \$153K/yr | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/vn0qx3tob/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vn0qx3tob/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Dr. Squatch** | Fragrance Product Developer | Marina del Rey, CA (hybrid) | \$70K to \$85K/yr | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/vmzmmsia7/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vmzmmsia7/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **RTX** | Systems Engineer I - AMRAAM <kbd>clearance</kbd> | Tucson, AZ | \$57K to \$109K/yr | Dec&nbsp;14 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/vmw045lyi/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vmw045lyi/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
+| **Oregon State University** | EECS Graduate Student Web Developer | Corvallis, OR |  | Dec&nbsp;14 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/vl440s1ro/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vl440s1ro/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Nordson** | Software Engineer I | Carlsbad, CA | \$42 to \$62/hr | Dec&nbsp;14 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/vmvwetlrg/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vmvwetlrg/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **MiniMed** | Software Engineer I - Mobile Apps | San Diego, CA | \$71K to \$121K/yr | Dec&nbsp;14 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/vmxb8atk4/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vmxb8atk4/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Holman** | Developer I | Remote (US) | \$73K to \$104K/yr | Dec&nbsp;14 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/vjnuvqcu0/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vjnuvqcu0/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
@@ -338,6 +340,7 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **Nabors** | ACE - Mechanical Engineer (Canrig) | Houston, TX |  | Dec&nbsp;16 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/vl2vvn2v6/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vl2vvn2v6/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Inversion** | RF Engineer I (Entry-Level) <kbd>clearance</kbd> | Playa Vista, CA | \$77K to \$116K/yr | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/vlye5k5pn/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vlye5k5pn/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **E-Space** | Junior Mechanical Designer | Arlington, TX |  | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/vkhke0k2o/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vkhke0k2o/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Relativity Space** | Manufacturing Test Engineer I, Vehicle Integration | Long Beach, CA | \$93K to \$139K/yr | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/vmzzqjtos/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vmzzqjtos/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
