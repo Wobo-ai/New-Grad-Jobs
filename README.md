@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**446 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 16, 2026, 4:07 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**445 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 16, 2026, 4:07 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (169) · [AI and ML](#entry-level-ai-and-ml-jobs) (43) · [Data](#entry-level-data-jobs) (28) · [Security](#entry-level-security-jobs) (29) · [Product and design](#entry-level-product-and-design-jobs) (11) · [Hardware](#entry-level-hardware-jobs) (166) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (168) · [AI and ML](#entry-level-ai-and-ml-jobs) (43) · [Data](#entry-level-data-jobs) (28) · [Security](#entry-level-security-jobs) (29) · [Product and design](#entry-level-product-and-design-jobs) (11) · [Hardware](#entry-level-hardware-jobs) (166) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -181,7 +181,6 @@
 | **Mirantis** | Software Engineer, Backend (Go) | Raleigh, NC |  | Nov&nbsp;17 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/rx3k6xmsh/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rx3k6xmsh/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Fortinet** | Early Careers: Software Developer Engineer | Sunnyvale, CA (hybrid) | \$79K to \$97K/yr | Nov&nbsp;17 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/rtwgev3h8/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rtwgev3h8/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Cla-Val** | Junior Software Developer | Costa Mesa, CA |  | Nov&nbsp;17 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/rsumy8u7i/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rsumy8u7i/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Fantom Corporation** | Software Engineer Level 0 <kbd>clearance</kbd> | Hanover, MD |  | Nov&nbsp;16 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/rsdrw85fa/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rsdrw85fa/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
