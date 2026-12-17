@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**455 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 17, 2026, 5:43 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**454 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 17, 2026, 5:43 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (164) · [AI and ML](#entry-level-ai-and-ml-jobs) (42) · [Data](#entry-level-data-jobs) (33) · [Security](#entry-level-security-jobs) (32) · [Product and design](#entry-level-product-and-design-jobs) (12) · [Hardware](#entry-level-hardware-jobs) (172) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (162) · [AI and ML](#entry-level-ai-and-ml-jobs) (42) · [Data](#entry-level-data-jobs) (33) · [Security](#entry-level-security-jobs) (32) · [Product and design](#entry-level-product-and-design-jobs) (12) · [Hardware](#entry-level-hardware-jobs) (173) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -175,8 +175,6 @@
 | **MetaPhase Consulting** | Junior ServiceNow Developer | Remote (US) |  | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/rwe2stk3g/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rwe2stk3g/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Twitch** | Software Engineer I, Commerce | Seattle, WA | \$111K to \$160K/yr | Nov&nbsp;17 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/rxesfgysl/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rxesfgysl/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **RTX** | Software Engineer I (Onsite) <kbd>clearance</kbd> | St. Petersburg, FL | \$69K to \$131K/yr | Nov&nbsp;17 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/rxu5q666k/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rxu5q666k/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Relativity Space** | Software Engineer I (Factory Platform) | Long Beach, CA | \$115K to \$173K/yr | Nov&nbsp;17 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/rxfnytewy/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rxfnytewy/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Mirantis** | Software Engineer, Backend (Go) | Raleigh, NC |  | Nov&nbsp;17 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/rx3k6xmsh/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rx3k6xmsh/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
@@ -331,6 +329,7 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **Royalty Hospitality Staffing** | Robotics Pilot Operator | San Francisco, CA | \$28/hr | Dec&nbsp;17 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/vw86dnu2i/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vw86dnu2i/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Ambiq Micro, Inc.** | Digital Verification Engineer | Austin, TX |  | Dec&nbsp;17 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/vti0s97ho/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vti0s97ho/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **WSP** | Early Career Mechanical Engineering | Columbia, MD | \$72K to \$95K/yr | Dec&nbsp;17 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/vsznv5zo5/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vsznv5zo5/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Facllc** | Mechanical Engineer I | Chicago, IL +1 |  | Dec&nbsp;17 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/vr6csz1o9/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vr6csz1o9/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
