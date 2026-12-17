@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**451 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 17, 2026, 5:20 am ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**453 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 17, 2026, 5:20 am ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (166) · [AI and ML](#entry-level-ai-and-ml-jobs) (44) · [Data](#entry-level-data-jobs) (30) · [Security](#entry-level-security-jobs) (28) · [Product and design](#entry-level-product-and-design-jobs) (11) · [Hardware](#entry-level-hardware-jobs) (172) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (168) · [AI and ML](#entry-level-ai-and-ml-jobs) (44) · [Data](#entry-level-data-jobs) (30) · [Security](#entry-level-security-jobs) (28) · [Product and design](#entry-level-product-and-design-jobs) (11) · [Hardware](#entry-level-hardware-jobs) (172) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -13,6 +13,8 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **Ace IT** | Software Quality Assurance Associate | Austin, TX (remote) | \$62K to \$72K/yr | Dec&nbsp;17 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/vr4i9oztu/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vr4i9oztu/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
+| ↳ | Junior Salesforce Developer | Dallas, TX (remote) | \$80K to \$90K/yr | Dec&nbsp;17 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/vr4i4u5r5/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vr4i4u5r5/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Cummins DEI** | Electronic Systems Engineer - Software | Columbus, IN |  | Dec&nbsp;16 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/voveyxeop/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/voveyxeop/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Koniag Government Services** | Applications Programmer Level I <kbd>clearance</kbd> | Arlington, VA (hybrid) |  | Dec&nbsp;16 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/vl8625kv5/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vl8625kv5/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Lean TECHniques** | Software Engineer I - React | IA (remote) |  | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/vki947fa3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vki947fa3/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
@@ -328,6 +330,8 @@
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | **WSP** | Early Career Mechanical Engineering | Columbia, MD | \$72K to \$95K/yr | Dec&nbsp;17 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/vsznv5zo5/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vsznv5zo5/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
+| **Facllc** | Mechanical Engineer I | Chicago, IL +1 |  | Dec&nbsp;17 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/vr6csz1o9/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vr6csz1o9/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
+| **Nabors** | ACE - Mechanical Engineer (RZR) | Houston, TX |  | Dec&nbsp;17 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/vr5zaysoy/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vr5zaysoy/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Castelion Corporation** | Junior Avionics Test Engineer | Torrance, CA |  | Dec&nbsp;16 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/vs7l1cbqc/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vs7l1cbqc/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Subsense** | Electrical Engineer, Hardware | Mountain View, CA |  | Dec&nbsp;16 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/vte12nh1t/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vte12nh1t/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Nabors** | ACE - Mechanical Engineer (Canrig) | Houston, TX |  | Dec&nbsp;16 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/vl2vvn2v6/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vl2vvn2v6/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
@@ -414,7 +418,6 @@
 | **Zachry Group** | Mechanical Engineer I | Downers Grove, IL (hybrid) | \$75K to \$90K/yr | Dec&nbsp;4 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/u13ishwfg/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u13ishwfg/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **ASRC Federal** | Associate Mechanical Engineer | Enid, OK |  | Dec&nbsp;4 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/u0ox2kqyq/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u0ox2kqyq/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Facllc** | Electrical Engineer I | Overland Park, KS +1 |  | Dec&nbsp;4 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/u0i2s6q4o/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u0i2s6q4o/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| ↳ | Mechanical Engineer I | Champaign, IL |  | Dec&nbsp;4 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/u0i2r5u0n/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u0i2r5u0n/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Mattson** | Manufacturing Engineer 1 | Fremont, CA | \$75K to \$99K/yr | Dec&nbsp;4 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/u0ewe3ew5/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u0ewe3ew5/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **SAIC** | Mechanical Engineer | Crane, IN |  | Dec&nbsp;4 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tzf09hna5/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tzf09hna5/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Hologic** | Manufacturing Engineer 1 | Marlborough, MA | \$68K to \$106K/yr | Dec&nbsp;4 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tzccpampk/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tzccpampk/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
@@ -498,7 +501,6 @@
 | **Cummins DEI** | Electronic Systems Product Engineer | Galesburg, MI |  | Nov&nbsp;17 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/rutoppat1/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rutoppat1/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **General Matter** | Mechanical Process Engineer (New Grad) | Los Angeles, CA | \$96K to \$106K/yr | Nov&nbsp;17 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/rxhredc0k/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rxhredc0k/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **RE/SPEC Inc** | Engineer in Training (Mechanical) | Juneau, AK |  | Nov&nbsp;17 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/rx2j8v69w/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rx2j8v69w/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **City of New York** | Assistant Electrical Engineer | Queens, NY |  | Nov&nbsp;17 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/rx6tgffst/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rx6tgffst/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
