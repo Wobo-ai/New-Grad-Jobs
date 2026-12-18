@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**447 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 18, 2026, 4:52 am ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**446 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 18, 2026, 4:52 am ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (165) · [AI and ML](#entry-level-ai-and-ml-jobs) (41) · [Data](#entry-level-data-jobs) (35) · [Security](#entry-level-security-jobs) (28) · [Product and design](#entry-level-product-and-design-jobs) (12) · [Hardware](#entry-level-hardware-jobs) (166) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (165) · [AI and ML](#entry-level-ai-and-ml-jobs) (41) · [Data](#entry-level-data-jobs) (34) · [Security](#entry-level-security-jobs) (28) · [Product and design](#entry-level-product-and-design-jobs) (12) · [Hardware](#entry-level-hardware-jobs) (166) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -240,7 +240,6 @@
 | **Tyson Foods** | Data Engineer I | Springdale, AR |  | Dec&nbsp;16 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/vx8hcko05/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vx8hcko05/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **HUB International** | Business Intelligence Associate | Wilmington, MA | \$20 to \$31/hr | Dec&nbsp;16 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/vxcr315vp/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vxcr315vp/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Auto-Owners Insurance** | Business Intelligence Developer | Lansing, MI (hybrid) |  | Dec&nbsp;16 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/w04taiupq/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w04taiupq/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Radio Systems Corporation-US** | Data Engineer I | TN |  | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/vte8mo151/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vte8mo151/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Endeavor Health** | Data Analytics Analyst I | Warrenville, IL (hybrid) | \$35 to \$54/hr | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/vtdm1fus8/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vtdm1fus8/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **CoorsTek** | Data Engineer I | Golden, CO |  | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/vtavql6sr/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vtavql6sr/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Booz Allen** | Data Scientist, Junior <kbd>clearance</kbd> | Arlington, VA (hybrid) | \$62K to \$141K/yr | Dec&nbsp;15 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/vve3k06ud/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vve3k06ud/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
