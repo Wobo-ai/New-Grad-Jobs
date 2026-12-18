@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**445 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 18, 2026, 4:52 am ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**442 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 18, 2026, 12:52 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (165) · [AI and ML](#entry-level-ai-and-ml-jobs) (41) · [Data](#entry-level-data-jobs) (34) · [Security](#entry-level-security-jobs) (28) · [Product and design](#entry-level-product-and-design-jobs) (12) · [Hardware](#entry-level-hardware-jobs) (165) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (164) · [AI and ML](#entry-level-ai-and-ml-jobs) (41) · [Data](#entry-level-data-jobs) (34) · [Security](#entry-level-security-jobs) (28) · [Product and design](#entry-level-product-and-design-jobs) (12) · [Hardware](#entry-level-hardware-jobs) (163) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -177,7 +177,6 @@
 | **GE Vernova** | GE Vernova Embedded Software Engineer | VA | \$72K to \$108K/yr | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/s8fp8kc59/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s8fp8kc59/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Chewy** | Software Engineer I | Bellevue, WA | \$93K to \$160K/yr | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/s60193s90/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s60193s90/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Bracco** | Software Engineer I - Bracco Medical Technologies | United States | \$90K to \$105K/yr | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/s42wk7u76/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s42wk7u76/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Cummins** | EATON - Electronic Systems Engineer - Software | Galesburg, MI |  | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/rxtozg7jf/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rxtozg7jf/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
@@ -384,7 +383,6 @@
 | **IMEG** | Mechanical Engineering New Graduate \| Reno, NV | Reno, NV | \$76K to \$80K/yr | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/v0hh1k6uc/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v0hh1k6uc/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Amentum** | Early Career Electrical Design Engineer-Analog / Digital | Huntsville, AL |  | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/v2ye5w1qe/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v2ye5w1qe/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **ABB** | Manufacturing Process Engineer | Bartlesville, OK |  | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/v11w6xkyz/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/v11w6xkyz/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Relativity Space** | Fluids Subassemblies Manufacturing Engineer I | Long Beach, CA | \$90K to \$136K/yr | Dec&nbsp;10 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/uvs84f15f/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uvs84f15f/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Valeo** | Injection Process Engineer VIE | Hamilton, OH |  | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/uyul6zj1j/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uyul6zj1j/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Micron Technology** | New College Grad - Area Manufacturing Engineer | Manassas, VA | \$71K to \$139K/yr | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/uxis8xpr4/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uxis8xpr4/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | ↳ | New College Grad - Night Shift Process Engineer - Thin Films | Manassas, VA | \$74K to \$145K/yr | Dec&nbsp;9 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/uxis48ts4/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uxis48ts4/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
@@ -492,7 +490,6 @@
 | **Micron Technology** | New College Grad - Semiconductor Process Engineer | Boise, ID |  | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/s6v0boqt8/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s6v0boqt8/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **AAON** | Manufacturing Engineer I | Memphis, TN |  | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/s3b340ae3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s3b340ae3/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Karman Space & Defense** | Electrical Engineer I | Seattle, WA | \$105K to \$130K/yr | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/shbx7gq6y/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/shbx7gq6y/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Cummins** | EATON - Electronic Systems Product Engineer | Galesburg, MI |  | Nov&nbsp;18 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/rxtoyn3x7/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/rxtoyn3x7/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
