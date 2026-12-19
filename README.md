@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**442 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 19, 2026, 3:22 am ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**441 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 19, 2026, 3:22 am ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (166) · [AI and ML](#entry-level-ai-and-ml-jobs) (42) · [Data](#entry-level-data-jobs) (35) · [Security](#entry-level-security-jobs) (31) · [Product and design](#entry-level-product-and-design-jobs) (12) · [Hardware](#entry-level-hardware-jobs) (156) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (165) · [AI and ML](#entry-level-ai-and-ml-jobs) (42) · [Data](#entry-level-data-jobs) (35) · [Security](#entry-level-security-jobs) (31) · [Product and design](#entry-level-product-and-design-jobs) (12) · [Hardware](#entry-level-hardware-jobs) (156) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -178,7 +178,6 @@
 | **MetaPhase Consulting** | Junior Forward Deployed Engineer | Reston, VA | \$85K to \$115K/yr | Nov&nbsp;20 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/sb6vpohhm/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sb6vpohhm/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Aerospace** | Systems Engineer I - Next Generation Integrated Avionics | Phoenix, AZ (hybrid) |  | Nov&nbsp;20 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/saguyhp10/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/saguyhp10/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Sopra Steria** | Embedded Software Verification Engineer (Entry Level) | Platteville, WI (remote) |  | Nov&nbsp;19 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/sci7yu8vk/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sci7yu8vk/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Formlabs** | Embedded Software Engineer - Entry Level | Boston, MA | \$110K to \$140K/yr | Nov&nbsp;19 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/s65qbwekk/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s65qbwekk/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
