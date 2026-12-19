@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**441 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 19, 2026, 3:22 am ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**440 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 19, 2026, 3:22 am ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (165) · [AI and ML](#entry-level-ai-and-ml-jobs) (42) · [Data](#entry-level-data-jobs) (35) · [Security](#entry-level-security-jobs) (31) · [Product and design](#entry-level-product-and-design-jobs) (12) · [Hardware](#entry-level-hardware-jobs) (156) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (165) · [AI and ML](#entry-level-ai-and-ml-jobs) (42) · [Data](#entry-level-data-jobs) (35) · [Security](#entry-level-security-jobs) (31) · [Product and design](#entry-level-product-and-design-jobs) (12) · [Hardware](#entry-level-hardware-jobs) (155) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -488,7 +488,6 @@
 | **Rocket Lab Corporation** | Radar RF Design Engineer I <kbd>clearance</kbd> | Long Beach, CA | \$88K to \$132K/yr | Nov&nbsp;20 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/scgvr9fum/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/scgvr9fum/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **NOV** | Associate Mechanical Engineer - Pathway Program | Houston, TX |  | Nov&nbsp;20 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/s8qpf0uy8/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/s8qpf0uy8/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Lattice Semiconductor** | Junior BMC Firmware Engineer | Duluth, GA |  | Nov&nbsp;19 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/scshh3iq5/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/scshh3iq5/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Sopra Steria** | FPGA Verification Engineer (Entry Level) | Platteville, WI (remote) |  | Nov&nbsp;19 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/sci80q2pr/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sci80q2pr/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
