@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**436 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 20, 2026, 1:52 am ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**437 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 20, 2026, 2:52 am ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (161) · [AI and ML](#entry-level-ai-and-ml-jobs) (43) · [Data](#entry-level-data-jobs) (37) · [Security](#entry-level-security-jobs) (29) · [Product and design](#entry-level-product-and-design-jobs) (12) · [Hardware](#entry-level-hardware-jobs) (154) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (162) · [AI and ML](#entry-level-ai-and-ml-jobs) (43) · [Data](#entry-level-data-jobs) (37) · [Security](#entry-level-security-jobs) (29) · [Product and design](#entry-level-product-and-design-jobs) (12) · [Hardware](#entry-level-hardware-jobs) (154) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -13,6 +13,7 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **Parambil** | Forward Deployed Engineer | New York City, NY | \$140K to \$180K/yr | Dec&nbsp;19 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/w910e1dkf/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w910e1dkf/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Albireo Energy** | EPMS Systems Engineer I | Edison, NJ (hybrid) | \$38 to \$43/hr | Dec&nbsp;19 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/w4d84lbp4/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w4d84lbp4/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Twitch** | Software Engineer I, Product Engineering - Discovery & Recommendations | San Francisco, CA | \$127K to \$185K/yr | Dec&nbsp;18 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/w53xc763e/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w53xc763e/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Cummins DEI** | Combustion and Emissions Systems Engineer | Seymour, IN |  | Dec&nbsp;18 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/w2301xahl/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w2301xahl/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
