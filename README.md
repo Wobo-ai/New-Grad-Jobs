@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**431 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 20, 2026, 2:56 am ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**427 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 20, 2026, 12:51 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (157) · [AI and ML](#entry-level-ai-and-ml-jobs) (43) · [Data](#entry-level-data-jobs) (36) · [Security](#entry-level-security-jobs) (29) · [Product and design](#entry-level-product-and-design-jobs) (12) · [Hardware](#entry-level-hardware-jobs) (154) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (156) · [AI and ML](#entry-level-ai-and-ml-jobs) (43) · [Data](#entry-level-data-jobs) (35) · [Security](#entry-level-security-jobs) (29) · [Product and design](#entry-level-product-and-design-jobs) (12) · [Hardware](#entry-level-hardware-jobs) (152) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -169,7 +169,6 @@
 | **Koddi** | Associate Platform Engineer | Fort Worth, TX |  | Nov&nbsp;23 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/sq69el1j6/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sq69el1j6/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Testlio** | Remote Software Tester (Freelance) \| Test AT&T U-verse & Cox | Remote (US) | \$18/hr | Nov&nbsp;22 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/slkob4gn4/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/slkob4gn4/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Morgan & Morgan, P.A.** | Case Developer | Longwood, FL | \$18/hr | Nov&nbsp;20 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/scuf3de1p/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/scuf3de1p/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Oracle** | Spring 2027 Start - Undergrad Software Engineer - Oracle Cloud Infrastructure (OCI) - Nashville, TN | Nashville, TN |  | Nov&nbsp;20 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/sbq4yi72a/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sbq4yi72a/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
@@ -262,7 +261,6 @@
 | **Pronghorn** | Jr. Data Analyst | Alpharetta, GA |  | Nov&nbsp;25 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/st02mph8y/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/st02mph8y/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Resurgent Capital Services** | Data Scientist I | Greenville, SC |  | Nov&nbsp;22 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/snhbesw9m/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/snhbesw9m/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **New Jersey Institute of Technology** | Hourly Data Analyst | Guttenberg, NJ | \$30/hr | Nov&nbsp;22 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/sq4z6f16r/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sq4z6f16r/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **HealthCheck360** | Data Engineer I | Dubuque, IA |  | Nov&nbsp;20 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/scuc8h6i7/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/scuc8h6i7/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
@@ -477,8 +475,6 @@
 | **SpaceX** | New Graduate Engineer, Electrical (Starfall) | Hawthorne, CA | \$105K to \$140K/yr | Nov&nbsp;21 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/shpsmkoju/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/shpsmkoju/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **SpaceX** | New Graduate Engineer, Propulsion (Raptor) | Hawthorne, CA | \$100K to \$130K/yr | Nov&nbsp;20 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/sd3bw9nc0/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sd3bw9nc0/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Astera Labs Early Career - North America 2027** | Post-Si Electrical Validation Engineer NCG | San Jose, CA | \$140K to \$160K/yr | Nov&nbsp;20 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/sguvgd6z3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sguvgd6z3/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Facllc** | Electrical Designer I | Denver, CO |  | Nov&nbsp;20 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/sbs2s2m0u/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sbs2s2m0u/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Rocket Lab Corporation** | Radar RF Design Engineer I <kbd>clearance</kbd> | Long Beach, CA | \$88K to \$132K/yr | Nov&nbsp;20 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/scgvr9fum/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/scgvr9fum/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
