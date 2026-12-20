@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**437 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 20, 2026, 2:56 am ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**436 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 20, 2026, 2:56 am ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (162) · [AI and ML](#entry-level-ai-and-ml-jobs) (43) · [Data](#entry-level-data-jobs) (37) · [Security](#entry-level-security-jobs) (29) · [Product and design](#entry-level-product-and-design-jobs) (12) · [Hardware](#entry-level-hardware-jobs) (154) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (162) · [AI and ML](#entry-level-ai-and-ml-jobs) (43) · [Data](#entry-level-data-jobs) (36) · [Security](#entry-level-security-jobs) (29) · [Product and design](#entry-level-product-and-design-jobs) (12) · [Hardware](#entry-level-hardware-jobs) (154) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -268,7 +268,6 @@
 | **Resurgent Capital Services** | Data Scientist I | Greenville, SC |  | Nov&nbsp;22 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/snhbesw9m/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/snhbesw9m/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **New Jersey Institute of Technology** | Hourly Data Analyst | Guttenberg, NJ | \$30/hr | Nov&nbsp;22 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/sq4z6f16r/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sq4z6f16r/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **HealthCheck360** | Data Engineer I | Dubuque, IA |  | Nov&nbsp;20 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/scuc8h6i7/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/scuc8h6i7/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **City of New York** | Junior Data Analytics & Automation Specialist | New York City, NY |  | Nov&nbsp;20 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/sc8ol22wx/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sc8ol22wx/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
