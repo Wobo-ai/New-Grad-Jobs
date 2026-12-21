@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**427 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 21, 2026, 2:18 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**425 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 21, 2026, 2:18 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (156) · [AI and ML](#entry-level-ai-and-ml-jobs) (44) · [Data](#entry-level-data-jobs) (36) · [Security](#entry-level-security-jobs) (28) · [Product and design](#entry-level-product-and-design-jobs) (11) · [Hardware](#entry-level-hardware-jobs) (152) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (156) · [AI and ML](#entry-level-ai-and-ml-jobs) (44) · [Data](#entry-level-data-jobs) (36) · [Security](#entry-level-security-jobs) (28) · [Product and design](#entry-level-product-and-design-jobs) (10) · [Hardware](#entry-level-hardware-jobs) (151) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -315,7 +315,6 @@
 | **Opal Security** | Product Designer (Contract) | San Francisco, CA (hybrid) |  | Dec&nbsp;8 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/uo8w5tuif/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uo8w5tuif/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Live Nation Entertainment** | Product Management - Festiverse, College Associate | New York City, NY | \$20/hr | Dec&nbsp;3 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/u7w73flts/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u7w73flts/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Voya Financial** | IM Entry Level Analyst Program - Product Management Analyst | New York City, NY (hybrid) | \$75K to \$90K/yr | Nov&nbsp;23 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/srrrojroy/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/srrrojroy/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Vcheck** | Associate Product Designer | New York City, NY |  | Nov&nbsp;21 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/sfhr3v1k4/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sfhr3v1k4/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
@@ -474,7 +473,6 @@
 | **Sierra Space** | Mechanical Engineer I | Louisville, CO | \$77K to \$106K/yr | Nov&nbsp;21 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/sj7nx1kao/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sj7nx1kao/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Dynamic Aviation** | Mechanical Engineer <kbd>clearance</kbd> | Bridgewater, VA | \$62K to \$81K/yr | Nov&nbsp;21 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/sguhkssy1/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sguhkssy1/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Thorlabs** | Electrical Engineer I - RF/Microwave | Ann Arbor, MI | \$84K to \$105K/yr | Nov&nbsp;21 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/sgrsj8rhu/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sgrsj8rhu/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Tennessee Tech** | Open Rank - Mechanical and Nuclear Engineering 🎓 | Cookeville, TN |  | Nov&nbsp;21 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/sgjoa9qgr/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sgjoa9qgr/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
