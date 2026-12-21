@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**426 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 20, 2026, 2:02 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**425 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 20, 2026, 2:02 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (155) · [AI and ML](#entry-level-ai-and-ml-jobs) (43) · [Data](#entry-level-data-jobs) (35) · [Security](#entry-level-security-jobs) (29) · [Product and design](#entry-level-product-and-design-jobs) (12) · [Hardware](#entry-level-hardware-jobs) (152) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (155) · [AI and ML](#entry-level-ai-and-ml-jobs) (43) · [Data](#entry-level-data-jobs) (35) · [Security](#entry-level-security-jobs) (29) · [Product and design](#entry-level-product-and-design-jobs) (12) · [Hardware](#entry-level-hardware-jobs) (151) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -473,7 +473,6 @@
 | **Thorlabs** | Electrical Engineer I - RF/Microwave | Ann Arbor, MI | \$84K to \$105K/yr | Nov&nbsp;21 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/sgrsj8rhu/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sgrsj8rhu/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Tennessee Tech** | Open Rank - Mechanical and Nuclear Engineering 🎓 | Cookeville, TN |  | Nov&nbsp;21 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/sgjoa9qgr/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sgjoa9qgr/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **SpaceX** | New Graduate Engineer, Electrical (Starfall) | Hawthorne, CA | \$105K to \$140K/yr | Nov&nbsp;21 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/shpsmkoju/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/shpsmkoju/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **SpaceX** | New Graduate Engineer, Propulsion (Raptor) | Hawthorne, CA | \$100K to \$130K/yr | Nov&nbsp;20 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/sd3bw9nc0/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sd3bw9nc0/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
