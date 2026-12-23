@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**435 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 23, 2026, 4:50 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**438 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 23, 2026, 5:05 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (174) · [AI and ML](#entry-level-ai-and-ml-jobs) (42) · [Data](#entry-level-data-jobs) (30) · [Security](#entry-level-security-jobs) (24) · [Product and design](#entry-level-product-and-design-jobs) (12) · [Hardware](#entry-level-hardware-jobs) (153) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (175) · [AI and ML](#entry-level-ai-and-ml-jobs) (43) · [Data](#entry-level-data-jobs) (31) · [Security](#entry-level-security-jobs) (24) · [Product and design](#entry-level-product-and-design-jobs) (12) · [Hardware](#entry-level-hardware-jobs) (153) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -17,6 +17,7 @@
 | **The Ohio State University** | Associate Applications Developer | Columbus, OH |  | Dec&nbsp;22 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/wvrl1fxi9/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wvrl1fxi9/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **GreatAmerica Financial Services** | Software Engineer I | Cedar Rapids, IA (hybrid) |  | Dec&nbsp;22 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/wvrwg6hma/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wvrwg6hma/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Cencora** | Engineer I, Full-Stack Engineering | PA (remote) |  | Dec&nbsp;22 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/wvrnhw6uu/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wvrnhw6uu/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
+| **Anduril Industries** | Scientific Software Engineer <kbd>clearance</kbd> | Broomfield, CO | \$127K to \$170K/yr | Dec&nbsp;22 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/wvw4gjhc5/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wvw4gjhc5/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **HoneywellCareerSite-2** | Software Engineer I | Clearwater, FL (hybrid) |  | Dec&nbsp;22 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/wnje39q6z/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wnje39q6z/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **DNV** | Junior Software Developer | Corvallis, OR (hybrid) |  | Dec&nbsp;22 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/wmq8a12ur/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wmq8a12ur/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **City of New York** | Computer Associate (Software), Level I | New York City, NY |  | Dec&nbsp;22 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/wn7m0g8r4/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wn7m0g8r4/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
@@ -194,6 +195,7 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **Databricks** | AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027) 🎓 | New York City, NY (hybrid) |  | Dec&nbsp;23 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/wvv5vy6fi/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wvv5vy6fi/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Weekday AI** | Junior Machine Learning Engineer | Remote (US) | \$60 to \$120/hr | Dec&nbsp;21 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/wh26aey79/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wh26aey79/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Trane Technologies** | 2027 Accelerated Development Program – AI & Analytics | Davidson, NC (hybrid) |  | Dec&nbsp;20 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/wltovgljo/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wltovgljo/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **GDIT** | AI/ML Security Specialist Junior <kbd>clearance</kbd> | Ashburn, VA (hybrid) | \$110K to \$132K/yr | Dec&nbsp;20 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/wk424r1im/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wk424r1im/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
@@ -243,6 +245,7 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **C5MI Insight** | Data Analyst I <kbd>clearance</kbd> | Huntsville, AL | \$29 to \$37/hr | Dec&nbsp;23 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/wvv6v3i4k/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wvv6v3i4k/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Boomi** | Data Engineer I | Remote (US) |  | Dec&nbsp;22 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/wsa2yj0m0/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wsa2yj0m0/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **All** | Data Engineering Associate | Des Moines, IA | \$87K to \$108K/yr | Dec&nbsp;22 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/wkrc8vx23/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wkrc8vx23/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **ION Group** | Product Management Quantitative Analyst, 2027 Leadership Development Program, Uniondale | Uniondale, NY |  | Dec&nbsp;21 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/wn5i7v2xb/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wn5i7v2xb/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
