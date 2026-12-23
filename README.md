@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**436 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 22, 2026, 4:40 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**432 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 22, 2026, 4:40 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (170) · [AI and ML](#entry-level-ai-and-ml-jobs) (44) · [Data](#entry-level-data-jobs) (34) · [Security](#entry-level-security-jobs) (28) · [Product and design](#entry-level-product-and-design-jobs) (11) · [Hardware](#entry-level-hardware-jobs) (149) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (171) · [AI and ML](#entry-level-ai-and-ml-jobs) (43) · [Data](#entry-level-data-jobs) (32) · [Security](#entry-level-security-jobs) (26) · [Product and design](#entry-level-product-and-design-jobs) (11) · [Hardware](#entry-level-hardware-jobs) (149) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -14,6 +14,7 @@
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | **HoneywellCareerSite-2** | Software Engineer I | Clearwater, FL (hybrid) |  | Dec&nbsp;22 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/wnje39q6z/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wnje39q6z/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
+| **DNV** | Junior Software Developer | Corvallis, OR (hybrid) |  | Dec&nbsp;22 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/wmq8a12ur/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wmq8a12ur/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **City of New York** | Computer Associate (Software), Level I | New York City, NY |  | Dec&nbsp;22 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/wn7m0g8r4/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wn7m0g8r4/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **SAIC** | Junior Software Engineer | Reston, VA (hybrid) |  | Dec&nbsp;22 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/wldqf9qf5/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wldqf9qf5/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Candidate Experience Site - Lateral** | Engineering - Cloud Solutions - Cloud Migration Engineer - Software Engineer - Associate - Seattle | Seattle, WA |  | Dec&nbsp;22 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/wkui2kjj9/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wkui2kjj9/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
@@ -233,7 +234,6 @@
 | **Scout AI** | AI Engineer, AI/ML and Agent Harnessing (New Grad, 2027) <kbd>clearance</kbd> | Sunnyvale, CA |  | Nov&nbsp;25 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/sztfcmxbw/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sztfcmxbw/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Weekday AI** | Remote AI Data Contributor | Remote (US) | \$10/hr | Nov&nbsp;25 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/su7uq0ubj/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/su7uq0ubj/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Worldpac** | Associate AI Engineer | IL | \$83K to \$139K/yr | Nov&nbsp;24 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tiodgrz2m/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tiodgrz2m/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **GlobalFoundries** | Corporate Application Engineer, Physical AI (2027 New College Graduate) | Richardson, TX | \$86K to \$148K/yr | Nov&nbsp;22 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/so08xq0o7/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/so08xq0o7/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
@@ -273,8 +273,6 @@
 | **Cone Health** | Cone Health HeartCare Data Analyst | NC |  | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/trayge01u/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/trayge01u/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Cedars-Sinai** | Research Associate Data Scientist - Levy Lab - Digital Pathology | Los Angeles, CA |  | Nov&nbsp;25 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/sujfieln2/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sujfieln2/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Pronghorn** | Jr. Data Analyst | Alpharetta, GA |  | Nov&nbsp;25 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/st02mph8y/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/st02mph8y/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Resurgent Capital Services** | Data Scientist I | Greenville, SC |  | Nov&nbsp;22 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/snhbesw9m/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/snhbesw9m/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **New Jersey Institute of Technology** | Hourly Data Analyst | Guttenberg, NJ | \$30/hr | Nov&nbsp;22 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/sq4z6f16r/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sq4z6f16r/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
@@ -308,8 +306,6 @@
 | **JPMorgan Chase** | Security Engineer I | Plano, TX |  | Nov&nbsp;27 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/t5fchaowz/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/t5fchaowz/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **True Zero Technologies** | Cyber Defense Analyst - Jr (R-00264) | Washington, DC (hybrid) |  | Nov&nbsp;25 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/sxpjo7an4/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sxpjo7an4/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Pendo** | Associate Security Engineer | Raleigh, NC (hybrid) | \$89K to \$107K/yr | Nov&nbsp;23 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/sq7525gxv/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sq7525gxv/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Nordstrom** | Identity Security Engineer 1 - HYBRID | Seattle, WA (hybrid) | \$105K to \$163K/yr | Nov&nbsp;22 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/spzm88ete/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/spzm88ete/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **athenahealth** | Associate Application Security Engineer | Remote (US) | \$96K to \$162K/yr | Nov&nbsp;22 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/snh2fb1j8/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/snh2fb1j8/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
@@ -335,6 +331,7 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **ASRC Federal** | ORION Manufacturing Mechanical Engineer, Associate | Merritt Island, FL |  | Dec&nbsp;22 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/wmqbqp5m2/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wmqbqp5m2/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Hologic** | Manufacturing Engineer 1 | Newark, DE +1 | \$68K to \$106K/yr | Dec&nbsp;22 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/wl908udjp/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wl908udjp/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Rio Tinto** | Graduate-Electrical Engineer | Salt Lake City, UT |  | Dec&nbsp;21 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/wqs9lwpvs/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wqs9lwpvs/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **PCI Pharma** | Process Engineer I | Philadelphia, PA |  | Dec&nbsp;21 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/wqso31ps3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wqso31ps3/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
@@ -483,7 +480,6 @@
 | **Legence** | Mechanical Engineer - CMTA Energy Solutions | Indianapolis, IN |  | Nov&nbsp;24 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/spgqelykz/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/spgqelykz/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **H&H** | Electrical Designer | Fort Lauderdale, FL |  | Nov&nbsp;24 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/sp81c11v1/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sp81c11v1/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **AAON** | Mechanical Engineer I | Longview, TX |  | Nov&nbsp;23 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/sv307nkzs/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sv307nkzs/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Applied Materials** | New College Grad Test Engineer I (Bachelors - Gloucester, MA) | Gloucester, MA | \$66K to \$90K/yr | Nov&nbsp;22 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/sq4w2f2h9/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sq4w2f2h9/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
