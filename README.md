@@ -1,6 +1,6 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**433 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 24, 2026, 5:52 am ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**433 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 24, 2026, 12:48 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
@@ -181,7 +181,7 @@
 | **Parallel Web Systems** | Early Career Software Engineer, Developer Experience | San Francisco, CA |  | Nov&nbsp;25 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/sxg3ikbgl/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sxg3ikbgl/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **JPMorgan Chase** | Software Engineer I-Java / Springboot / SQL | Newark, DE |  | Nov&nbsp;25 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/swj4hmr3x/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/swj4hmr3x/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Veeva Systems** | Associate Software Engineer - 2027 Start Dates | Raleigh, NC | \$113K/yr | Nov&nbsp;24 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/svb8jnx2l/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/svb8jnx2l/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Interstates** | Control Systems Developer I | Sioux Center, IA +1 |  | Nov&nbsp;24 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/sv7djyqff/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sv7djyqff/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
+| **Interstates** | Control Systems Developer I | Sioux Center, IA |  | Nov&nbsp;24 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/sv7djyqff/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sv7djyqff/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
