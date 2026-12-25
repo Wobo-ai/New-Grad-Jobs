@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**412 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 25, 2026, 1:20 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**411 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 25, 2026, 1:20 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (160) · [AI and ML](#entry-level-ai-and-ml-jobs) (43) · [Data](#entry-level-data-jobs) (29) · [Security](#entry-level-security-jobs) (24) · [Product and design](#entry-level-product-and-design-jobs) (11) · [Hardware](#entry-level-hardware-jobs) (145) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (159) · [AI and ML](#entry-level-ai-and-ml-jobs) (43) · [Data](#entry-level-data-jobs) (29) · [Security](#entry-level-security-jobs) (24) · [Product and design](#entry-level-product-and-design-jobs) (11) · [Hardware](#entry-level-hardware-jobs) (145) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -172,7 +172,6 @@
 | **Leidos** | Junior Cloud/SecDevOps Engineer <kbd>clearance</kbd> | Clarksburg, WV | \$70K to \$126K/yr | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tiqzseun4/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tiqzseun4/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **City of New York** | College Aide (QA Test Automation Engineer) | Brooklyn, NY |  | Nov&nbsp;28 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tcetxa4f5/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tcetxa4f5/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Scout AI** | Software Engineer, Core Systems (New Grad, 2027) <kbd>clearance</kbd> | Sunnyvale, CA |  | Nov&nbsp;25 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/sztffdwxd/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sztffdwxd/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Parallel Web Systems** | Early Career Software Engineer, Developer Experience | San Francisco, CA |  | Nov&nbsp;25 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/sxg3ikbgl/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sxg3ikbgl/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
