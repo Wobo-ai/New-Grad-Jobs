@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**433 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 24, 2026, 2:49 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**430 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 24, 2026, 2:49 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (169) · [AI and ML](#entry-level-ai-and-ml-jobs) (44) · [Data](#entry-level-data-jobs) (32) · [Security](#entry-level-security-jobs) (25) · [Product and design](#entry-level-product-and-design-jobs) (11) · [Hardware](#entry-level-hardware-jobs) (152) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (169) · [AI and ML](#entry-level-ai-and-ml-jobs) (43) · [Data](#entry-level-data-jobs) (32) · [Security](#entry-level-security-jobs) (25) · [Product and design](#entry-level-product-and-design-jobs) (11) · [Hardware](#entry-level-hardware-jobs) (150) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -232,7 +232,6 @@
 | **Mayo Clinic** | Associate AI/ML Engineer | Rochester, MN |  | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tkqi0eeuz/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tkqi0eeuz/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **NVIDIA** | Deep Learning Software Engineer, Inference and Model Optimization - New College Grad 2027 🎓 | Santa Clara, CA | \$120K to \$247K/yr | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tmddwxizj/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tmddwxizj/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Scout AI** | AI Engineer, AI/ML and Agent Harnessing (New Grad, 2027) <kbd>clearance</kbd> | Sunnyvale, CA |  | Nov&nbsp;25 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/sztfcmxbw/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sztfcmxbw/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Worldpac** | Associate AI Engineer | IL | \$83K to \$139K/yr | Nov&nbsp;24 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tiodgrz2m/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tiodgrz2m/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
@@ -479,8 +478,6 @@
 | **WSP** | Early Professional Mechanical Engineer – Overhead Transmission Lines | Reno, NV | \$64K to \$88K/yr | Nov&nbsp;25 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/swe2tvqm5/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/swe2tvqm5/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **AEVEX** | Mechanical Engineer I | Baltimore, MD | \$83K to \$103K/yr | Nov&nbsp;25 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/szs88sgcf/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/szs88sgcf/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Longshot** | Mechanical Engineer I | Alameda, CA |  | Nov&nbsp;25 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/st6vu8myx/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/st6vu8myx/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **IMEG** | Mechanical Engineering New Grad \| New York, NY | New York City, NY (hybrid) | \$82K to \$86K/yr | Nov&nbsp;24 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/sx5jmng99/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sx5jmng99/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **GE Vernova** | GE Vernova Product Definition Engineer Electrical & Instrumentation | Greenville, SC (hybrid) | \$72K to \$108K/yr | Nov&nbsp;24 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/swq0ugmqj/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/swq0ugmqj/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
