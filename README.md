@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**421 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 25, 2026, 12:50 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**418 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 25, 2026, 1:20 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (165) · [AI and ML](#entry-level-ai-and-ml-jobs) (43) · [Data](#entry-level-data-jobs) (29) · [Security](#entry-level-security-jobs) (25) · [Product and design](#entry-level-product-and-design-jobs) (11) · [Hardware](#entry-level-hardware-jobs) (148) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (164) · [AI and ML](#entry-level-ai-and-ml-jobs) (43) · [Data](#entry-level-data-jobs) (29) · [Security](#entry-level-security-jobs) (24) · [Product and design](#entry-level-product-and-design-jobs) (11) · [Hardware](#entry-level-hardware-jobs) (147) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -130,7 +130,6 @@
 | ↳ | SIGINT Systems Engineer - Junior <kbd>clearance</kbd> | Denver, CO | \$114K to \$146K/yr | Dec&nbsp;8 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/ukgzl26rd/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ukgzl26rd/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **HoneywellCareerSite-2** | Avionics Systems Engineer I | Phoenix, AZ |  | Dec&nbsp;8 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/ukk9y7snd/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ukk9y7snd/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Rocket Lab Corporation** | Flight Software Engineer I | Littleton, CO | \$81K to \$112K/yr | Dec&nbsp;8 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/ukfxp8u15/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ukfxp8u15/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **MetroStar** | Associate Software Engineer (6932) | Reston, VA (hybrid) | \$80K to \$85K/yr | Dec&nbsp;8 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/ukgdl9qy3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ukgdl9qy3/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Mayo Clinic** | Associate Software Engineer - IS Mod - Limited Tenure | Rochester, MN (hybrid) |  | Dec&nbsp;8 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/ujodqd8nj/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ujodqd8nj/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Relativity Space** | Infrastructure Engineer I <kbd>clearance</kbd> | MS | \$90K to \$136K/yr | Dec&nbsp;8 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/ul1hcbfce/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ul1hcbfce/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **ION Group** | Software Developer, 2027 Leadership Development Program, Houston | Houston, TX |  | Dec&nbsp;8 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/uke6xhx8x/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uke6xhx8x/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
@@ -295,7 +294,6 @@
 | **IDMe** | Product Security Engineer | Mountain View, CA | \$122K to \$157K/yr | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tls1f1020/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tls1f1020/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Motorola Solutions** | Security Operations Center (SOC) Analyst I (Night Shift) | Schaumburg, IL | \$85K to \$90K/yr | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tsenxzojg/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tsenxzojg/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **JPMorgan Chase** | Security Engineer I | Plano, TX |  | Nov&nbsp;27 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/t5fchaowz/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/t5fchaowz/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **True Zero Technologies** | Cyber Defense Analyst - Jr (R-00264) | Washington, DC (hybrid) |  | Nov&nbsp;25 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/sxpjo7an4/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sxpjo7an4/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
@@ -468,7 +466,6 @@
 | **IMEG** | Mechanical Engineering New Graduate \| St. Louis, MO | St. Louis, MO |  | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tiu3bjf5e/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tiu3bjf5e/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **UL Solutions** | Electrical Engineer | Northbrook, IL | \$75K to \$85K/yr | Nov&nbsp;26 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/szenx3bw3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/szenx3bw3/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Axon** | Mechanical Design Engineer I (Hybrid) | Sterling, VA (hybrid) | \$90K to \$144K/yr | Nov&nbsp;25 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/szw58minl/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/szw58minl/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Rocket Lab Corporation** | Spacecraft Propulsion Components Engineer I <kbd>clearance</kbd> | Long Beach, CA | \$82K to \$113K/yr | Nov&nbsp;25 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/szj7x3frr/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/szj7x3frr/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
