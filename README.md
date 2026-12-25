@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**424 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 25, 2026, 1:43 am ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**422 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 25, 2026, 2:50 am ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (165) · [AI and ML](#entry-level-ai-and-ml-jobs) (43) · [Data](#entry-level-data-jobs) (31) · [Security](#entry-level-security-jobs) (25) · [Product and design](#entry-level-product-and-design-jobs) (11) · [Hardware](#entry-level-hardware-jobs) (149) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (165) · [AI and ML](#entry-level-ai-and-ml-jobs) (43) · [Data](#entry-level-data-jobs) (29) · [Security](#entry-level-security-jobs) (25) · [Product and design](#entry-level-product-and-design-jobs) (11) · [Hardware](#entry-level-hardware-jobs) (149) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -247,7 +247,6 @@
 | **Harvard University** | Strategic Analytics Fellow | Cambridge, MA (hybrid) |  | Dec&nbsp;18 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/w4t7kjcu9/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w4t7kjcu9/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **StubHub** | Analytics Engineer I - FinTech | New York City, NY (hybrid) | \$120K to \$180K/yr | Dec&nbsp;17 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/vylxv74b5/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vylxv74b5/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Acosta** | Client Data Analyst I | Bentonville, AR (hybrid) |  | Dec&nbsp;17 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/vvrdezyob/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vvrdezyob/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Wawa, Inc.** | Associate Data Engineer | PA |  | Dec&nbsp;16 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/vybn2gobs/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vybn2gobs/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **HUB International** | Business Intelligence Associate | Wilmington, MA | \$20 to \$31/hr | Dec&nbsp;16 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/vxcr315vp/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vxcr315vp/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Auto-Owners Insurance** | Business Intelligence Developer | Lansing, MI (hybrid) |  | Dec&nbsp;16 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/w04taiupq/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w04taiupq/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Protective** | Associate Data Engineer (Fabric, Power BI, SQL) – P&C Specialty Insurance | NY (remote) |  | Dec&nbsp;16 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/w49851q5d/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/w49851q5d/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
@@ -265,7 +264,6 @@
 | **Resultant** | Junior Data Engineer - Databricks | Indianapolis, IN |  | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tqhs8kfbz/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tqhs8kfbz/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **ENSCO, Inc.** | Junior Scientific Data Analyst <kbd>clearance</kbd> | Melbourne, FL | \$66K to \$108K/yr | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tqa6wquy4/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tqa6wquy4/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Cone Health** | Cone Health HeartCare Data Analyst | NC |  | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/trayge01u/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/trayge01u/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Cedars-Sinai** | Research Associate Data Scientist - Levy Lab - Digital Pathology | Los Angeles, CA |  | Nov&nbsp;25 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/sujfieln2/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/sujfieln2/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
