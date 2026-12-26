@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**406 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 26, 2026, 2:50 am ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**408 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 26, 2026, 3:07 am ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (158) · [AI and ML](#entry-level-ai-and-ml-jobs) (39) · [Data](#entry-level-data-jobs) (29) · [Security](#entry-level-security-jobs) (24) · [Product and design](#entry-level-product-and-design-jobs) (11) · [Hardware](#entry-level-hardware-jobs) (145) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (158) · [AI and ML](#entry-level-ai-and-ml-jobs) (42) · [Data](#entry-level-data-jobs) (29) · [Security](#entry-level-security-jobs) (24) · [Product and design](#entry-level-product-and-design-jobs) (11) · [Hardware](#entry-level-hardware-jobs) (144) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -178,6 +178,9 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **Mindrift** | US Adult with Health Insurance - Freelance AI Data Contributor | AL (remote) +23 | \$5 to \$20/hr | Dec&nbsp;26 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/x9gwoy8f8/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/x9gwoy8f8/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
+| ↳ | Health Insurance Card Images - Freelance AI Data Contributor | AK (remote) +15 | \$5 to \$20/hr | Dec&nbsp;26 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/x9gt12b3i/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/x9gt12b3i/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
+| ↳ | Health Insurance Card Holder - Freelance AI Data Contributor | AK (remote) +21 |  | Dec&nbsp;26 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/x9grwooly/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/x9grwooly/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Databricks** | AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027) 🎓 | New York City, NY (hybrid) |  | Dec&nbsp;23 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/wvv5vy6fi/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wvv5vy6fi/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Weekday AI** | Junior Machine Learning Engineer | Remote (US) | \$60 to \$120/hr | Dec&nbsp;21 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/wh26aey79/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wh26aey79/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Trane Technologies** | 2027 Accelerated Development Program – AI & Analytics | Davidson, NC (hybrid) |  | Dec&nbsp;20 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/wltovgljo/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wltovgljo/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
@@ -453,7 +456,6 @@
 | **Northrop Grumman** | 2026 Associate Energetics Manufacturing Engineer - Elkton MD <kbd>clearance</kbd> | Elkton, MD | \$73K to \$109K/yr | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tlp0orrpj/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tlp0orrpj/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Mueller** | Manufacturing Engineer I | Cleveland, TN |  | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tiol6mj9c/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tiol6mj9c/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **IMEG** | Mechanical Engineering New Graduate \| St. Louis, MO | St. Louis, MO |  | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tiu3bjf5e/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tiu3bjf5e/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **UL Solutions** | Electrical Engineer | Northbrook, IL | \$75K to \$85K/yr | Nov&nbsp;26 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/szenx3bw3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/szenx3bw3/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
