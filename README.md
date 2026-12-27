@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**410 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 27, 2026, 1:51 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**409 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 27, 2026, 2:50 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (161) · [AI and ML](#entry-level-ai-and-ml-jobs) (41) · [Data](#entry-level-data-jobs) (29) · [Security](#entry-level-security-jobs) (24) · [Product and design](#entry-level-product-and-design-jobs) (11) · [Hardware](#entry-level-hardware-jobs) (144) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (161) · [AI and ML](#entry-level-ai-and-ml-jobs) (41) · [Data](#entry-level-data-jobs) (29) · [Security](#entry-level-security-jobs) (23) · [Product and design](#entry-level-product-and-design-jobs) (11) · [Hardware](#entry-level-hardware-jobs) (144) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -288,7 +288,6 @@
 | **The Home Depot** | Cybersecurity Analyst - PII Compliance (Remote) | Remote (US) | \$80K to \$120K/yr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tykir8r2h/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tykir8r2h/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **IDMe** | Product Security Engineer | Mountain View, CA | \$122K to \$157K/yr | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tls1f1020/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tls1f1020/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Motorola Solutions** | Security Operations Center (SOC) Analyst I (Night Shift) | Schaumburg, IL | \$85K to \$90K/yr | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tsenxzojg/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tsenxzojg/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **JPMorgan Chase** | Security Engineer I | Plano, TX |  | Nov&nbsp;27 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/t5fchaowz/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/t5fchaowz/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
