@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**407 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 28, 2026, 1:51 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**407 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 28, 2026, 2:51 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (159) · [AI and ML](#entry-level-ai-and-ml-jobs) (41) · [Data](#entry-level-data-jobs) (29) · [Security](#entry-level-security-jobs) (23) · [Product and design](#entry-level-product-and-design-jobs) (11) · [Hardware](#entry-level-hardware-jobs) (144) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (158) · [AI and ML](#entry-level-ai-and-ml-jobs) (41) · [Data](#entry-level-data-jobs) (30) · [Security](#entry-level-security-jobs) (23) · [Product and design](#entry-level-product-and-design-jobs) (11) · [Hardware](#entry-level-hardware-jobs) (144) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -95,7 +95,6 @@
 | **Jet Propulsion Laboratory** | Scientific Applications Software Engineer I | Pasadena, CA | \$94K to \$116K/yr | Dec&nbsp;14 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/vqelcjfhl/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vqelcjfhl/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Fifth Third Bank** | Platform Engineer I | Cincinnati, OH |  | Dec&nbsp;14 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/vist16aya/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vist16aya/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Aspen Technology** | Software Quality Engineer I | Medina, MN | \$80K to \$99K/yr | Dec&nbsp;14 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/vkc83p0rf/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vkc83p0rf/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **American Electric Power** | Associate Infrastructure Engineer | New Albany, OH | \$63K to \$79K/yr | Dec&nbsp;14 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/vj3g7se3m/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vj3g7se3m/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Amentum** | Entry Level Software Engineer <kbd>clearance</kbd> | Dahlgren, VA | \$90K to \$110K/yr | Dec&nbsp;14 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/voov4xwbw/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/voov4xwbw/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **SAIC** | Entry-Level Java Developer | Ashburn, VA (hybrid) |  | Dec&nbsp;14 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/ve8zf6t05/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ve8zf6t05/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Rocket Companies** | Software Engineer I | Detroit, MI |  | Dec&nbsp;13 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/vd19metzo/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vd19metzo/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
@@ -227,6 +226,7 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **Washington University in St. Louis** | Data Analyst (Part-Time/Remote) - Nephrology | Remote (US) | \$17 to \$25/hr | Dec&nbsp;27 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/xon6m39vd/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xon6m39vd/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **C5MI Insight** | Data Analyst I <kbd>clearance</kbd> | Huntsville, AL | \$29 to \$37/hr | Dec&nbsp;23 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/wvv6v3i4k/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wvv6v3i4k/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Great American Insurance Group** | Associate Data Scientist - 2027 Graduate Development Program | Richfield, OH (hybrid) |  | Dec&nbsp;22 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/wy2vcvjsb/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wy2vcvjsb/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Boomi** | Data Engineer I | Remote (US) |  | Dec&nbsp;22 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/wsa2yj0m0/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wsa2yj0m0/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
