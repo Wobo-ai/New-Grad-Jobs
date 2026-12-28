@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**409 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 28, 2026, 3:36 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**412 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 28, 2026, 3:36 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (158) · [AI and ML](#entry-level-ai-and-ml-jobs) (42) · [Data](#entry-level-data-jobs) (30) · [Security](#entry-level-security-jobs) (23) · [Product and design](#entry-level-product-and-design-jobs) (11) · [Hardware](#entry-level-hardware-jobs) (145) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (159) · [AI and ML](#entry-level-ai-and-ml-jobs) (42) · [Data](#entry-level-data-jobs) (31) · [Security](#entry-level-security-jobs) (24) · [Product and design](#entry-level-product-and-design-jobs) (11) · [Hardware](#entry-level-hardware-jobs) (145) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -15,6 +15,7 @@
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | **Altamira Technologies Corp** | Junior Algorithm Developer <kbd>clearance</kbd> | Warrenton, VA | \$100K to \$150K/yr | Dec&nbsp;28 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/xoudk8e14/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xoudk8e14/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Elite Insurance Partners** | Junior Full Stack Engineer | Tampa, FL (hybrid) | \$70K to \$90K/yr | Dec&nbsp;28 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/xorhkdboe/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xorhkdboe/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
+| **Meow** | Software Engineer - December 2026 Graduates | New York City, NY | \$140K to \$150K/yr | Dec&nbsp;28 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/xqj5lqpuq/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xqj5lqpuq/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **NeuroHire** | Full Stack Developer 🎓 | Remote (US) |  | Dec&nbsp;24 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/wziu1avim/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wziu1avim/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Boom Supersonic** | Software Engineer (Early Career, Exceptional Talent) | Denver, CO |  | Dec&nbsp;24 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/wyy9lb1up/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wyy9lb1up/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Hewlett Packard Enterprise** | Software Engineer I | Sunnyvale, CA (hybrid) | \$84K to \$171K/yr | Dec&nbsp;23 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/x4d79v9x2/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/x4d79v9x2/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
@@ -227,6 +228,7 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **Judi Health** | Underwriting Data Analyst | Charlotte, NC | \$63K to \$79K/yr | Dec&nbsp;28 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/xpsaytu1l/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xpsaytu1l/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Washington University in St. Louis** | Data Analyst (Part-Time/Remote) - Nephrology | Remote (US) | \$17 to \$25/hr | Dec&nbsp;27 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/xon6m39vd/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xon6m39vd/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **C5MI Insight** | Data Analyst I <kbd>clearance</kbd> | Huntsville, AL | \$29 to \$37/hr | Dec&nbsp;23 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/wvv6v3i4k/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wvv6v3i4k/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Great American Insurance Group** | Associate Data Scientist - 2027 Graduate Development Program | Richfield, OH (hybrid) |  | Dec&nbsp;22 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/wy2vcvjsb/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wy2vcvjsb/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
@@ -264,6 +266,7 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **Mayo Clinic** | Associate Information Security Engineer | Rochester, MN |  | Dec&nbsp;28 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/xppk80led/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xppk80led/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Legato Security** | Security Operations Center (SOC) Analyst, L1 | Salt Lake City, UT |  | Dec&nbsp;23 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/x0na96ddx/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/x0na96ddx/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Northrop Grumman** | Associate Cybersecurity Analyst - Roy Utah <kbd>clearance</kbd> | Roy, UT | \$82K to \$122K/yr | Dec&nbsp;23 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/x2ogs6vnw/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/x2ogs6vnw/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Brs** | Cloud Security Analyst I <kbd>clearance</kbd> | San Antonio, TX |  | Dec&nbsp;18 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/vy90h8sxf/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/vy90h8sxf/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
