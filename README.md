@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**410 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 29, 2026, 3:48 am ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**412 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 29, 2026, 3:48 am ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (155) · [AI and ML](#entry-level-ai-and-ml-jobs) (42) · [Data](#entry-level-data-jobs) (31) · [Security](#entry-level-security-jobs) (24) · [Product and design](#entry-level-product-and-design-jobs) (11) · [Hardware](#entry-level-hardware-jobs) (147) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (155) · [AI and ML](#entry-level-ai-and-ml-jobs) (42) · [Data](#entry-level-data-jobs) (31) · [Security](#entry-level-security-jobs) (25) · [Product and design](#entry-level-product-and-design-jobs) (11) · [Hardware](#entry-level-hardware-jobs) (148) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -262,6 +262,7 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **Workstreet** | GRC Engineer I (CMMC) | Remote (US) |  | Dec&nbsp;29 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/xuwr46wvj/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xuwr46wvj/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Mayo Clinic** | Associate Information Security Engineer | Rochester, MN |  | Dec&nbsp;28 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/xppk80led/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xppk80led/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Legato Security** | Security Operations Center (SOC) Analyst, L1 | Salt Lake City, UT |  | Dec&nbsp;23 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/x0na96ddx/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/x0na96ddx/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Northrop Grumman** | Associate Cybersecurity Analyst - Roy Utah <kbd>clearance</kbd> | Roy, UT | \$82K to \$122K/yr | Dec&nbsp;23 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/x2ogs6vnw/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/x2ogs6vnw/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
@@ -311,6 +312,7 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **Honeywell** | Manufacturing Engineer I | Northford, CT | \$67K to \$84K/yr | Dec&nbsp;29 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/xt0gmryy7/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xt0gmryy7/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Formosa Plastics** | Mechanical Maintenance Engineer | Point Comfort, TX |  | Dec&nbsp;28 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/xplg9n6r8/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xplg9n6r8/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | ↳ | Process Engineer I | Point Comfort, TX |  | Dec&nbsp;28 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/xplg8qult/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xplg8qult/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Northrop Grumman** | 2027 Associate Engineer Electrical / Engineer Electrical <kbd>clearance</kbd> | Palmdale, CA | \$79K to \$118K/yr | Dec&nbsp;27 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/xrrhbzknd/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xrrhbzknd/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
