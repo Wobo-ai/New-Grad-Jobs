@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**417 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 29, 2026, 3:45 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**418 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 29, 2026, 3:45 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (158) · [AI and ML](#entry-level-ai-and-ml-jobs) (42) · [Data](#entry-level-data-jobs) (31) · [Security](#entry-level-security-jobs) (26) · [Product and design](#entry-level-product-and-design-jobs) (12) · [Hardware](#entry-level-hardware-jobs) (148) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (158) · [AI and ML](#entry-level-ai-and-ml-jobs) (42) · [Data](#entry-level-data-jobs) (31) · [Security](#entry-level-security-jobs) (26) · [Product and design](#entry-level-product-and-design-jobs) (12) · [Hardware](#entry-level-hardware-jobs) (149) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -317,6 +317,7 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **Rocket Lab Corporation** | Electrical Engineer I | Tempe, AZ |  | Dec&nbsp;29 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/xwpzm832w/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xwpzm832w/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Honeywell** | Manufacturing Engineer I | Northford, CT | \$67K to \$84K/yr | Dec&nbsp;29 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/xt0gmryy7/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xt0gmryy7/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Applied Materials** | Manufacturing Engineer I | Austin, TX | \$66K to \$90K/yr | Dec&nbsp;28 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/xvi4r4xeh/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xvi4r4xeh/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Amcor** | Process Engineer I | Oshkosh, WI |  | Dec&nbsp;28 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/xvgb7mhz9/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xvgb7mhz9/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
