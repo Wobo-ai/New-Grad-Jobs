@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**418 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 29, 2026, 3:45 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**419 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 29, 2026, 3:45 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (158) · [AI and ML](#entry-level-ai-and-ml-jobs) (42) · [Data](#entry-level-data-jobs) (31) · [Security](#entry-level-security-jobs) (26) · [Product and design](#entry-level-product-and-design-jobs) (12) · [Hardware](#entry-level-hardware-jobs) (149) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (158) · [AI and ML](#entry-level-ai-and-ml-jobs) (42) · [Data](#entry-level-data-jobs) (31) · [Security](#entry-level-security-jobs) (27) · [Product and design](#entry-level-product-and-design-jobs) (12) · [Hardware](#entry-level-hardware-jobs) (149) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -265,6 +265,7 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **CSX** | Security Engineer I - SOC | Jacksonville, FL |  | Dec&nbsp;29 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/xw84gft1d/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xw84gft1d/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Workstreet** | GRC Engineer I (CMMC) | Remote (US) |  | Dec&nbsp;29 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/xuwr46wvj/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xuwr46wvj/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Mayo Clinic** | Associate Information Security Engineer | Rochester, MN |  | Dec&nbsp;28 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/xppk80led/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xppk80led/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Amentum** | Information System Security Officer (ISSO) / Cybersecurity Analyst | Houston, TX | from \$62K/yr | Dec&nbsp;27 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/xvief31rq/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xvief31rq/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
