@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**413 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 28, 2026, 3:36 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**412 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 28, 2026, 3:36 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (158) · [AI and ML](#entry-level-ai-and-ml-jobs) (42) · [Data](#entry-level-data-jobs) (31) · [Security](#entry-level-security-jobs) (24) · [Product and design](#entry-level-product-and-design-jobs) (11) · [Hardware](#entry-level-hardware-jobs) (147) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (157) · [AI and ML](#entry-level-ai-and-ml-jobs) (42) · [Data](#entry-level-data-jobs) (31) · [Security](#entry-level-security-jobs) (24) · [Product and design](#entry-level-product-and-design-jobs) (11) · [Hardware](#entry-level-hardware-jobs) (147) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -50,7 +50,6 @@
 | **Leidos** | Junior Systems Engineer – Reliability & Mission Assurance <kbd>clearance</kbd> | Huntsville, AL | \$72K to \$129K/yr | Dec&nbsp;20 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/wk95d26qd/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wk95d26qd/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Jet Propulsion Laboratory** | Operations Systems Engineer, Level I – M2020 | Pasadena, CA | \$99K to \$119K/yr | Dec&nbsp;20 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/wlvajblvq/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wlvajblvq/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | ↳ | Operations Systems Engineer I - Uplink Operations for Surface Missions Group | Pasadena, CA | \$99K to \$119K/yr | Dec&nbsp;20 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/wlvaio39g/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wlvaio39g/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Highmark Health** | Associate Software Engineer | PA (remote) | \$68K to \$108K/yr | Dec&nbsp;20 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/wltvd1fn9/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wltvd1fn9/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **GDIT** | Junior Systems Engineer - TS/SCI /w poly <kbd>clearance</kbd> | Annapolis Junction, MD (hybrid) | \$82K to \$111K/yr | Dec&nbsp;20 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/wqvbbutqi/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wqvbbutqi/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **AtkinsRéalis** | Water Infrastructure Engineer | MI | \$65K to \$85K/yr | Dec&nbsp;20 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/woxc0x3es/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/woxc0x3es/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Astreya** | Systems Engineer I | San Francisco, CA | \$35 to \$55/hr | Dec&nbsp;20 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/wkcc6wcyd/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wkcc6wcyd/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
