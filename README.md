@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**409 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 29, 2026, 3:45 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**408 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 30, 2026, 12:51 am ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (155) · [AI and ML](#entry-level-ai-and-ml-jobs) (41) · [Data](#entry-level-data-jobs) (31) · [Security](#entry-level-security-jobs) (27) · [Product and design](#entry-level-product-and-design-jobs) (12) · [Hardware](#entry-level-hardware-jobs) (143) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (154) · [AI and ML](#entry-level-ai-and-ml-jobs) (41) · [Data](#entry-level-data-jobs) (31) · [Security](#entry-level-security-jobs) (27) · [Product and design](#entry-level-product-and-design-jobs) (12) · [Hardware](#entry-level-hardware-jobs) (143) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -29,7 +29,6 @@
 | ↳ | RF Systems Engineer I (Onsite) <kbd>clearance</kbd> | El Segundo, CA +1 | \$63K to \$120K/yr | Dec&nbsp;22 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/wxo4e1b6j/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wxo4e1b6j/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **GreatAmerica Financial Services** | Software Engineer I | Cedar Rapids, IA (hybrid) |  | Dec&nbsp;22 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/wvrwg6hma/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wvrwg6hma/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Genuine Parts Company** | Software Engineer I | Birmingham, AL (hybrid) |  | Dec&nbsp;22 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/x02r5qrgi/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/x02r5qrgi/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Cencora** | Engineer I, Full-Stack Engineering | PA (remote) |  | Dec&nbsp;22 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/wvrnhw6uu/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wvrnhw6uu/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Amentum** | SW Developer - Junior (Team 09) <kbd>clearance</kbd> | Washington, DC | \$100K to \$120K/yr | Dec&nbsp;22 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/wy0no3zda/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wy0no3zda/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | ↳ | Cloud Developer – Junior - (Team 03) <kbd>clearance</kbd> | Washington, DC | \$110K to \$130K/yr | Dec&nbsp;22 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/wy0nnlhvy/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wy0nnlhvy/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Anduril Industries** | Scientific Software Engineer <kbd>clearance</kbd> | Broomfield, CO | \$127K to \$170K/yr | Dec&nbsp;22 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/wvw4gjhc5/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wvw4gjhc5/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
