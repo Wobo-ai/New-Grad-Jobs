@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**419 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 29, 2026, 3:45 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**410 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 29, 2026, 3:45 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (158) · [AI and ML](#entry-level-ai-and-ml-jobs) (42) · [Data](#entry-level-data-jobs) (31) · [Security](#entry-level-security-jobs) (27) · [Product and design](#entry-level-product-and-design-jobs) (12) · [Hardware](#entry-level-hardware-jobs) (149) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (156) · [AI and ML](#entry-level-ai-and-ml-jobs) (41) · [Data](#entry-level-data-jobs) (31) · [Security](#entry-level-security-jobs) (27) · [Product and design](#entry-level-product-and-design-jobs) (12) · [Hardware](#entry-level-hardware-jobs) (143) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -169,8 +169,6 @@
 | **Sparksoft Corporation** | Junior Software Engineer | Columbia, MD (hybrid) | \$60K to \$65K/yr | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tqjnaly83/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tqjnaly83/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Niagara Bottling** | IT Developer I - SharePoint/Office 365 | Diamond Bar, CA | \$84K to \$122K/yr | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tsqw1ihmu/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tsqw1ihmu/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Jet Propulsion Laboratory** | Robotics Systems Engineer I: Rover Planner | Pasadena, CA | \$102K to \$123K/yr | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tnzsls9f1/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tnzsls9f1/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Motorola Solutions** | Software Test Engineer | Los Angeles, CA | \$36 to \$43/hr | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tn7tuo3gl/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tn7tuo3gl/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Leidos** | Junior Cloud/SecDevOps Engineer <kbd>clearance</kbd> | Clarksburg, WV | \$70K to \$126K/yr | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tiqzseun4/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tiqzseun4/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
@@ -219,7 +217,6 @@
 | **Datavisor** | Data Scientist (Entry Level) - LLMs for Fraud Detection 🎓 | Mountain View, CA | \$130K to \$180K/yr | Dec&nbsp;3 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/ttti42fzp/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ttti42fzp/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **NVIDIA** | AI and Quant DevTech Engineer - New College Grad 2027 🎓 | Santa Clara, CA | \$120K to \$247K/yr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/ty53sgptx/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ty53sgptx/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Adobe** | 2027 University Graduate - Machine Learning Engineer 🎓 | San Jose, CA | \$128K to \$239K/yr | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/ty2jqp4ru/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ty2jqp4ru/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **NVIDIA** | Deep Learning Software Engineer, Inference and Model Optimization - New College Grad 2027 🎓 | Santa Clara, CA | \$120K to \$247K/yr | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tmddwxizj/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tmddwxizj/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
@@ -461,12 +458,6 @@
 | **Anduril Industries** | 2027 New Grad Optical Engineer | Waltham, MA | \$101K to \$135K/yr | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tlu3i4o3p/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tlu3i4o3p/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **NOV** | Mechanical Engineer | Fort Worth, TX |  | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/th7hg6cjd/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/th7hg6cjd/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Dell Karriere** | Electrical Engineer 1 -Power | TX |  | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tgt2e9el1/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tgt2e9el1/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Zebra Technologies** | RF Engineer I | Holtsville, NY (hybrid) | \$68K to \$103K/yr | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tgugxyqbf/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tgugxyqbf/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Thermo Fisher Scientific** | Manufacturing Engineer I, Bioproduction Purification (MA) | Chelmsford, MA | \$27 to \$40/hr | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tnbule039/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tnbule039/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **NVIDIA** | Optical Package Test Engineer - New College Grad 2027 | Santa Clara, CA | \$83K to \$169K/yr | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tmddn012o/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tmddn012o/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Northrop Grumman** | 2026 Associate Energetics Manufacturing Engineer - Elkton MD <kbd>clearance</kbd> | Elkton, MD | \$73K to \$109K/yr | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tlp0orrpj/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tlp0orrpj/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Mueller** | Manufacturing Engineer I | Cleveland, TN |  | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tiol6mj9c/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tiol6mj9c/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **IMEG** | Mechanical Engineering New Graduate \| St. Louis, MO | St. Louis, MO |  | Nov&nbsp;29 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tiu3bjf5e/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tiu3bjf5e/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
