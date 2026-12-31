@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**393 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 30, 2026, 8:18 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**394 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 30, 2026, 8:18 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (147) · [AI and ML](#entry-level-ai-and-ml-jobs) (40) · [Data](#entry-level-data-jobs) (29) · [Security](#entry-level-security-jobs) (26) · [Product and design](#entry-level-product-and-design-jobs) (12) · [Hardware](#entry-level-hardware-jobs) (139) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (147) · [AI and ML](#entry-level-ai-and-ml-jobs) (40) · [Data](#entry-level-data-jobs) (30) · [Security](#entry-level-security-jobs) (26) · [Product and design](#entry-level-product-and-design-jobs) (12) · [Hardware](#entry-level-hardware-jobs) (139) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -214,6 +214,7 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **Accenture** | Data Engineer Databricks Junior 6685235 | Walnut Creek, CA (remote) | \$22 to \$32/hr | Dec&nbsp;29 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/y5l7uizzu/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/y5l7uizzu/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Judi Health** | Underwriting Data Analyst | Charlotte, NC | \$63K to \$79K/yr | Dec&nbsp;28 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/xpsaytu1l/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xpsaytu1l/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **C5MI Insight** | Data Analyst I <kbd>clearance</kbd> | Huntsville, AL | \$29 to \$37/hr | Dec&nbsp;23 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/wvv6v3i4k/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wvv6v3i4k/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Great American Insurance Group** | Associate Data Scientist - 2027 Graduate Development Program | Richfield, OH (hybrid) |  | Dec&nbsp;22 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/wy2vcvjsb/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wy2vcvjsb/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
