@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**399 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 30, 2026, 6:13 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**393 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 30, 2026, 7:01 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (149) · [AI and ML](#entry-level-ai-and-ml-jobs) (40) · [Data](#entry-level-data-jobs) (29) · [Security](#entry-level-security-jobs) (27) · [Product and design](#entry-level-product-and-design-jobs) (12) · [Hardware](#entry-level-hardware-jobs) (142) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (147) · [AI and ML](#entry-level-ai-and-ml-jobs) (40) · [Data](#entry-level-data-jobs) (29) · [Security](#entry-level-security-jobs) (26) · [Product and design](#entry-level-product-and-design-jobs) (12) · [Hardware](#entry-level-hardware-jobs) (139) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -160,8 +160,6 @@
 | **Litera** | Associate Software Engineer | Denver, CO (hybrid) | \$105K to \$125K/yr | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tqyzqqd9n/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tqyzqqd9n/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Scout AI** | Software Engineer, Agent Harnessing (New Grad, 2027) <kbd>clearance</kbd> | Sunnyvale, CA |  | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tqzpba8bm/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tqzpba8bm/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Sparksoft Corporation** | Junior Software Engineer | Columbia, MD (hybrid) | \$60K to \$65K/yr | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tqjnaly83/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tqjnaly83/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Niagara Bottling** | IT Developer I - SharePoint/Office 365 | Diamond Bar, CA | \$84K to \$122K/yr | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tsqw1ihmu/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tsqw1ihmu/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Jet Propulsion Laboratory** | Robotics Systems Engineer I: Rover Planner | Pasadena, CA | \$102K to \$123K/yr | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tnzsls9f1/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tnzsls9f1/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
@@ -278,7 +276,6 @@
 | **SAIC** | Cybersecurity Assessor | Oklahoma City, OK |  | Dec&nbsp;3 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/ttzqo6gl3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ttzqo6gl3/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **The Home Depot** | Cybersecurity Analyst - PII Compliance (Remote) | Remote (US) | \$80K to \$120K/yr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tykir8r2h/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tykir8r2h/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **IDMe** | Product Security Engineer | Mountain View, CA | \$122K to \$157K/yr | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tls1f1020/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tls1f1020/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Motorola Solutions** | Security Operations Center (SOC) Analyst I (Night Shift) | Schaumburg, IL +1 | \$85K to \$90K/yr | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tsenxzojg/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tsenxzojg/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
@@ -444,9 +441,6 @@
 | **ARCO Companies** | Electrical Engineer I | Chicago, IL | \$80K to \$100K/yr | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tlulinbnc/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tlulinbnc/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Pond & Company** | Mechanical Engineer I - PDG | Peachtree Corners, GA |  | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tkgnvh1pz/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tkgnvh1pz/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Nifco** | Production Engineering - Manufacturing Engineer I | Shelbyville, KY |  | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tkgjvilcq/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tkgjvilcq/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **NVIDIA** | Verification and Validation Engineer - New College Grad 2026 🎓 | Austin, TX | \$116K to \$267K/yr | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tsnl502hz/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tsnl502hz/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Micron Technology** | New College Grad - ATE Photolithography Process Engineer | Boise, ID |  | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tserja59d/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tserja59d/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Hitachi Digital Services** | Mechanical Engineer I | Holland, MI |  | Nov&nbsp;30 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/toegbd46r/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/toegbd46r/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
