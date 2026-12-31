@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**384 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 31, 2026, 2:51 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**383 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 31, 2026, 2:51 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (145) · [AI and ML](#entry-level-ai-and-ml-jobs) (40) · [Data](#entry-level-data-jobs) (28) · [Security](#entry-level-security-jobs) (23) · [Product and design](#entry-level-product-and-design-jobs) (11) · [Hardware](#entry-level-hardware-jobs) (137) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (145) · [AI and ML](#entry-level-ai-and-ml-jobs) (40) · [Data](#entry-level-data-jobs) (27) · [Security](#entry-level-security-jobs) (23) · [Product and design](#entry-level-product-and-design-jobs) (11) · [Hardware](#entry-level-hardware-jobs) (137) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -239,7 +239,6 @@
 | **University of Chicago** | Data Science Associate, Climate Institute | Chicago, IL | \$29 to \$33/hr | Dec&nbsp;3 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tzhd7se3l/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tzhd7se3l/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **The Home Depot** | Associate Data Scientist - Pro Intelligence | Remote (US) |  | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tykj32cou/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tykj32cou/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Marcus Thomas** | Associate Data Engineer (Cleveland, OH \| Hybrid) | Warrensville Heights, OH |  | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tqz52rwga/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tqz52rwga/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Resultant** | Junior Data Engineer - Databricks | Indianapolis, IN |  | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tqhs8kfbz/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tqhs8kfbz/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
