@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**368 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Jan 1, 2027, 3:48 am ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**371 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Jan 1, 2027, 4:44 am ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (139) · [AI and ML](#entry-level-ai-and-ml-jobs) (35) · [Data](#entry-level-data-jobs) (28) · [Security](#entry-level-security-jobs) (24) · [Product and design](#entry-level-product-and-design-jobs) (11) · [Hardware](#entry-level-hardware-jobs) (131) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (139) · [AI and ML](#entry-level-ai-and-ml-jobs) (38) · [Data](#entry-level-data-jobs) (28) · [Security](#entry-level-security-jobs) (24) · [Product and design](#entry-level-product-and-design-jobs) (11) · [Hardware](#entry-level-hardware-jobs) (131) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -159,6 +159,9 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **Mindrift** | US Adult with Health Insurance - Freelance AI Data Contributor | CA (remote) +23 |  | Jan&nbsp;1 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/ydhj5zrbj/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ydhj5zrbj/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
+| ↳ | Health Insurance Card Images - Freelance AI Data Contributor | NJ (remote) +34 |  | Jan&nbsp;1 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/ydhf65xbg/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ydhf65xbg/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
+| ↳ | Health Insurance Card Holder - Freelance AI Data Contributor | CA (remote) +34 |  | Jan&nbsp;1 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/ydhe2brqb/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ydhe2brqb/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Xylem** | AI and Automation Solutions Analyst - Entry Level | Clackamas, OR |  | Dec&nbsp;27,&nbsp;2026 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/xoobo55md/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xoobo55md/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **NVIDIA** | AI Research Scientist - New College Grad 2027 🎓 | Santa Clara, CA | \$165K to \$312K/yr | Dec&nbsp;27,&nbsp;2026 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/xrwm26pzq/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xrwm26pzq/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Databricks** | AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027) 🎓 | New York City, NY (hybrid) |  | Dec&nbsp;23,&nbsp;2026 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/wvv5vy6fi/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wvv5vy6fi/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
