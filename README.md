@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**371 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Jan 1, 2027, 4:44 am ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**374 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Jan 1, 2027, 5:11 am ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (139) · [AI and ML](#entry-level-ai-and-ml-jobs) (38) · [Data](#entry-level-data-jobs) (28) · [Security](#entry-level-security-jobs) (24) · [Product and design](#entry-level-product-and-design-jobs) (11) · [Hardware](#entry-level-hardware-jobs) (131) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (140) · [AI and ML](#entry-level-ai-and-ml-jobs) (39) · [Data](#entry-level-data-jobs) (29) · [Security](#entry-level-security-jobs) (24) · [Product and design](#entry-level-product-and-design-jobs) (11) · [Hardware](#entry-level-hardware-jobs) (131) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -13,6 +13,7 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **SAIC** | Software Engineer Associate | Houston, TX (hybrid) |  | Jan&nbsp;1 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/yfsg5ng19/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/yfsg5ng19/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **mthree** | Junior Developer | Chicago, IL | \$62K to \$67K/yr | Dec&nbsp;30,&nbsp;2026 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/y68morf63/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/y68morf63/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **City of New York** | Computer Associate (Software), Level I | New York City, NY |  | Dec&nbsp;30,&nbsp;2026 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/y3tey92v6/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/y3tey92v6/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Rocket Lab Corporation** | Systems Engineer I | Tempe, AZ |  | Dec&nbsp;29,&nbsp;2026 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/y3td43l2f/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/y3td43l2f/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
@@ -162,6 +163,7 @@
 | **Mindrift** | US Adult with Health Insurance - Freelance AI Data Contributor | CA (remote) +23 |  | Jan&nbsp;1 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/ydhj5zrbj/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ydhj5zrbj/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | ↳ | Health Insurance Card Images - Freelance AI Data Contributor | NJ (remote) +34 |  | Jan&nbsp;1 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/ydhf65xbg/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ydhf65xbg/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | ↳ | Health Insurance Card Holder - Freelance AI Data Contributor | CA (remote) +34 |  | Jan&nbsp;1 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/ydhe2brqb/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ydhe2brqb/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
+| **Fortinet** | Early Careers: Applied AI Engineer | Sunnyvale, CA (hybrid) | \$102K to \$124K/yr | Jan&nbsp;1 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/yczcmo1lq/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/yczcmo1lq/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Xylem** | AI and Automation Solutions Analyst - Entry Level | Clackamas, OR |  | Dec&nbsp;27,&nbsp;2026 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/xoobo55md/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xoobo55md/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **NVIDIA** | AI Research Scientist - New College Grad 2027 🎓 | Santa Clara, CA | \$165K to \$312K/yr | Dec&nbsp;27,&nbsp;2026 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/xrwm26pzq/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xrwm26pzq/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Databricks** | AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027) 🎓 | New York City, NY (hybrid) |  | Dec&nbsp;23,&nbsp;2026 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/wvv5vy6fi/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wvv5vy6fi/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
@@ -204,6 +206,7 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **Northwestern Mutual** | Data Engineer I | Milwaukee, WI (hybrid) | \$76K to \$113K/yr | Dec&nbsp;30,&nbsp;2026 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/yfuv6ii0i/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/yfuv6ii0i/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Accenture** | Data Engineer Databricks Junior 6685235 | Walnut Creek, CA (remote) | \$22 to \$32/hr | Dec&nbsp;29,&nbsp;2026 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/y5l7uizzu/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/y5l7uizzu/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Judi Health** | Underwriting Data Analyst | Charlotte, NC | \$63K to \$79K/yr | Dec&nbsp;28,&nbsp;2026 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/xpsaytu1l/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/xpsaytu1l/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **C5MI Insight** | Data Analyst I <kbd>clearance</kbd> | Huntsville, AL | \$29 to \$37/hr | Dec&nbsp;23,&nbsp;2026 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/wvv6v3i4k/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/wvv6v3i4k/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
