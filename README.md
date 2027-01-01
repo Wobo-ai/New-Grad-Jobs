@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**381 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 31, 2026, 2:51 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**375 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Dec 31, 2026, 2:51 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (144) · [AI and ML](#entry-level-ai-and-ml-jobs) (40) · [Data](#entry-level-data-jobs) (27) · [Security](#entry-level-security-jobs) (23) · [Product and design](#entry-level-product-and-design-jobs) (11) · [Hardware](#entry-level-hardware-jobs) (136) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (141) · [AI and ML](#entry-level-ai-and-ml-jobs) (39) · [Data](#entry-level-data-jobs) (27) · [Security](#entry-level-security-jobs) (23) · [Product and design](#entry-level-product-and-design-jobs) (11) · [Hardware](#entry-level-hardware-jobs) (134) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -154,9 +154,6 @@
 | **AeroVironment** | Junior Software Quality Engineer | San Diego, CA | \$67K to \$113K/yr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/txudh34ek/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/txudh34ek/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Acushnet Company** | Associate Product Developer | Fairhaven, MA (hybrid) | \$79K to \$98K/yr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tynvq9ojd/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tynvq9ojd/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Octant Bio** | Software Engineer, Agentic Discovery | Emeryville, CA | \$126K to \$160K/yr | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tqz9s6a4k/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tqz9s6a4k/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Varsity Brands** | Full Stack Developer | Indianapolis, IN |  | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tsyh377me/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tsyh377me/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **RTX** | Associate Software Engineer I – CDS / Engine System Software - Onsite | East Hartford, CT | \$57K to \$109K/yr | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/ttnnsxyzz/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ttnnsxyzz/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Litera** | Associate Software Engineer | Denver, CO (hybrid) | \$105K to \$125K/yr | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tqyzqqd9n/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tqyzqqd9n/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
@@ -203,7 +200,6 @@
 | **Verisk** | Workforce AI Transformation Associate | Jersey City, NJ (remote) |  | Dec&nbsp;3 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/turaowuuh/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/turaowuuh/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Datavisor** | Data Scientist (Entry Level) - LLMs for Fraud Detection 🎓 | Mountain View, CA | \$130K to \$180K/yr | Dec&nbsp;3 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/ttti42fzp/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ttti42fzp/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **NVIDIA** | AI and Quant DevTech Engineer - New College Grad 2027 🎓 | Santa Clara, CA | \$120K to \$247K/yr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/ty53sgptx/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ty53sgptx/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Adobe** | 2027 University Graduate - Machine Learning Engineer 🎓 | San Jose, CA | \$128K to \$239K/yr | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/ty2jqp4ru/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ty2jqp4ru/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
@@ -427,8 +423,6 @@
 | **RE/SPEC Inc** | Early Career Mechanical Engineer | Morgantown, WV |  | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tvj6umsy8/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tvj6umsy8/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Wabtec** | Mechanical Engineer I | Buffalo Grove, IL | \$56K to \$74K/yr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tvldfx1vg/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tvldfx1vg/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **onsemi** | Manufacturing Engineer 🎓 | Hopewell Junction, NY | \$75K to \$120K/yr | Dec&nbsp;2 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tpo0fjznk/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tpo0fjznk/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Sierra Nevada Corporation** | Mechanical Engineer I <kbd>clearance</kbd> | Hagerstown, MD (hybrid) | \$68K to \$94K/yr | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tsjj3orx9/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tsjj3orx9/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **IMEG** | Mechanical Engineering Graduate - Designer 1 | Germantown, MD | \$76K to \$80K/yr | Dec&nbsp;1 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tvopz3568/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tvopz3568/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
