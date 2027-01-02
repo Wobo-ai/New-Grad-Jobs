@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**362 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Jan 2, 2027, 2:50 am ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**360 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Jan 2, 2027, 3:00 am ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (136) · [AI and ML](#entry-level-ai-and-ml-jobs) (38) · [Data](#entry-level-data-jobs) (27) · [Security](#entry-level-security-jobs) (23) · [Product and design](#entry-level-product-and-design-jobs) (11) · [Hardware](#entry-level-hardware-jobs) (127) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (137) · [AI and ML](#entry-level-ai-and-ml-jobs) (37) · [Data](#entry-level-data-jobs) (27) · [Security](#entry-level-security-jobs) (23) · [Product and design](#entry-level-product-and-design-jobs) (11) · [Hardware](#entry-level-hardware-jobs) (125) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -13,6 +13,7 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **RecordPoint** | Associate Solutions Engineer | Bellevue, WA (hybrid) |  | Jan&nbsp;1 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/yjhsbbrtu/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/yjhsbbrtu/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **SAIC** | Software Engineer Associate | Houston, TX (hybrid) |  | Jan&nbsp;1 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/yfsg5ng19/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/yfsg5ng19/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **mthree** | Junior Developer | Chicago, IL | \$62K to \$67K/yr | Dec&nbsp;30,&nbsp;2026 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/y68morf63/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/y68morf63/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **City of New York** | Computer Associate (Software), Level I | New York City, NY |  | Dec&nbsp;30,&nbsp;2026 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/y3tey92v6/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/y3tey92v6/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
@@ -193,7 +194,6 @@
 | **Exelixis** | Engineer I - AI and Agentics | Alameda, CA | \$144K to \$182K/yr | Dec&nbsp;3,&nbsp;2026 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/u4ojcokl7/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u4ojcokl7/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Celonis** | Associate AI Solution Consultant | Raleigh, NC (hybrid) |  | Dec&nbsp;3,&nbsp;2026 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/u1rbr7p9i/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u1rbr7p9i/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Verisk** | Workforce AI Transformation Associate | Jersey City, NJ (remote) |  | Dec&nbsp;3,&nbsp;2026 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/turaowuuh/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/turaowuuh/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Datavisor** | Data Scientist (Entry Level) - LLMs for Fraud Detection 🎓 | Mountain View, CA | \$130K to \$180K/yr | Dec&nbsp;3,&nbsp;2026 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/ttti42fzp/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ttti42fzp/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
@@ -408,8 +408,6 @@
 | **Mattson** | Manufacturing Engineer 1 | Fremont, CA | \$75K to \$99K/yr | Dec&nbsp;4,&nbsp;2026 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/u0ewe3ew5/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u0ewe3ew5/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **SAIC** | Mechanical Engineer | Crane, IN |  | Dec&nbsp;4,&nbsp;2026 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tzf09hna5/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tzf09hna5/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Abbott** | Electrical Engineer I Neuromodulation | Plano, TX | \$51K to \$101K/yr | Dec&nbsp;3,&nbsp;2026 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tzmsfau4z/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tzmsfau4z/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Personnel Strategies** | Process Engineer - Entry Level | Cincinnati, OH |  | Dec&nbsp;3,&nbsp;2026 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tttt2dvvg/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tttt2dvvg/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| ↳ | Mechanical Engineer - Entry Level | Cleveland, OH +2 |  | Dec&nbsp;3,&nbsp;2026 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tttt0cgsz/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tttt0cgsz/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
