@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**359 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Jan 2, 2027, 3:00 am ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**358 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Jan 2, 2027, 12:43 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (137) · [AI and ML](#entry-level-ai-and-ml-jobs) (36) · [Data](#entry-level-data-jobs) (27) · [Security](#entry-level-security-jobs) (23) · [Product and design](#entry-level-product-and-design-jobs) (11) · [Hardware](#entry-level-hardware-jobs) (125) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (136) · [AI and ML](#entry-level-ai-and-ml-jobs) (36) · [Data](#entry-level-data-jobs) (27) · [Security](#entry-level-security-jobs) (23) · [Product and design](#entry-level-product-and-design-jobs) (11) · [Hardware](#entry-level-hardware-jobs) (125) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -149,7 +149,6 @@
 | **Applied Materials** | Software Engineer New College Grad - BS/MS Degree (Santa Clara, CA) | Santa Clara, CA | \$104K to \$143K/yr | Dec&nbsp;3,&nbsp;2026 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/u35j1tigk/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u35j1tigk/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Relativity Space** | Software Engineer I | Long Beach, CA | \$115K to \$173K/yr | Dec&nbsp;3,&nbsp;2026 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/u1rd2lcgd/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u1rd2lcgd/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **PDW** | Associate Software Quality Engineer – Systems Verification | Huntsville, AL |  | Dec&nbsp;3,&nbsp;2026 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/twsahefw1/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/twsahefw1/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Monarch Quantum** | Robotics Software Engineer | San Diego, CA | \$75K to \$100K/yr | Dec&nbsp;3,&nbsp;2026 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/twawrl75j/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/twawrl75j/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
