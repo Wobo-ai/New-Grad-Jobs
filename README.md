@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**358 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Jan 2, 2027, 12:43 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**357 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Jan 2, 2027, 1:50 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (136) · [AI and ML](#entry-level-ai-and-ml-jobs) (36) · [Data](#entry-level-data-jobs) (27) · [Security](#entry-level-security-jobs) (23) · [Product and design](#entry-level-product-and-design-jobs) (11) · [Hardware](#entry-level-hardware-jobs) (125) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (136) · [AI and ML](#entry-level-ai-and-ml-jobs) (36) · [Data](#entry-level-data-jobs) (27) · [Security](#entry-level-security-jobs) (22) · [Product and design](#entry-level-product-and-design-jobs) (11) · [Hardware](#entry-level-hardware-jobs) (125) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -255,7 +255,6 @@
 | **National Center for Missing & Exploited Children** | Analyst 1, CyberTipline | Alexandria, VA +1 |  | Dec&nbsp;9,&nbsp;2026 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/uolj7iqt3/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uolj7iqt3/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Albany Medical Center** | IT Security Analyst I - Risk Management | Albany, NY | \$65K to \$97K/yr | Dec&nbsp;6,&nbsp;2026 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/uiu4sfly6/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uiu4sfly6/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **DTCC** | Cyber Security Risk Analyst \[2027 EDGE Program\] | Jersey City, NJ (hybrid) |  | Dec&nbsp;5,&nbsp;2026 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/u52e60cwb/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u52e60cwb/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Surgery Partners** | Associate Security Engineer | Brentwood, TN (hybrid) |  | Dec&nbsp;3,&nbsp;2026 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/u1ehsom4x/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u1ehsom4x/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
