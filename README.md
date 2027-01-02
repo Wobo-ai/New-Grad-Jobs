@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**361 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Jan 2, 2027, 12:51 am ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**362 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Jan 2, 2027, 1:50 am ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (136) · [AI and ML](#entry-level-ai-and-ml-jobs) (38) · [Data](#entry-level-data-jobs) (27) · [Security](#entry-level-security-jobs) (23) · [Product and design](#entry-level-product-and-design-jobs) (11) · [Hardware](#entry-level-hardware-jobs) (126) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (136) · [AI and ML](#entry-level-ai-and-ml-jobs) (38) · [Data](#entry-level-data-jobs) (27) · [Security](#entry-level-security-jobs) (23) · [Product and design](#entry-level-product-and-design-jobs) (11) · [Hardware](#entry-level-hardware-jobs) (127) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -283,6 +283,7 @@
 
 | Company | Role | Location | Pay | Posted | Apply&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 | :-- | :-- | :-- | :-- | :-- | :-- |
+| **Cummins All Functions** | Electronic Systems Product Engineer | Shoreview, MN |  | Jan&nbsp;2 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/yhc5qw77m/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/yhc5qw77m/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Opportunità nel Gruppo Legrand – Unisciti a noi Carriere** | Mechanical Engineer I | Kenosha, WI | \$70K to \$85K/yr | Dec&nbsp;31,&nbsp;2026 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/y5yvjeuwj/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/y5yvjeuwj/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Shield** | Engineer I, Mechanical | Dallas, TX |  | Dec&nbsp;30,&nbsp;2026 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/y7flydnco/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/y7flydnco/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **CoorsTek** | Process Engineer I | Hillsboro, OR |  | Dec&nbsp;29,&nbsp;2026 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/y63g3d5xn/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/y63g3d5xn/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
