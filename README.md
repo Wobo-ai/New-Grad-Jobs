@@ -1,11 +1,11 @@
 # <a href="#entry-level-software-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img alt="New Grad Tech Jobs by Wobo" src="assets/banner.png"></picture></a>
 
-**371 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Jan 1, 2027, 2:15 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
+**361 open new grad and entry-level tech jobs in the US for 2026 and 2027 graduates**, kept by Wobo. Read from employers' own career sites; the list is rebuilt every hour (last update Jan 1, 2027, 2:15 pm ET). Entry level here means a first job: no internships, no senior titles. For each role, **View job** opens the job on New Grad List and **Auto apply** lets Wobo apply for you.
 
 > [!TIP]
 > **Tired of applying one by one?** [Let Wobo apply for you](https://www.wobo.ai/?utm_source=github&utm_medium=list&utm_campaign=new-grad&utm_content=tip), with a resume tailored to each job. Free to start.
 
-<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (140) · [AI and ML](#entry-level-ai-and-ml-jobs) (39) · [Data](#entry-level-data-jobs) (28) · [Security](#entry-level-security-jobs) (24) · [Product and design](#entry-level-product-and-design-jobs) (11) · [Hardware](#entry-level-hardware-jobs) (129) · [About this list](#about-this-list)
+<a name="sections"></a>**Sections:** [Software](#entry-level-software-jobs) (136) · [AI and ML](#entry-level-ai-and-ml-jobs) (38) · [Data](#entry-level-data-jobs) (27) · [Security](#entry-level-security-jobs) (23) · [Product and design](#entry-level-product-and-design-jobs) (11) · [Hardware](#entry-level-hardware-jobs) (126) · [About this list](#about-this-list)
 
 🎓 Graduate degree required · <kbd>clearance</kbd> US security clearance required
 
@@ -149,10 +149,6 @@
 | **Relativity Space** | Software Engineer I | Long Beach, CA | \$115K to \$173K/yr | Dec&nbsp;3,&nbsp;2026 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/u1rd2lcgd/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u1rd2lcgd/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **PDW** | Associate Software Quality Engineer – Systems Verification | Huntsville, AL |  | Dec&nbsp;3,&nbsp;2026 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/twsahefw1/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/twsahefw1/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Monarch Quantum** | Robotics Software Engineer | San Diego, CA | \$75K to \$100K/yr | Dec&nbsp;3,&nbsp;2026 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/twawrl75j/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/twawrl75j/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **NVIDIA** | Developer Technology Engineer, Compute Compression and Data Processing – New College Grad 2027 🎓 | Santa Clara, CA | \$120K to \$247K/yr | Dec&nbsp;2,&nbsp;2026 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/ty537snri/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ty537snri/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Leidos** | Junior Software Developer <kbd>clearance</kbd> | St. Louis, MO | \$70K to \$126K/yr | Dec&nbsp;2,&nbsp;2026 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tyyaql5qz/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tyyaql5qz/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **AeroVironment** | Junior Software Quality Engineer | San Diego, CA | \$67K to \$113K/yr | Dec&nbsp;2,&nbsp;2026 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/txudh34ek/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/txudh34ek/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Acushnet Company** | Associate Product Developer | Fairhaven, MA (hybrid) | \$79K to \$98K/yr | Dec&nbsp;2,&nbsp;2026 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tynvq9ojd/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tynvq9ojd/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
@@ -198,7 +194,6 @@
 | **Celonis** | Associate AI Solution Consultant | Raleigh, NC (hybrid) |  | Dec&nbsp;3,&nbsp;2026 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/u1rbr7p9i/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u1rbr7p9i/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Verisk** | Workforce AI Transformation Associate | Jersey City, NJ (remote) |  | Dec&nbsp;3,&nbsp;2026 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/turaowuuh/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/turaowuuh/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Datavisor** | Data Scientist (Entry Level) - LLMs for Fraud Detection 🎓 | Mountain View, CA | \$130K to \$180K/yr | Dec&nbsp;3,&nbsp;2026 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/ttti42fzp/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ttti42fzp/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **NVIDIA** | AI and Quant DevTech Engineer - New College Grad 2027 🎓 | Santa Clara, CA | \$120K to \$247K/yr | Dec&nbsp;2,&nbsp;2026 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/ty53sgptx/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ty53sgptx/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
@@ -233,7 +228,6 @@
 | **Thorlabs** | Analytics Engineer I | Newton, NJ | \$85K to \$90K/yr | Dec&nbsp;8,&nbsp;2026 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/ukp2qjjka/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/ukp2qjjka/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Simeon Global Consulting** | Data Analytics Associate (Salesforce & Power Platform) | Tallahassee, FL |  | Dec&nbsp;5,&nbsp;2026 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/u4j6nznly/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u4j6nznly/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **University of Chicago** | Data Science Associate, Climate Institute | Chicago, IL | \$29 to \$33/hr | Dec&nbsp;3,&nbsp;2026 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tzhd7se3l/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tzhd7se3l/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **The Home Depot** | Associate Data Scientist - Pro Intelligence | Remote (US) |  | Dec&nbsp;2,&nbsp;2026 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tykj32cou/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tykj32cou/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
@@ -264,7 +258,6 @@
 | **Albany Medical Center** | IT Security Analyst I - Risk Management | Albany, NY | \$65K to \$97K/yr | Dec&nbsp;6,&nbsp;2026 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/uiu4sfly6/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/uiu4sfly6/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **DTCC** | Cyber Security Risk Analyst \[2027 EDGE Program\] | Jersey City, NJ (hybrid) |  | Dec&nbsp;5,&nbsp;2026 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/u52e60cwb/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u52e60cwb/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Surgery Partners** | Associate Security Engineer | Brentwood, TN (hybrid) |  | Dec&nbsp;3,&nbsp;2026 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/u1ehsom4x/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u1ehsom4x/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **The Home Depot** | Cybersecurity Analyst - PII Compliance (Remote) | Remote (US) | \$80K to \$120K/yr | Dec&nbsp;2,&nbsp;2026 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tykir8r2h/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tykir8r2h/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
@@ -416,9 +409,6 @@
 | **Abbott** | Electrical Engineer I Neuromodulation | Plano, TX | \$51K to \$101K/yr | Dec&nbsp;3,&nbsp;2026 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tzmsfau4z/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tzmsfau4z/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | **Personnel Strategies** | Process Engineer - Entry Level | Cincinnati, OH |  | Dec&nbsp;3,&nbsp;2026 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tttt2dvvg/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tttt2dvvg/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | ↳ | Mechanical Engineer - Entry Level | Cleveland, OH +2 |  | Dec&nbsp;3,&nbsp;2026 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tttt0cgsz/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tttt0cgsz/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **TTM Technologies** | Test Engineer I <kbd>clearance</kbd> | Syracuse, NY | \$60K to \$99K/yr | Dec&nbsp;2,&nbsp;2026 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/txzfbvtc9/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/txzfbvtc9/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Leidos** | Junior Mechanical Engineer <kbd>clearance</kbd> | Huntsville, AL | \$58K to \$105K/yr | Dec&nbsp;2,&nbsp;2026 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/tyyc5xnnc/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/tyyc5xnnc/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| **Applied Materials** | RF Engineer New College Grad - MS/PhD Degree (Santa Clara, CA) 🎓 | Santa Clara, CA | \$111K to \$152K/yr | Dec&nbsp;2,&nbsp;2026 | [![View job](assets/v.svg)](https://www.newgradlist.com/job/u35jgxhyi/?utm_source=github) [![Auto apply](assets/a.svg)](https://www.wobo.ai/job/u35jgxhyi/?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 [Back to sections](#sections)
 
